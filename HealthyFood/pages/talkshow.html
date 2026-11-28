@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Talkshow dinh dưỡng cùng chuyên gia – HealthyFood</title>
+
+  <!-- Font chữ -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&family=Playfair+Display:wght@900&display=swap">
+
+  <!-- CSS chung và CSS riêng -->
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <link rel="stylesheet" href="../assets/css/home.css">
+  <link rel="stylesheet" href="../assets/css/theme.css">
+  <link rel="stylesheet" href="../assets/css/talkshow.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container navbar">
+      <div class="logo">
+        <a href="../index.html">HealthyFood</a>
+      </div>
+      <nav class="main-nav">
+        <ul class="nav-list">
+          <li><a href="../index.html">Trang chủ</a></li>
+          <li><a href="../index.html#about">Giới thiệu</a></li>
+          <li><a href="product.html">Sản phẩm</a></li>
+          <li><a href="../index.html#news">Tin tức</a></li>
+          <li><a href="contact.html">Liên hệ</a></li>
+          <li><a href="healthy-plan.html">Lộ trình cá nhân</a></li>
+          <li><a href="login.html" id="accountLink">Đăng nhập</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="btn btn-cart">Giỏ hàng (0)</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- NỘI DUNG TRANG TALKSHOW -->
+  <div class="ts-page">
+    <!-- HERO -->
+    <section class="ts-hero">
+      <div class="ts-wrap">
+        <a class="ts-back" href="../index.html">← Về trang chủ</a><br>
+        <span class="ts-tag">Mừng 1 tuổi HealthyFood</span>
+        <h1>Talkshow dinh dưỡng<br>cùng chuyên gia</h1>
+        <div class="ts-brush"></div>
+        <p class="ts-lead">Buổi trò chuyện giúp bạn hiểu vì sao ăn đúng, ăn sạch lại tốt cho cơ thể, và chọn bữa ăn phù hợp với mục tiêu của mình.</p>
+        <div class="ts-chips">
+          <span><b>Thời gian:</b> <i id="dateText" style="font-style:normal"></i></span>
+          <span><b>Địa điểm:</b> <i id="placeText" style="font-style:normal"></i></span>
+          <span><b>Vé:</b> đơn từ <i class="minOrder" style="font-style:normal"></i></span>
+        </div>
+        <a class="ts-btn cartLink" href="#">Mua hàng nhận vé</a>
+      </div>
+    </section>
+
+    <main class="ts-wrap">
+      <section id="noidung" class="ts-sec">
+        <h2>Bạn sẽ nghe gì</h2>
+        <div class="ts-topics">
+          <div class="ts-topic">
+            <h3>Vì sao đồ ăn healthy tốt cho cơ thể</h3>
+            <p>Chuyên gia giải thích bằng ví dụ đơn giản: đạm, chất xơ, chất béo tốt hoạt động ra sao trong một bữa ăn hằng ngày.</p>
+          </div>
+          <div class="ts-topic">
+            <h3>Chọn bữa ăn theo mục tiêu</h3>
+            <p>Giữ dáng, tăng cơ hay ăn cho đủ năng lượng khi làm việc, mỗi mục tiêu cần một cách ăn khác nhau.</p>
+          </div>
+          <div class="ts-topic">
+            <h3>Hỏi đáp trực tiếp</h3>
+            <p>Bạn được hỏi thẳng chuyên gia những điều còn băn khoăn về thực đơn của mình.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="chuyengia" class="ts-sec">
+        <h2>Diễn giả</h2>
+        <div class="ts-speaker">
+          <div class="ts-avatar" id="avatar">CG</div>
+          <div>
+            <h3 id="spName"></h3>
+            <small id="spTitle"></small>
+            <p id="spBio"></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="chuongtrinh" class="ts-sec">
+        <h2>Chương trình buổi talkshow</h2>
+        <ol class="ts-agenda">
+          <li>
+            <time>18:30</time>
+            <h3>Đón khách và nhận quà chào mừng</h3>
+            <p>Check-in bằng mã vé, thưởng thức đồ uống healthy.</p>
+          </li>
+          <li>
+            <time>19:00</time>
+            <h3>Chia sẻ của chuyên gia</h3>
+            <p>Ăn gì, ăn thế nào để khỏe, kèm ví dụ thực tế.</p>
+          </li>
+          <li>
+            <time>19:45</time>
+            <h3>Hỏi đáp trực tiếp</h3>
+            <p>Bạn đặt câu hỏi, chuyên gia trả lời tại chỗ.</p>
+          </li>
+          <li>
+            <time>20:15</time>
+            <h3>Nhận quà và ưu đãi sau buổi nghe</h3>
+            <p>Voucher cho đơn kế tiếp và quà tặng từ HealthyFood.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="cachnhanve" class="ts-sec">
+        <h2>Cách nhận vé tham dự</h2>
+        <ol class="ts-steps">
+          <li>
+            <div><b>Mua hàng từ <span class="minOrder"></span></b>Chọn món bạn thích trong giỏ hàng, tổng đơn từ mức quy định.</div>
+          </li>
+          <li>
+            <div><b>Đặt hàng thành công</b>Nhập đúng số điện thoại để bên mình liên hệ gửi vé.</div>
+          </li>
+          <li>
+            <div><b>Nhận vé qua Zalo hoặc SMS</b>Vé gồm mã tham dự, gửi sau khi đơn được xác nhận.</div>
+          </li>
+          <li>
+            <div><b>Đến dự và nhận quà</b>Đọc mã vé tại quầy đón khách để vào chỗ.</div>
+          </li>
+        </ol>
+        <p class="ts-note">Số lượng vé có hạn. Mỗi đơn đủ điều kiện nhận 1 vé, các đơn nhỏ không cộng dồn.</p>
+      </section>
+
+      <section id="qua" class="ts-sec">
+        <h2>Quà dành cho người tham dự</h2>
+        <div class="ts-gifts">
+          <div><b>Quà chào mừng</b><br>Đồ uống healthy tại chỗ.</div>
+          <div><b>Voucher đơn kế tiếp</b><br>Có hạn dùng ngắn, dùng được ngay sau buổi nghe.</div>
+          <div><b>Tài liệu của chuyên gia</b><br>Gợi ý thực đơn và cách chọn món.</div>
+        </div>
+      </section>
+
+      <section id="hoidap" class="ts-sec">
+        <h2>Câu hỏi thường gặp</h2>
+        <details class="ts-faq">
+          <summary>Một đơn có nhận được nhiều vé không?</summary>
+          <p>Mỗi đơn từ mức quy định nhận 1 vé. Bạn mua thêm đơn khác nếu muốn mời thêm người đi cùng.</p>
+        </details>
+        <details class="ts-faq">
+          <summary>Tôi chưa mua hàng thì có tham dự được không?</summary>
+          <p>Vé chỉ dành cho khách có đơn đủ điều kiện, vì số chỗ có hạn.</p>
+        </details>
+        <details class="ts-faq">
+          <summary>Tôi không đến được thì sao?</summary>
+          <p>Hãy nhắn cho bên mình qua Zalo trước ngày diễn ra để được hỗ trợ.</p>
+        </details>
+        <details class="ts-faq">
+          <summary>Bao lâu thì nhận được vé?</summary>
+          <p>Thường trong ngày đặt hàng. Nếu chưa thấy, bạn nhắn Zalo để được kiểm tra.</p>
+        </details>
+      </section>
+    </main>
+
+    <!-- BANNER CUỐI TRANG -->
+    <div class="ts-final">
+      <h2>Giữ chỗ cho mình ngay</h2>
+      <p>Mua đơn từ <span class="minOrder"></span> để nhận vé tham dự talkshow.</p>
+      <a class="ts-btn cartLink" href="#">Mua hàng nhận vé</a>
+      <p style="margin-top:22px">Cần hỗ trợ? Nhắn <a class="ts-link zaloLink" href="#" target="_blank" rel="noopener">Zalo HealthyFood</a> hoặc gọi <a class="ts-link hotline" href="#"></a></p>
+    </div>
+
+    <!-- THANH NÚT CỐ ĐỊNH TRÊN ĐIỆN THOẠI -->
+    <div class="ts-sticky"><a class="ts-btn cartLink" href="#">Mua hàng nhận vé</a></div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h4 class="footer-logo">Healthy<span>Food</span></h4>
+        <p class="footer-slogan">"Tròn vị thiên nhiên – Trọn vẹn sức khỏe"</p>
+        <p class="footer-desc">
+          Chuyên cung cấp các bữa ăn dinh dưỡng, nguyên liệu hữu cơ tươi sạch mỗi ngày, giúp bạn duy trì vóc dáng và lối sống lành mạnh.
+        </p>
+        <ul class="footer-contact">
+          <li>📍 <strong>Địa chỉ:</strong> Số 12, Chùa Bộc, Đống Đa, Hà Nội</li>
+          <li>📞 <strong>Hotline:</strong> <span>0827 827 564</span></li>
+          <li>✉️ <strong>Email:</strong> <span>27A4043361@hvnh.edu.vn</span></li>
+          <li>⏰ <strong>Mở cửa:</strong> 07:30 – 21:30 (Thứ 2 - Chủ Nhật)</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Thực Đơn</h4>
+        <ul class="footer-links">
+          <li><span>Thực đơn Eat Clean hàng ngày</span></li>
+          <li><span>Gói ăn giảm cân / Tăng cơ</span></li>
+          <li><span>Salad &amp; Nước ép Detox</span></li>
+          <li><span>Tính chỉ số Calo (TDEE / BMI)</span></li>
+          <li><span>Câu chuyện thương hiệu</span></li>
+          <li><span>Blog sống xanh &amp; Dinh dưỡng</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Hỗ Trợ Khách Hàng</h4>
+        <ul class="footer-links">
+          <li><span>Hướng dẫn đặt hàng &amp; Thanh toán</span></li>
+          <li><span>Chính sách giao hàng hỏa tốc</span></li>
+          <li><span>Cam kết tươi sạch &amp; Hoàn tiền</span></li>
+          <li><span>Chính sách bảo mật thông tin</span></li>
+          <li><span>Điều khoản dịch vụ</span></li>
+          <li><span>Câu hỏi thường gặp (Q&amp;A)</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Phương thức đặt món</h4>
+        <h5>Đặt món qua ứng dụng</h5>
+        <div class="footer-badges">
+          <span class="badge grab">GrabFood</span>
+          <span class="badge shopee">ShopeeFood</span>
+          <span class="badge be">BeFood</span>
+        </div>
+        <h5>Phương thức thanh toán</h5>
+        <div class="footer-badges">
+          <span class="pay-tag">Tiền mặt</span>
+          <span class="pay-tag">Chuyển khoản ngân hàng</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-flex">
+        <div>
+          <p>&copy; 2026 <strong>HealthyFood</strong>. All rights reserved.</p>
+          <p class="footer-cert">Chứng nhận An toàn Vệ sinh Thực phẩm | Nguyên liệu chuẩn VietGAP</p>
+        </div>
+        <div class="footer-socials">
+          <span>Facebook</span>
+          <span>•</span>
+          <span>Instagram</span>
+          <span>•</span>
+          <span>TikTok</span>
+          <span>•</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS chung và JS riêng -->
+  <script src="../assets/js/cart.js"></script>
+  <script src="../assets/js/account-menu.js"></script>
+  <script src="../assets/js/talkshow.js"></script>
+</body>
+</html>
