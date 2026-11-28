@@ -1910,3 +1910,147 @@ header .account-box .account-avatar { cursor: pointer; }
     object-fit: cover !important;
     object-position: center !important;
 }
+
+#banner.sec-banner {
+    min-height: unset !important;
+    height: auto !important;
+    display: block !important;
+    padding: 0 !important;
+    background-color: var(--burgundy) !important;
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+#banner .banner-track {
+    display: grid !important;
+    grid-auto-flow: column !important;
+    grid-auto-columns: 100% !important;
+    align-items: stretch !important;
+    overflow-x: auto !important;
+    scroll-snap-type: x mandatory !important;
+    scrollbar-width: none !important;
+}
+
+#banner .banner-track::-webkit-scrollbar {
+    display: none !important;
+}
+
+#banner .banner-slide {
+    width: 100% !important;
+    min-width: 100% !important;
+    position: relative !important;
+    scroll-snap-align: start !important;
+    overflow: hidden !important;
+}
+
+/* Slide 1: Banner chữ */
+#banner .banner-slide:first-child {
+    display: flex !important;
+    align-items: center !important;
+}
+
+#banner .banner-inner {
+    width: min(1200px, calc(100% - 112px)) !important;
+    margin: 0 auto !important;
+    padding-top: 24px !important;
+    padding-bottom: 24px !important;
+}
+
+/* KHÓA KHUNG BANNER CHUẨN CHO TẤT CẢ CÁC SLIDE */
+#banner.sec-banner {
+    min-height: unset !important;
+    height: auto !important;
+    display: block !important;
+    padding: 0 !important;
+    background-color: var(--burgundy) !important;
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+#banner .banner-track {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    scroll-snap-type: x mandatory !important;
+    scrollbar-width: none !important;
+    height: clamp(320px, 33vw, 500px) !important;
+}
+
+#banner .banner-track::-webkit-scrollbar {
+    display: none !important;
+}
+
+#banner .banner-slide {
+    flex: 0 0 100% !important;
+    width: 100% !important;
+    height: 100% !important;
+    position: relative !important;
+    scroll-snap-align: start !important;
+    overflow: hidden !important;
+}
+
+/* Slide 1: Banner chữ căn giữa dọc */
+#banner .banner-slide:first-child {
+    display: flex !important;
+    align-items: center !important;
+}
+
+#banner .banner-inner {
+    width: min(1200px, calc(100% - 112px)) !important;
+    margin: 0 auto !important;
+    padding-top: 20px !important;
+    padding-bottom: 20px !important;
+}
+
+/* Slide 2, 3, 4: Tất cả banner ảnh lấp đầy 100% khung, không hở đỏ */
+#banner .banner-slide:not(:first-child) > a {
+    position: static !important;
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+}
+
+#banner .banner-slide:not(:first-child) img {
+    position: static !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    display: block !important;
+    object-fit: cover !important;
+    object-position: center !important;
+}
+#banner .banner-nav {
+    pointer-events: none !important;
+    z-index: 10 !important;
+}
+
+#banner .banner-nav button {
+    pointer-events: auto !important;
+}
+
+#banner .banner-slide > a {
+    position: relative !important;
+    z-index: 5 !important;
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    cursor: pointer !important;
+}
+#banner .banner-slide > a {
+    position: relative !important;
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    z-index: 2 !important;
+}
+
+#banner .banner-slide > a img {
+    position: static !important;
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    object-fit: cover !important;
+}
+
