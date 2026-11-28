@@ -178,18 +178,21 @@ section {
 .product-page header .btn-cart:hover {
     background: var(--button-hover, #6a9cd7);
 }
+
 /* 3. BANNER CHÍNH */
 #banner.sec-banner {
     position: relative;
     overflow: hidden;
-    min-height: 520px;
-    display: flex;
-    align-items: center;
+    min-height: unset !important;
+    height: auto !important;
+    padding: 0 !important;
+    display: block;
     background-color: var(--burgundy);
     background-image: none;
     color: var(--ivory);
 }
 
+/* Giữ lại 2 vòng tròn trang trí mờ ở góc phải cho Banner 1 */
 .sec-banner::before,
 .sec-banner::after {
     content: "";
@@ -213,11 +216,28 @@ section {
     bottom: -210px;
 }
 
+/* Giữ nguyên 100% căn lề chữ và khoảng cách của Banner 1 (slide chữ) */
 .banner-inner {
     position: relative;
     z-index: 1;
+    width: min(1200px, 92%);
+    margin: 0 auto;
     padding-top: 80px;
     padding-bottom: 80px;
+}
+
+/* Triệt tiêu hoàn toàn dải đỏ nâu trên/dưới cho TẤT CẢ các slide chứa ảnh */
+#banner.sec-banner :is(.banner-inner, .slide, .banner-slide, div):has(img) {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+#banner.sec-banner img {
+    width: 100% !important;
+    height: auto !important;
+    display: block !important;
 }
 
 #banner .banner-inner h1 {
@@ -262,8 +282,6 @@ section {
     border-color: var(--button-blue);
     color: var(--button-ink);
 }
-
-/* 4. GIỚI THIỆU */
 
 /* 4. GIỚI THIỆU HEALTHYFOOD */
 .sec-about {
@@ -1812,4 +1830,83 @@ header .account-box .account-avatar { cursor: pointer; }
     height: 100%;
     object-fit: contain;
     object-position: center;
+}
+
+
+/* ÉP KHUNG BANNER VỪA KHÍT ĐÚNG KÍCH CỠ GỐC CỦA ẢNH - KHÔNG HỞ VIỀN ĐỎ */
+#banner.sec-banner {
+    min-height: unset !important;
+    height: auto !important;
+    display: block !important;
+    padding: 0 !important;
+    background-color: var(--burgundy) !important;
+}
+
+#banner .banner-track {
+    display: grid !important;
+    grid-auto-flow: column !important;
+    grid-auto-columns: 100% !important;
+    align-items: stretch !important;
+    overflow-x: auto !important;
+    scroll-snap-type: x mandatory !important;
+    scrollbar-width: none !important;
+}
+
+#banner .banner-track::-webkit-scrollbar {
+    display: none !important;
+}
+
+#banner .banner-slide {
+    width: 100% !important;
+    position: relative !important;
+    scroll-snap-align: start !important;
+    overflow: hidden !important;
+}
+
+/* Giữ Banner 1 (chữ) gọn gàng, chiều cao luôn nhỏ hơn ảnh banner */
+#banner .banner-slide:first-child {
+    display: flex !important;
+    align-items: center !important;
+}
+
+#banner .banner-inner {
+    width: min(1200px, calc(100% - 112px)) !important;
+    margin: 0 auto !important;
+    padding-top: 20px !important;
+    padding-bottom: 20px !important;
+}
+
+#banner .banner-inner h1 {
+    font-size: clamp(36px, 5vw, 64px) !important;
+    line-height: 1.12 !important;
+    margin-bottom: 18px !important;
+}
+
+#banner .banner-inner p {
+    font-size: 18px !important;
+    line-height: 1.7 !important;
+    margin-bottom: 24px !important;
+}
+
+/* Tất cả các banner ảnh (Slide 2, 3...): tự lấp đầy 100% chiều cao khung, không bao giờ hở vệt đỏ */
+#banner .banner-slide:not(:first-child) {
+    background: transparent !important;
+}
+
+#banner .banner-slide > a {
+    position: static !important;
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+}
+
+#banner .banner-slide img,
+#banner .banner-slide:nth-child(2) > img {
+    position: static !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    display: block !important;
+    object-fit: cover !important;
+    object-position: center !important;
 }
