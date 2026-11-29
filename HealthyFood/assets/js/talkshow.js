@@ -7,9 +7,9 @@ const CONFIG = {
   zaloUrl:  "https://zalo.me/0916844093",
   hotline:  "0916844093",
   speaker: {
-    name:  "[Nguyễn Hà My]",
+    name:  "Nguyễn Hà My",
     title: "Chuyên gia dinh dưỡng",
-    bio:   "[Kinh nghiệm 10 năm trong lĩnh vực dinh dưỡng, đã tư vấn cho hàng nghìn khách hàng về chế độ ăn uống lành mạnh và lối sống cân bằng.]"
+    bio:   "Kinh nghiệm 10 năm trong lĩnh vực dinh dưỡng, đã tư vấn cho hàng nghìn khách hàng về chế độ ăn uống lành mạnh và lối sống cân bằng"
   }
 };
 
