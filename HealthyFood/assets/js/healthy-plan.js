@@ -943,10 +943,7 @@ Chỉ trả về JSON hợp lệ đúng cấu trúc sau:
 }
 
 document.addEventListener("DOMContentLoaded", async () => {
-    localStorage.removeItem("hf_gemini_key");
-    localStorage.removeItem("cart");
-    localStorage.removeItem("hf_saved_ai_plan_v1");
-    localStorage.removeItem("hf_workout_done");
+   
 
     hpLoadStoreProducts();
     hpSyncCartButton();

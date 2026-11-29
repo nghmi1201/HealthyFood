@@ -46,12 +46,12 @@
     width: min(1200px, calc(100% - 48px));
     max-width: 1200px;
     margin: 0 auto;
-    font-size: 16px;
+    font-size: 18px;
 }
 
 .hp-free-tag {
     color: #5a875c;
-    font-size: 0.85rem;
+    font-size: 0.98rem;
     font-weight: 700;
 }
 
@@ -62,7 +62,7 @@
 .hp-eyebrow {
     display: inline-block;
     color: var(--hp-wine);
-    font-size: 12px;
+    font-size: 14px;
     font-weight: 800;
     letter-spacing: 2px;
     line-height: 1.6;
@@ -77,7 +77,7 @@
 .hp-section-heading h2 {
     margin: 14px 0;
     color: var(--hp-wine);
-    font-size: clamp(32px, 4vw, 48px);
+    font-size: clamp(34px, 4vw, 50px);
     line-height: 1.2;
     font-weight: 800;
 }
@@ -91,7 +91,7 @@
     max-width: 650px;
     margin: 0 auto;
     color: var(--hp-muted);
-    font-size: 16px;
+    font-size: 18px;
     line-height: 1.8;
 }
 
@@ -114,7 +114,7 @@
 .hp-hero-content h1 {
     margin: 20px 0;
     color: var(--hp-wine);
-    font-size: clamp(42px, 5vw, 68px);
+    font-size: clamp(44px, 5vw, 70px);
     font-weight: 800;
     line-height: 1.1;
     letter-spacing: -1.5px;
@@ -131,7 +131,7 @@
     max-width: 520px;
     margin: 0 0 28px;
     color: var(--hp-muted);
-    font-size: 16px;
+    font-size: 18px;
     line-height: 1.9;
 }
 
@@ -144,7 +144,7 @@
     background: var(--hp-wine);
     border: none;
     border-radius: 6px;
-    font-size: 15px;
+    font-size: 17px;
     font-weight: 700;
     cursor: pointer;
     transition: 0.2s ease;
@@ -165,7 +165,7 @@
     gap: 10px;
     margin-top: 28px;
     color: var(--hp-muted);
-    font-size: 13.5px;
+    font-size: 15.5px;
 }
 
 .hp-note-dot {
@@ -238,13 +238,13 @@
 
 .hp-floating-note strong {
     color: var(--hp-wine);
-    font-size: 14px;
+    font-size: 16px;
 }
 
 .hp-floating-note small {
     margin-top: 4px;
     color: var(--hp-muted);
-    font-size: 12.5px;
+    font-size: 14.5px;
 }
 
 .hp-note-top {
@@ -297,18 +297,18 @@
     grid-row: span 2;
     color: var(--hp-wine);
     font-family: 'Times New Roman', Times, serif;
-    font-size: 28px;
+    font-size: 30px;
 }
 
 .hp-intro-strip strong {
     color: var(--hp-ink);
-    font-size: 15px;
+    font-size: 17px;
 }
 
 .hp-intro-strip small {
     margin-top: 4px;
     color: var(--hp-muted);
-    font-size: 13.5px;
+    font-size: 15.5px;
 }
 
 /* =========================================
@@ -336,7 +336,7 @@
     gap: 16px;
     margin-bottom: 15px;
     color: var(--hp-wine);
-    font-size: 13.5px;
+    font-size: 15.5px;
     font-weight: 800;
 }
 
@@ -369,7 +369,7 @@
 
 .hp-progress-steps span {
     color: #a99b98;
-    font-size: 12.5px;
+    font-size: 14.5px;
     font-weight: 600;
     transition: color 0.2s ease;
 }
@@ -413,7 +413,7 @@
 
 .hp-step-heading > span {
     color: var(--hp-wine);
-    font-size: 12px;
+    font-size: 14px;
     font-weight: 800;
     letter-spacing: 1.5px;
 }
@@ -421,14 +421,14 @@
 .hp-step-heading h3 {
     margin: 12px 0 10px;
     color: var(--hp-wine);
-    font-size: clamp(24px, 3vw, 34px);
+    font-size: clamp(26px, 3vw, 36px);
     line-height: 1.25;
 }
 
 .hp-step-heading p {
     margin: 0;
     color: var(--hp-muted);
-    font-size: 15px;
+    font-size: 17px;
     line-height: 1.7;
 }
 
@@ -475,7 +475,7 @@
 
 .hp-goal-index {
     color: var(--hp-muted);
-    font-size: 12px;
+    font-size: 14px;
     font-weight: 700;
 }
 
@@ -494,13 +494,13 @@
 
 .hp-goal-content strong {
     color: var(--hp-wine);
-    font-size: 16.5px;
+    font-size: 18.5px;
 }
 
 .hp-goal-content small {
     margin-top: 2px;
     color: var(--hp-muted);
-    font-size: 13.5px;
+    font-size: 15.5px;
     line-height: 1.6;
 }
 
@@ -546,7 +546,7 @@
     display: block;
     margin-bottom: 10px;
     color: var(--hp-ink);
-    font-size: 15px;
+    font-size: 17px;
     font-weight: 700;
     line-height: 1.5;
 }
@@ -568,6 +568,7 @@
     background: #fffdfb;
     border: 1px solid var(--hp-border);
     border-radius: 6px;
+    font-size: 17px;
     outline: none;
     transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
@@ -602,13 +603,13 @@
 
 .hp-calculator-notice strong {
     color: #285b36;
-    font-size: 15px;
+    font-size: 17px;
 }
 
 .hp-calculator-notice p {
     margin: 5px 0 0;
     color: #366844;
-    font-size: 13.5px;
+    font-size: 15.5px;
     line-height: 1.6;
 }
 
@@ -631,14 +632,14 @@
 
 .hp-metric-preview small {
     color: var(--hp-muted);
-    font-size: 11.5px;
+    font-size: 13.5px;
     font-weight: 800;
     letter-spacing: 1px;
 }
 
 .hp-metric-preview strong {
     color: var(--hp-wine);
-    font-size: 24px;
+    font-size: 26px;
     font-weight: 800;
 }
 
@@ -662,7 +663,7 @@
     background: #fffdfb;
     border: 1px solid var(--hp-border);
     border-radius: 7px;
-    font-size: 14.5px;
+    font-size: 16.5px;
     line-height: 1.5;
     cursor: pointer;
     transition: border-color 0.2s ease, background 0.2s ease;
@@ -719,13 +720,13 @@
 
 .hp-choice-card-inner strong {
     color: var(--hp-wine);
-    font-size: 16px;
+    font-size: 18px;
 }
 
 .hp-choice-card-inner small {
     margin-top: 7px;
     color: var(--hp-muted);
-    font-size: 13.5px;
+    font-size: 15.5px;
     line-height: 1.5;
 }
 
@@ -770,7 +771,7 @@
 
 .hp-duration-content small {
     color: var(--hp-muted);
-    font-size: 11px;
+    font-size: 13px;
     font-weight: 800;
     letter-spacing: 1px;
 }
@@ -779,20 +780,20 @@
     margin-top: 20px;
     color: var(--hp-wine);
     font-family: 'Times New Roman', Times, serif;
-    font-size: 48px;
+    font-size: 50px;
     line-height: 1;
 }
 
 .hp-duration-content b {
     margin-top: 6px;
     color: var(--hp-wine);
-    font-size: 15px;
+    font-size: 17px;
 }
 
 .hp-duration-content > span {
     margin-top: 14px;
     color: var(--hp-muted);
-    font-size: 13.5px;
+    font-size: 15.5px;
     line-height: 1.6;
 }
 
@@ -820,13 +821,13 @@
 .hp-review h3 {
     margin: 10px 0;
     color: var(--hp-wine);
-    font-size: 22px;
+    font-size: 24px;
     line-height: 1.4;
 }
 
 .hp-review p {
     color: var(--hp-muted);
-    font-size: 14.5px;
+    font-size: 16.5px;
     line-height: 1.7;
 }
 
@@ -861,13 +862,13 @@
 
 .hp-review-item span {
     color: var(--hp-muted);
-    font-size: 14px;
+    font-size: 16px;
 }
 
 .hp-review-item strong {
     max-width: 58%;
     color: var(--hp-wine);
-    font-size: 14px;
+    font-size: 16px;
     text-align: right;
     overflow-wrap: anywhere;
 }
@@ -896,7 +897,7 @@
 .hp-ai-header h3 {
     margin: 6px 0 0;
     color: var(--hp-wine);
-    font-size: 21px;
+    font-size: 23px;
 }
 
 .hp-ai-refresh-btn {
@@ -905,7 +906,7 @@
     color: #4d79ae;
     border: 1px solid #d7e3f1;
     border-radius: 6px;
-    font-size: 13.5px;
+    font-size: 15.5px;
     font-weight: 700;
     cursor: pointer;
     transition: 0.2s ease;
@@ -921,6 +922,7 @@
     color: var(--hp-muted);
     background: var(--hp-cream);
     border-radius: 8px;
+    font-size: 16px;
 }
 
 .hp-ai-spinner {
@@ -941,14 +943,14 @@
     border: 1px solid #b8d9c1;
     border-radius: 8px;
     color: #285b36;
-    font-size: 14.5px;
+    font-size: 16.5px;
     line-height: 1.75;
 }
 
 .hp-ai-subhead {
     margin: 0 0 12px;
     color: var(--hp-wine);
-    font-size: 16.5px;
+    font-size: 18.5px;
     font-weight: 800;
 }
 
@@ -980,17 +982,17 @@
 
 .hp-ai-card-top strong {
     color: var(--hp-wine);
-    font-size: 14.5px;
+    font-size: 16.5px;
 }
 
 .hp-ai-badge-green {
-    font-size: 12.5px;
+    font-size: 14.5px;
     font-weight: 700;
     color: #5a875c;
 }
 
 .hp-ai-badge-blue {
-    font-size: 12.5px;
+    font-size: 14.5px;
     font-weight: 700;
     color: #4d79ae;
 }
@@ -998,7 +1000,7 @@
 .hp-ai-card p {
     margin: 0;
     color: var(--hp-ink);
-    font-size: 13.5px;
+    font-size: 15.5px;
     line-height: 1.6;
 }
 
@@ -1026,7 +1028,7 @@
     min-height: 48px;
     padding: 12px 24px;
     border-radius: 6px;
-    font-size: 15px;
+    font-size: 17px;
     font-weight: 700;
     cursor: pointer;
     pointer-events: auto;
@@ -1080,14 +1082,14 @@
     margin: 0 0 8px;
     color: var(--hp-wine);
     font-family: 'Times New Roman', Times, serif;
-    font-size: 26px;
+    font-size: 28px;
 }
 
 .hp-bottom-note p {
     max-width: 740px;
     margin: 0;
     color: var(--hp-muted);
-    font-size: 14.5px;
+    font-size: 16.5px;
     line-height: 1.8;
 }
 
