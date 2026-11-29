@@ -1910,7 +1910,7 @@ header .account-box .account-avatar { cursor: pointer; }
     object-fit: cover !important;
     object-position: center !important;
 }
-/* KHÓA CHẶT LAYOUT BANNER CHO MỌI SLIDE MỚI THÊM */
+
 #banner.sec-banner {
     min-height: unset !important;
     height: auto !important;
@@ -2053,3 +2053,4 @@ header .account-box .account-avatar { cursor: pointer; }
     visibility: visible !important;
     object-fit: cover !important;
 }
+
