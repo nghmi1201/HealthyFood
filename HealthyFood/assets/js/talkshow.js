@@ -1,15 +1,15 @@
 /* ===== JS 1: CẤU HÌNH, chỉ cần sửa khối này ===== */
 const CONFIG = {
   dateText: "19:00, Chủ nhật 20/12/2026",
-  place:    "Cửa hàng HealthyFood, Số 12 Chùa Bộc, Đống Đa, Hà Nội",
+  place:    "Cửa hàng HealthyFood, phòng D1, Số 12 Chùa Bộc, Đống Đa, Hà Nội",
   minOrder: "500k",
   cartUrl:  "product.html",
   zaloUrl:  "https://zalo.me/0916844093",
   hotline:  "0916844093",
   speaker: {
-    name:  "[Tên chuyên gia]",
+    name:  "[Nguyễn Hà My]",
     title: "Chuyên gia dinh dưỡng",
-    bio:   "[Giới thiệu ngắn 2-3 câu: kinh nghiệm, nơi công tác, lĩnh vực tư vấn.]"
+    bio:   "[Kinh nghiệm 10 năm trong lĩnh vực dinh dưỡng, đã tư vấn cho hàng nghìn khách hàng về chế độ ăn uống lành mạnh và lối sống cân bằng.]"
   }
 };
 
