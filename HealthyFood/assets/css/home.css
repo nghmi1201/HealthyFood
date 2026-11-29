@@ -2054,3 +2054,5 @@ header .account-box .account-avatar { cursor: pointer; }
     object-fit: cover !important;
 }
 
+/* Ảnh tin tức ở trang chủ: phủ kín khung, không chừa padding */
+.news-img.has-photo { padding: 0; }

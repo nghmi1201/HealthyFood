@@ -1,7 +1,6 @@
-
 $(document).ready(function () {
     $.ajax({
-        url: "assets/data/news.json",
+        url: "assets/data/News.json",
         method: "GET",
         dataType: "json",
 
@@ -18,10 +17,10 @@ $(document).ready(function () {
                 const $card = $("<article>").addClass("news-card");
                 const $link = $("<a>")
                     .addClass("news-link")
-                    .attr("href", "News.html#bai-" + n.id);
+                    .attr("href", "pages/News.html#bai-" + n.id);
 
                 $link.append(
-                    $("<div>").addClass("news-img").css("font-size", "56px").text(n.icon || "🥗")
+                    $("<div>").addClass("news-img has-photo").append(newsImage(n, ""))
                 ).append(
                     $("<div>").addClass("news-body")
                         .append($("<h3>").text(n.title))

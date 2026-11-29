@@ -2,17 +2,17 @@
   {
     "id": 1,
     "alias": "thu-thach-check-in-healthy",
-    "icon": "🥗",
-    "title": "An Food Khởi Động Thử Thách \"Check-in Healthy\": Chia Sẻ Bữa Ăn Lành Mạnh, Nhận Quà Sức Khỏe",
+    "image": "news00",
+    "title": "HealthyFood Khởi Động Thử Thách \"Check-in Healthy\": Chia Sẻ Bữa Ăn Lành Mạnh, Nhận Quà Sức Khỏe",
     "category": "Chương trình",
     "date": "2026-05-23",
     "author": "Nguyễn Hà My",
-    "summary": "Chụp bữa ăn lành mạnh đặt tại An Food, đăng lên trang cá nhân kèm hashtag của chương trình để nhận quà sức khỏe.",
-    "lead": "(An Food News) – Nhằm lan tỏa mạnh mẽ phong cách sống lành mạnh và kết nối cộng đồng yêu sức khỏe, An Food chính thức khởi động chiến dịch mang tên Thử thách \"Check-in Healthy\". Chương trình hứa hẹn mang đến một sân chơi thú vị cùng cơ hội nhận về hàng loạt phần quà ý nghĩa cho người tham gia.",
+    "summary": "Chụp bữa ăn lành mạnh đặt tại HealthyFood, đăng lên trang cá nhân kèm hashtag của chương trình để nhận quà sức khỏe.",
+    "lead": "(HealthyFood News) – Nhằm lan tỏa mạnh mẽ phong cách sống lành mạnh và kết nối cộng đồng yêu sức khỏe, HealthyFood chính thức khởi động chiến dịch mang tên Thử thách \"Check-in Healthy\". Chương trình hứa hẹn mang đến một sân chơi thú vị cùng cơ hội nhận về hàng loạt phần quà ý nghĩa cho người tham gia.",
     "content": [
       {
         "type": "p",
-        "text": "Trong bối cảnh xu hướng ăn sạch, sống xanh ngày càng nhận được sự quan tâm lớn từ cộng đồng, việc duy trì một chế độ dinh dưỡng cân bằng không chỉ mang lại giá trị về thể chất mà còn là cách nuôi dưỡng tinh thần tích cực. Thấu hiểu điều đó, An Food đã triển khai chiến dịch \"Check-in Healthy\" như một lời đồng hành, tiếp thêm động lực cho hành trình chăm sóc sức khỏe mỗi ngày của thực khách."
+        "text": "Trong bối cảnh xu hướng ăn sạch, sống xanh ngày càng nhận được sự quan tâm lớn từ cộng đồng, việc duy trì một chế độ dinh dưỡng cân bằng không chỉ mang lại giá trị về thể chất mà còn là cách nuôi dưỡng tinh thần tích cực. Thấu hiểu điều đó, HealthyFood đã triển khai chiến dịch \"Check-in Healthy\" như một lời đồng hành, tiếp thêm động lực cho hành trình chăm sóc sức khỏe mỗi ngày của thực khách."
       },
       {
         "type": "p",
@@ -23,7 +23,7 @@
         "items": [
           {
             "label": "Bước 1:",
-            "text": "Khách hàng chỉ cần chụp lại hình ảnh bữa ăn lành mạnh đã đặt ở AN FOOD của chính mình."
+            "text": "Khách hàng chỉ cần chụp lại hình ảnh bữa ăn lành mạnh đã đặt ở HEALTHYFOOD của chính mình."
           },
           {
             "label": "Bước 2:",
@@ -33,33 +33,33 @@
       },
       {
         "type": "p",
-        "text": "Ngay sau khi hoàn thành việc tham gia và chia sẻ câu chuyện \"ăn khỏe\" của mình, người chơi sẽ có cơ hội nhận về những phần quà sức khỏe cực kỳ hấp dẫn đến từ thương hiệu An Food."
+        "text": "Ngay sau khi hoàn thành việc tham gia và chia sẻ câu chuyện \"ăn khỏe\" của mình, người chơi sẽ có cơ hội nhận về những phần quà sức khỏe cực kỳ hấp dẫn đến từ thương hiệu HealthyFood."
       },
       {
         "type": "p",
-        "text": "Chiến dịch không chỉ dừng lại ở một chương trình tương tác thông thường, mà còn là nỗ lực của An Food trong việc xây dựng một cộng đồng \"người thật, việc thật\" – nơi mọi người truyền tai nhau, truyền năng lượng tích cực cho nhau bằng những hành động nhỏ nhất từ chính mâm cơm hàng ngày."
+        "text": "Chiến dịch không chỉ dừng lại ở một chương trình tương tác thông thường, mà còn là nỗ lực của HealthyFood trong việc xây dựng một cộng đồng \"người thật, việc thật\" – nơi mọi người truyền tai nhau, truyền năng lượng tích cực cho nhau bằng những hành động nhỏ nhất từ chính mâm cơm hàng ngày."
       },
       {
         "type": "p",
         "text": "Hiện tại, thử thách đang nhận được sự hưởng ứng và đón nhận tích cực từ rất nhiều bạn trẻ cũng như các gia đình theo đuổi lối sống lành mạnh. Hãy cùng tham gia ngay hôm nay để không bỏ lỡ những phần quà sức khỏe giá trị!"
       }
     ],
-    "signature": "Hà My, phóng viên thường trú Đài THAnFood tại 789 Giải Phóng, Phương Liệt, Hà Nội"
+    "signature": "Hà My, phóng viên thường trú Đài TH HealthyFood tại 789 Giải Phóng, Phương Liệt, Hà Nội"
   },
   {
     "id": 2,
     "alias": "hanh-trinh-xanh-eco-gift",
-    "icon": "🌿",
-    "title": "Hành Trình Xanh: Tặng Ngay Eco-Gift Cho Mỗi Đơn Hàng Tại An Food",
+    "image": "news01",
+    "title": "Hành Trình Xanh: Tặng Ngay Eco-Gift Cho Mỗi Đơn Hàng Tại HealthyFood",
     "category": "Hành trình Xanh",
     "date": "2026-05-23",
     "author": "Nguyễn Hà My",
-    "summary": "Mỗi đơn hàng tại An Food được tặng muỗng gỗ tre và hũ thủy tinh, thay thế đồ nhựa dùng một lần.",
-    "lead": "(An Food News) – Nhằm chung tay bảo vệ môi trường và lan tỏa mạnh mẽ thông điệp về một lối sống bền vững, An Food chính thức phát động chương trình \"Quà tặng kèm xanh\". Theo đó, mỗi đơn hàng mua sắm tại hệ thống sẽ nhận được những vật phẩm thân thiện với thiên nhiên vô cùng ý nghĩa.",
+    "summary": "Mỗi đơn hàng tại HealthyFood được tặng muỗng gỗ tre và hũ thủy tinh, thay thế đồ nhựa dùng một lần.",
+    "lead": "(HealthyFood News) – Nhằm chung tay bảo vệ môi trường và lan tỏa mạnh mẽ thông điệp về một lối sống bền vững, HealthyFood chính thức phát động chương trình \"Quà tặng kèm xanh\". Theo đó, mỗi đơn hàng mua sắm tại hệ thống sẽ nhận được những vật phẩm thân thiện với thiên nhiên vô cùng ý nghĩa.",
     "content": [
       {
         "type": "p",
-        "text": "Trong xu thế tiêu dùng hiện đại, việc lựa chọn thực phẩm không chỉ dừng lại ở câu chuyện ngon, sạch cho sức khỏe cá nhân, mà còn gắn liền với trách nhiệm bảo vệ môi trường sống xung quanh. Để đồng hành cùng khách hàng trên con đường theo đuổi lối sống nhân văn này, An Food chính thức triển khai chiến dịch mang tên \"Hành Trình Xanh\"."
+        "text": "Trong xu thế tiêu dùng hiện đại, việc lựa chọn thực phẩm không chỉ dừng lại ở câu chuyện ngon, sạch cho sức khỏe cá nhân, mà còn gắn liền với trách nhiệm bảo vệ môi trường sống xung quanh. Để đồng hành cùng khách hàng trên con đường theo đuổi lối sống nhân văn này, HealthyFood chính thức triển khai chiến dịch mang tên \"Hành Trình Xanh\"."
       },
       {
         "type": "p",
@@ -80,38 +80,38 @@
       },
       {
         "type": "p",
-        "text": "Chính sách tặng quà được áp dụng trực tiếp cho các đơn hàng phát sinh trên hệ thống của An Food, mang đến niềm vui mua sắm trọn vẹn và thiết thực nhất cho người tiêu dùng."
+        "text": "Chính sách tặng quà được áp dụng trực tiếp cho các đơn hàng phát sinh trên hệ thống của HealthyFood, mang đến niềm vui mua sắm trọn vẹn và thiết thực nhất cho người tiêu dùng."
       },
       {
         "type": "quote",
-        "by": "Đại diện An Food chia sẻ:",
-        "text": "Mỗi món quà Eco-gift nhỏ được gửi đi là một lời tri ân, đồng thời là cam kết của An Food trong việc cắt giảm rác thải nhựa. Chúng tôi hy vọng sự thay đổi nhỏ từ chiếc muỗng gỗ, hũ thủy tinh trong mỗi gia đình sẽ tạo nên một tác động lớn, cùng nhau hướng tới một tương lai xanh và bền vững hơn."
+        "by": "Đại diện HealthyFood chia sẻ:",
+        "text": "Mỗi món quà Eco-gift nhỏ được gửi đi là một lời tri ân, đồng thời là cam kết của HealthyFood trong việc cắt giảm rác thải nhựa. Chúng tôi hy vọng sự thay đổi nhỏ từ chiếc muỗng gỗ, hũ thủy tinh trong mỗi gia đình sẽ tạo nên một tác động lớn, cùng nhau hướng tới một tương lai xanh và bền vững hơn."
       },
       {
         "type": "p",
-        "text": "Chương trình hiện đang nhận được sự hưởng ứng nồng nhiệt từ cộng đồng người tiêu dùng xanh. Hãy cùng An Food tiếp nối hành trình ý nghĩa này bằng cách đặt hàng ngay hôm nay để sở hữu những bộ quà tặng Eco-gift độc quyền!"
+        "text": "Chương trình hiện đang nhận được sự hưởng ứng nồng nhiệt từ cộng đồng người tiêu dùng xanh. Hãy cùng HealthyFood tiếp nối hành trình ý nghĩa này bằng cách đặt hàng ngay hôm nay để sở hữu những bộ quà tặng Eco-gift độc quyền!"
       }
     ],
-    "signature": "Hà My, phóng viên thường trú Đài THAnFood tại 789 Giải Phóng, Phương Liệt, Hà Nội"
+    "signature": "Hà My, phóng viên thường trú Đài TH HealthyFood tại 789 Giải Phóng, Phương Liệt, Hà Nội"
   },
   {
     "id": 3,
     "alias": "chung-nhan-an-toan-ve-sinh-thuc-pham",
-    "icon": "✅",
-    "title": "An Food Chính Thức Đạt Chứng Nhận An Toàn Vệ Sinh Thực Phẩm",
+    "image": "news02",
+    "title": "HealthyFood Chính Thức Đạt Chứng Nhận An Toàn Vệ Sinh Thực Phẩm",
     "category": "Chứng nhận Chất lượng",
     "date": "2026-05-23",
     "author": "Nguyễn Hà My",
-    "summary": "An Food được cấp Giấy chứng nhận cơ sở đủ điều kiện an toàn thực phẩm cho Granola và các dòng hạt dinh dưỡng.",
-    "lead": "(An Food News) – Vừa qua, An Food đã chính thức được cấp Giấy chứng nhận cơ sở đủ điều kiện an toàn thực phẩm. Đây là cột mốc quan trọng, khẳng định sự cam kết cao nhất của An Food về chất lượng và mức độ an toàn trên từng hũ Granola cũng như các dòng hạt dinh dưỡng khi trao đến tay người tiêu dùng.",
+    "summary": "HealthyFood được cấp Giấy chứng nhận cơ sở đủ điều kiện an toàn thực phẩm cho Granola và các dòng hạt dinh dưỡng.",
+    "lead": "(HealthyFood News) – Vừa qua, HealthyFood đã chính thức được cấp Giấy chứng nhận cơ sở đủ điều kiện an toàn thực phẩm. Đây là cột mốc quan trọng, khẳng định sự cam kết cao nhất của HealthyFood về chất lượng và mức độ an toàn trên từng hũ Granola cũng như các dòng hạt dinh dưỡng khi trao đến tay người tiêu dùng.",
     "content": [
       {
         "type": "p",
-        "text": "Đối với ngành công nghiệp thực phẩm nói chung và phân khúc sản phẩm dinh dưỡng, lành mạnh nói riêng, tiêu chuẩn an toàn luôn là thước đo cốt lõi để xây dựng niềm tin nơi khách hàng. Ý thức được trọng trách đó, ngay từ những ngày đầu thành lập, An Food luôn đặt tiêu chí vệ sinh an toàn thực phẩm lên hàng đầu trong mọi quy trình vận hành."
+        "text": "Đối với ngành công nghiệp thực phẩm nói chung và phân khúc sản phẩm dinh dưỡng, lành mạnh nói riêng, tiêu chuẩn an toàn luôn là thước đo cốt lõi để xây dựng niềm tin nơi khách hàng. Ý thức được trọng trách đó, ngay từ những ngày đầu thành lập, HealthyFood luôn đặt tiêu chí vệ sinh an toàn thực phẩm lên hàng đầu trong mọi quy trình vận hành."
       },
       {
         "type": "p",
-        "text": "Việc chính thức nhận được Giấy chứng nhận An toàn Vệ sinh Thực phẩm từ cơ quan chức năng có thẩm quyền là minh chứng rõ ràng cho quá trình nỗ lực không ngừng nghỉ của toàn bộ đội ngũ An Food, đáp ứng trọn vẹn các tiêu chuẩn nghiêm ngặt bao gồm:"
+        "text": "Việc chính thức nhận được Giấy chứng nhận An toàn Vệ sinh Thực phẩm từ cơ quan chức năng có thẩm quyền là minh chứng rõ ràng cho quá trình nỗ lực không ngừng nghỉ của toàn bộ đội ngũ HealthyFood, đáp ứng trọn vẹn các tiêu chuẩn nghiêm ngặt bao gồm:"
       },
       {
         "type": "list",
@@ -132,34 +132,34 @@
       },
       {
         "type": "quote",
-        "by": "An Food khẳng định:",
-        "text": "Chứng nhận An toàn Vệ sinh Thực phẩm không chỉ là một thủ tục pháp lý, mà là lời cam kết bằng danh dự của An Food đối với sức khỏe của cộng đồng. Chúng tôi hiểu rằng, mỗi hũ Granola hay hạt dinh dưỡng được người tiêu dùng lựa chọn cho bữa ăn hàng ngày là một phần trách nhiệm lớn lao mà chúng tôi phải gánh vác."
+        "by": "HealthyFood khẳng định:",
+        "text": "Chứng nhận An toàn Vệ sinh Thực phẩm không chỉ là một thủ tục pháp lý, mà là lời cam kết bằng danh dự của HealthyFood đối với sức khỏe của cộng đồng. Chúng tôi hiểu rằng, mỗi hũ Granola hay hạt dinh dưỡng được người tiêu dùng lựa chọn cho bữa ăn hàng ngày là một phần trách nhiệm lớn lao mà chúng tôi phải gánh vác."
       },
       {
         "type": "p",
-        "text": "Sự kiện đạt chứng nhận lần này sẽ là bệ phóng vững chắc để An Food tiếp tục nâng cao năng lực sản xuất, không ngừng cải tiến chất lượng sản phẩm nhằm mang đến những giải pháp dinh dưỡng lành mạnh, an lành và trọn vẹn nhất cho mọi gia đình Việt."
+        "text": "Sự kiện đạt chứng nhận lần này sẽ là bệ phóng vững chắc để HealthyFood tiếp tục nâng cao năng lực sản xuất, không ngừng cải tiến chất lượng sản phẩm nhằm mang đến những giải pháp dinh dưỡng lành mạnh, an lành và trọn vẹn nhất cho mọi gia đình Việt."
       }
     ],
-    "signature": "Hà My, phóng viên thường trú Đài THAnFood tại 789 Giải Phóng, Phương Liệt, Hà Nội"
+    "signature": "Hà My, phóng viên thường trú Đài TH HealthyFood tại 789 Giải Phóng, Phương Liệt, Hà Nội"
   },
   {
     "id": 4,
     "alias": "ky-niem-1-nam-thanh-lap",
-    "icon": "🎉",
+    "image": "news03",
     "title": "Kỷ Niệm 1 Năm Thành Lập: Hành Trình 365 Ngày Trao Gửi Sức Khỏe Đến Triệu Mâm Cơm Việt",
     "category": "Sự kiện",
     "date": "2026-05-25",
     "author": "Nguyễn Hà My",
-    "summary": "An Food phát động chuỗi sự kiện tri ân \"Hành trình ý nghĩa – Trọn vẹn niềm tin\" nhân cột mốc 1 năm ra mắt.",
-    "lead": "(An Food News) – Đánh dấu cột mốc 1 năm ra mắt và đồng hành cùng người tiêu dùng trên con đường sống khỏe, An Food chính thức phát động chuỗi sự kiện tri ân \"Hành trình ý nghĩa – Trọn vẹn niềm tin\" nhằm gửi lời cảm ơn sâu sắc đến hàng vạn khách hàng thân thiết.",
+    "summary": "HealthyFood phát động chuỗi sự kiện tri ân \"Hành trình ý nghĩa – Trọn vẹn niềm tin\" nhân cột mốc 1 năm ra mắt.",
+    "lead": "(HealthyFood News) – Đánh dấu cột mốc 1 năm ra mắt và đồng hành cùng người tiêu dùng trên con đường sống khỏe, HealthyFood chính thức phát động chuỗi sự kiện tri ân \"Hành trình ý nghĩa – Trọn vẹn niềm tin\" nhằm gửi lời cảm ơn sâu sắc đến hàng vạn khách hàng thân thiết.",
     "content": [
       {
         "type": "p",
-        "text": "Nhìn lại chặng đường 365 ngày qua, từ một thương hiệu non trẻ với khát vọng nâng tầm giá trị các loại hạt dinh dưỡng, An Food đã từng bước chinh phục những khách hàng khó tính nhất bằng chất lượng nguyên bản và sự tử tế trong từng khâu dịch vụ. Từ những hũ Granola giòn rụm đến những hộp hạt sấy vị tự nhiên, An Food tự hào khi trở thành người bạn đồng hành quen thuộc trong mỗi bữa sáng, bữa xế của các gia đình Việt."
+        "text": "Nhìn lại chặng đường 365 ngày qua, từ một thương hiệu non trẻ với khát vọng nâng tầm giá trị các loại hạt dinh dưỡng, HealthyFood đã từng bước chinh phục những khách hàng khó tính nhất bằng chất lượng nguyên bản và sự tử tế trong từng khâu dịch vụ. Từ những hũ Granola giòn rụm đến những hộp hạt sấy vị tự nhiên, HealthyFood tự hào khi trở thành người bạn đồng hành quen thuộc trong mỗi bữa sáng, bữa xế của các gia đình Việt."
       },
       {
         "type": "p",
-        "text": "Trong 1 năm qua, An Food đã đạt được những con số ấn tượng:"
+        "text": "Trong 1 năm qua, HealthyFood đã đạt được những con số ấn tượng:"
       },
       {
         "type": "list",
@@ -180,26 +180,26 @@
       },
       {
         "type": "quote",
-        "by": "Trích lời chia sẻ từ Nhà sáng lập An Food:",
-        "text": "Hành trình 3 tuần qua không dài nhưng đầy thử thách. Tài sản lớn nhất mà An Food có được ngày hôm nay chính là niềm tin của khách hàng. Chuỗi sự kiện tri ân lần này, với hàng loạt chương trình quà tặng đặc biệt, thay cho lời cam kết của chúng tôi: Luôn kiên định với mục tiêu chất lượng và đặt sức khỏe của người tiêu dùng lên hàng đầu."
+        "by": "Trích lời chia sẻ từ Nhà sáng lập HealthyFood:",
+        "text": "Hành trình 3 tuần qua không dài nhưng đầy thử thách. Tài sản lớn nhất mà HealthyFood có được ngày hôm nay chính là niềm tin của khách hàng. Chuỗi sự kiện tri ân lần này, với hàng loạt chương trình quà tặng đặc biệt, thay cho lời cam kết của chúng tôi: Luôn kiên định với mục tiêu chất lượng và đặt sức khỏe của người tiêu dùng lên hàng đầu."
       },
       {
         "type": "p",
-        "text": "Để hòa chung không khí lễ hội, An Food sẽ triển khai chương trình giảm giá trực tiếp và tặng quà tri ân độc quyền cho toàn bộ đơn hàng trên website bắt đầu từ tuần này. Đừng bỏ lỡ cơ hội cùng An Food đón mừng cột mốc ý nghĩa này!"
+        "text": "Để hòa chung không khí lễ hội, HealthyFood sẽ triển khai chương trình giảm giá trực tiếp và tặng quà tri ân độc quyền cho toàn bộ đơn hàng trên website bắt đầu từ tuần này. Đừng bỏ lỡ cơ hội cùng HealthyFood đón mừng cột mốc ý nghĩa này!"
       }
     ],
-    "signature": "Hà My, phóng viên thường trú Đài THAnFood tại 789 Giải Phóng, Phương Liệt, Hà Nội"
+    "signature": "Hà My, phóng viên thường trú Đài TH HealthyFood tại 789 Giải Phóng, Phương Liệt, Hà Nội"
   },
   {
     "id": 5,
     "alias": "talkshow-dinh-duong-hoc-duong",
-    "icon": "🎓",
-    "title": "An Food Đồng Hành Cùng Talkshow \"Dinh Dưỡng Học Đường\": Lan Tỏa Thói Quen Ăn Sạch Cho Thế Hệ Trẻ",
+    "image": "news04",
+    "title": "HealthyFood Đồng Hành Cùng Talkshow \"Dinh Dưỡng Học Đường\": Lan Tỏa Thói Quen Ăn Sạch Cho Thế Hệ Trẻ",
     "category": "Hoạt động Cộng đồng",
     "date": "2026-05-26",
     "author": "Nguyễn Hà My",
-    "summary": "An Food là nhà tài trợ chuỗi talkshow tại các trường đại học, tặng hơn 1.000 phần quà trải nghiệm cho sinh viên.",
-    "lead": "(An Food News) – Với mục tiêu xây dựng nền tảng sức khỏe vững chắc cho thế hệ tương lai, An Food vinh dự trở thành nhà tài trợ và đồng hành chiến lược trong chuỗi Talkshow \"Dinh dưỡng học đường – Kiến tạo tương lai xanh\" diễn ra tại các trường đại học trên địa bàn.",
+    "summary": "HealthyFood là nhà tài trợ chuỗi talkshow tại các trường đại học, tặng hơn 1.000 phần quà trải nghiệm cho sinh viên.",
+    "lead": "(HealthyFood News) – Với mục tiêu xây dựng nền tảng sức khỏe vững chắc cho thế hệ tương lai, HealthyFood vinh dự trở thành nhà tài trợ và đồng hành chiến lược trong chuỗi Talkshow \"Dinh dưỡng học đường – Kiến tạo tương lai xanh\" diễn ra tại các trường đại học trên địa bàn.",
     "content": [
       {
         "type": "p",
@@ -207,7 +207,7 @@
       },
       {
         "type": "p",
-        "text": "Tại chuỗi sự kiện, An Food đã mang đến những hoạt động thực tế đầy thiết thực:"
+        "text": "Tại chuỗi sự kiện, HealthyFood đã mang đến những hoạt động thực tế đầy thiết thực:"
       },
       {
         "type": "list",
@@ -229,25 +229,25 @@
       {
         "type": "quote",
         "by": "Đại diện Ban tổ chức chương trình nhận định:",
-        "text": "Sự đồng hành của các thương hiệu thực phẩm sạch như An Food đóng vai trò rất lớn trong việc đưa lý thuyết dinh dưỡng vào thực tế sinh động. Những sản phẩm ăn liền lành mạnh, tiện lợi chính là giải pháp khả thi nhất để người trẻ bắt đầu thay đổi thói quen của mình."
+        "text": "Sự đồng hành của các thương hiệu thực phẩm sạch như HealthyFood đóng vai trò rất lớn trong việc đưa lý thuyết dinh dưỡng vào thực tế sinh động. Những sản phẩm ăn liền lành mạnh, tiện lợi chính là giải pháp khả thi nhất để người trẻ bắt đầu thay đổi thói quen của mình."
       },
       {
         "type": "p",
-        "text": "Chiến dịch \"Dinh dưỡng học đường\" một lần nữa khẳng định sứ mệnh của An Food: Không chỉ kinh doanh, mà luôn sẵn sàng cống hiến cho các giá trị cộng đồng, vì một thế hệ trẻ Việt Nam khỏe mạnh, năng động và tràn đầy sức sống."
+        "text": "Chiến dịch \"Dinh dưỡng học đường\" một lần nữa khẳng định sứ mệnh của HealthyFood: Không chỉ kinh doanh, mà luôn sẵn sàng cống hiến cho các giá trị cộng đồng, vì một thế hệ trẻ Việt Nam khỏe mạnh, năng động và tràn đầy sức sống."
       }
     ],
-    "signature": "Hà My, phóng viên thường trú Đài THAnFood tại 789 Giải Phóng, Phương Liệt, Hà Nội"
+    "signature": "Hà My, phóng viên thường trú Đài TH HealthyFood tại 789 Giải Phóng, Phương Liệt, Hà Nội"
   },
   {
     "id": 6,
     "alias": "thuc-don-eat-clean-7-ngay",
-    "icon": "📋",
+    "image": "news05",
     "title": "Thực Đơn Eat Clean 7 Ngày: Lấy Lại Vóc Dáng Cân Đối Không Cần Ăn Kiêng Cực Đoan",
     "category": "Cẩm nang Dinh dưỡng",
     "date": "2026-05-24",
     "author": "Nguyễn Hà My",
-    "summary": "Cẩm nang \"Eat Clean 7 ngày\" của An Food giúp quản lý vóc dáng khoa học dựa trên nguyên lý dinh dưỡng cân bằng.",
-    "lead": "(An Food News) – Việc cắt giảm khẩu phần ăn quá mức hoặc nhịn ăn bỏ bữa để giảm cân thường mang lại kết quả ngược: cơ thể suy nhược, rụng tóc và dễ tăng cân trở lại. An Food chính thức ra mắt cẩm nang \"Eat Clean 7 ngày\" – giải pháp quản lý vóc dáng khoa học dựa trên nguyên lý dinh dưỡng cân bằng.",
+    "summary": "Cẩm nang \"Eat Clean 7 ngày\" của HealthyFood giúp quản lý vóc dáng khoa học dựa trên nguyên lý dinh dưỡng cân bằng.",
+    "lead": "(HealthyFood News) – Việc cắt giảm khẩu phần ăn quá mức hoặc nhịn ăn bỏ bữa để giảm cân thường mang lại kết quả ngược: cơ thể suy nhược, rụng tóc và dễ tăng cân trở lại. HealthyFood chính thức ra mắt cẩm nang \"Eat Clean 7 ngày\" – giải pháp quản lý vóc dáng khoa học dựa trên nguyên lý dinh dưỡng cân bằng.",
     "content": [
       {
         "type": "p",
@@ -255,14 +255,14 @@
       },
       {
         "type": "p",
-        "text": "Trong bộ thực đơn 7 ngày được An Food thiết kế riêng cho người bận rộn, các bữa ăn được xây dựng một cách khoa học giúp cơ thể luôn đủ chất nhưng vẫn thâm hụt calo tự nhiên:"
+        "text": "Trong bộ thực đơn 7 ngày được HealthyFood thiết kế riêng cho người bận rộn, các bữa ăn được xây dựng một cách khoa học giúp cơ thể luôn đủ chất nhưng vẫn thâm hụt calo tự nhiên:"
       },
       {
         "type": "list",
         "items": [
           {
             "label": "Bữa sáng tràn đầy năng lượng (3 phút):",
-            "text": "Sử dụng Granola của An Food kết hợp cùng sữa hạt organic hoặc sinh tố trái cây. Bữa ăn giàu carbohydrate phức hợp này giúp giải phóng năng lượng từ từ, giữ cơ thể tỉnh táo suốt buổi sáng."
+            "text": "Sử dụng Granola của HealthyFood kết hợp cùng sữa hạt organic hoặc sinh tố trái cây. Bữa ăn giàu carbohydrate phức hợp này giúp giải phóng năng lượng từ từ, giữ cơ thể tỉnh táo suốt buổi sáng."
           },
           {
             "label": "Bữa trưa và tối cân bằng:",
@@ -276,21 +276,21 @@
       },
       {
         "type": "p",
-        "text": "Bằng việc kiên trì áp dụng thực đơn Eat Clean trong vòng 1 tuần, cơ thể bạn sẽ có những thay đổi rõ rệt: nhẹ nhàng hơn, làn da cải thiện và hệ tiêu hóa hoạt động ổn định hơn. Hãy truy cập website của An Food để tải ngay bộ cẩm nang độc quyền này hoàn toàn miễn phí!"
+        "text": "Bằng việc kiên trì áp dụng thực đơn Eat Clean trong vòng 1 tuần, cơ thể bạn sẽ có những thay đổi rõ rệt: nhẹ nhàng hơn, làn da cải thiện và hệ tiêu hóa hoạt động ổn định hơn. Hãy truy cập website của HealthyFood để tải ngay bộ cẩm nang độc quyền này hoàn toàn miễn phí!"
       }
     ],
-    "signature": "Hà My, phóng viên thường trú Đài THAnFood tại 789 Giải Phóng, Phương Liệt, Hà Nội"
+    "signature": "Hà My, phóng viên thường trú Đài TH HealthyFood tại 789 Giải Phóng, Phương Liệt, Hà Nội"
   },
   {
     "id": 7,
     "alias": "3-tip-dinh-duong-tu-cac-loai-hat",
-    "icon": "💡",
+    "image": "news06",
     "title": "Bỏ Túi 3 Tip Dinh Dưỡng Vàng Từ Các Loại Hạt Để Cơ Thể Hấp Thu Trọn Vẹn Dưỡng Chất",
     "category": "Mẹo Dinh dưỡng",
     "date": "2026-05-24",
     "author": "Nguyễn Hà My",
     "summary": "3 mẹo kết hợp và chọn thời điểm ăn hạt dinh dưỡng để hấp thu tối đa vitamin và khoáng chất.",
-    "lead": "(An Food News) – Các loại hạt dinh dưỡng như hạnh nhân, óc chó, hạt điều hay hạt chia từ lâu đã được ví như \"vũ khí siêu thực phẩm\" cho sức khỏe. Tuy nhiên, ăn thế nào để cơ thể hấp thu được tối đa hàm lượng vitamin và khoáng chất quý giá này thì không phải ai cũng biết. Hãy cùng An Food khám phá 3 mẹo dinh dưỡng cực đơn giản nhưng hiệu quả dưới đây.",
+    "lead": "(HealthyFood News) – Các loại hạt dinh dưỡng như hạnh nhân, óc chó, hạt điều hay hạt chia từ lâu đã được ví như \"vũ khí siêu thực phẩm\" cho sức khỏe. Tuy nhiên, ăn thế nào để cơ thể hấp thu được tối đa hàm lượng vitamin và khoáng chất quý giá này thì không phải ai cũng biết. Hãy cùng HealthyFood khám phá 3 mẹo dinh dưỡng cực đơn giản nhưng hiệu quả dưới đây.",
     "content": [
       {
         "type": "p",
@@ -329,26 +329,26 @@
       },
       {
         "type": "quote",
-        "by": "Lời khuyên từ An Food:",
+        "by": "Lời khuyên từ HealthyFood:",
         "text": "Dinh dưỡng thông minh không nằm ở việc bạn ăn thật nhiều, mà nằm ở việc bạn ăn đúng cách. Chỉ cần thay đổi một chút trong thói quen kết hợp món ăn hàng ngày, bạn đã có thể giúp cơ thể tận dụng tối đa \"nguồn dinh dưỡng xanh\" từ thiên nhiên."
       },
       {
         "type": "p",
-        "text": "Hãy ghé thăm góc sản phẩm của An Food ngay hôm nay để lựa chọn cho mình những hũ hạt dinh dưỡng sấy mộc chuẩn tự nhiên và bắt đầu hành trình ăn uống khoa học nhé!"
+        "text": "Hãy ghé thăm góc sản phẩm của HealthyFood ngay hôm nay để lựa chọn cho mình những hũ hạt dinh dưỡng sấy mộc chuẩn tự nhiên và bắt đầu hành trình ăn uống khoa học nhé!"
       }
     ],
-    "signature": "Hà My, phóng viên thường trú Đài THAnFood tại 789 Giải Phóng, Phương Liệt, Hà Nội"
+    "signature": "Hà My, phóng viên thường trú Đài TH HealthyFood tại 789 Giải Phóng, Phương Liệt, Hà Nội"
   },
   {
     "id": 8,
     "alias": "giai-ma-tao-bon-an-gi",
-    "icon": "🩺",
+    "image": "news07",
     "title": "Giải Mã Cơn Ác Mộng \"Táo Bón\": Ăn Gì Để Hệ Tiêu Hóa Khỏe Mạnh Và Đi Vệ Sinh Bình Thường?",
     "category": "Góc Sức khỏe",
     "date": "2026-05-24",
     "author": "Nguyễn Hà My",
     "summary": "Chất xơ, lợi khuẩn và đủ nước là chìa khóa giúp hệ tiêu hóa hoạt động đều đặn, theo các chuyên gia dinh dưỡng.",
-    "lead": "(An Food News) – Đi vệ sinh không đều đặn, đầy bụng, khó tiêu là những nỗi niềm khó nói của rất nhiều dân văn phòng và những người có chế độ ăn uống ít chất xơ. Các chuyên gia dinh dưỡng khẳng định, chìa khóa vàng để thiết lập lại thói quen đi vệ sinh bình thường chính là việc thay đổi từ chính những gì bạn ăn mỗi ngày.",
+    "lead": "(HealthyFood News) – Đi vệ sinh không đều đặn, đầy bụng, khó tiêu là những nỗi niềm khó nói của rất nhiều dân văn phòng và những người có chế độ ăn uống ít chất xơ. Các chuyên gia dinh dưỡng khẳng định, chìa khóa vàng để thiết lập lại thói quen đi vệ sinh bình thường chính là việc thay đổi từ chính những gì bạn ăn mỗi ngày.",
     "content": [
       {
         "type": "p",
@@ -381,17 +381,17 @@
         "text": "Hãy bắt đầu ngày mới bằng một ly nước ấm, sau đó là một khẩu phần khoảng 30g Granola trộn sữa chua và trái cây. Thói quen đơn giản này sẽ giúp hình thành nhịp sinh học tự nhiên cho đường ruột, giúp bạn duy trì việc đi vệ sinh đều đặn và nhẹ nhàng vào một khung giờ cố định trong ngày."
       }
     ],
-    "signature": "Hà My, phóng viên thường trú Đài THAnFood tại 789 Giải Phóng, Phương Liệt, Hà Nội"
+    "signature": "Hà My, phóng viên thường trú Đài TH HealthyFood tại 789 Giải Phóng, Phương Liệt, Hà Nội"
   },
 
 {
   "id": 9,
   "alias": "goi-y-bua-sang-lanh-manh-cho-nguoi-ban-ron",
-  "icon": "🍓",
+  "image": "news08",
   "title": "5 Gợi Ý Bữa Sáng Lành Mạnh, Nhanh Gọn Cho Người Bận Rộn",
   "category": "Kiến thức dinh dưỡng",
   "date": "2026-05-24",
-  "author": "Ban biên tập An Food",
+  "author": "Ban biên tập HealthyFood",
   "summary": "Khám phá 5 công thức bữa sáng đơn giản với yến mạch, trái cây, sữa chua và các loại hạt để bắt đầu ngày mới đủ năng lượng.",
   "lead": "Một bữa sáng cân bằng không cần chuẩn bị cầu kỳ. Chỉ với những nguyên liệu quen thuộc, bạn có thể tạo ra thực đơn vừa tiện lợi vừa đa dạng cho cả tuần.",
   "content": [
@@ -429,7 +429,7 @@
       ]
     }
   ],
-  "signature": "Ban biên tập An Food"
+  "signature": "Ban biên tập HealthyFood"
 }
 
 ]

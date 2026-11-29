@@ -2,7 +2,7 @@ let newsList = [];
 
 $(document).ready(function () {
 $.ajax({
-    url: "../assets/data/news.json",
+    url: "../assets/data/News.json",
     method: "GET",
     dataType: "json",
 
@@ -65,7 +65,7 @@ function createCard(n) {
         .append($("<p>").addClass("news-date").text(formatDate(n.date) + " · " + n.author));
 
     return $card
-        .append($("<div>").addClass("news-thumb").text(n.icon || "🥗"))
+        .append($("<div>").addClass("news-thumb").append(newsImage(n, "../")))
         .append($info);
 }
 

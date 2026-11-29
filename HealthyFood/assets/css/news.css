@@ -3,64 +3,6 @@
    Dùng biến màu từ main.css
 ========================================= */
 
-/* ===== Header ===== */
-.news-page header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 24px;
-    padding: 18px 5%;
-    background-color: var(--background-color);
-    box-shadow: var(--shadow);
-}
-
-.news-page .logo a {
-    color: var(--primary-color);
-    font-size: 28px;
-    font-weight: bold;
-    text-decoration: none;
-}
-
-.news-page header nav ul {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 28px;
-    list-style: none;
-    margin: 0;
-    padding: 0;
-}
-
-.news-page header nav a {
-    color: var(--primary-color);
-    font-size: 16px;
-    font-weight: 600;
-    text-decoration: none;
-    transition: color 0.2s ease;
-}
-
-.news-page header nav a:hover,
-.news-page header nav a.active {
-    color: var(--primary-hover);
-}
-
-.news-page header button {
-    border: none;
-    border-radius: 8px;
-    padding: 12px 20px;
-    color: var(--button-ink);
-    font-weight: bold;
-    cursor: pointer;
-    transition: background-color 0.2s ease;
-    background: var(--button-blue);
-}
-
-.news-page header button:hover {
-    background: var(--button-hover);
-    color: var(--button-ink);
-}
-
 /* ===== Khung chung ===== */
 #news-list-view,
 #news-detail-view {
@@ -151,12 +93,16 @@
 }
 
 .news-thumb {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    height: 150px;
-    font-size: 56px;
+    height: 190px;
+    overflow: hidden;
     background: linear-gradient(135deg, var(--primary-light), #ead7c9);
+}
+
+.news-thumb img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .news-info {
@@ -166,7 +112,7 @@
     padding: 18px 20px 20px;
 }
 
-.news-category {
+.news-card .news-category {
     align-self: flex-start;
     margin: 0 0 10px;
     padding: 3px 10px;
@@ -184,14 +130,14 @@
     line-height: 1.4;
 }
 
-.news-summary {
+.news-card .news-summary {
     flex: 1;
     margin: 0 0 14px;
     color: var(--text-muted);
     font-size: 15px;
 }
 
-.news-date {
+.news-card .news-date {
     margin: 0;
     color: var(--text-muted);
     font-size: 13px;
@@ -551,7 +497,6 @@
 @media (max-width: 640px) {
     .news-hero h1 { font-size: 30px; }
     .news-article h1 { font-size: 25px; }
-    .news-page header { justify-content: center; }
 }
 
 /* Máy tính bảng: 2 cột */
@@ -566,13 +511,4 @@
     .news-grid {
         grid-template-columns: 1fr;
     }
-}
-
-.news-page header .logo > a::after {
-    content: "";
-    display: block;
-    width: 65%;
-    height: 5px;
-    margin-top: 2px;
-    background: var(--button-blue);
 }
