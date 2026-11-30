@@ -763,6 +763,28 @@ body.workshop-page {
     color: var(--eco);
     cursor: default;
 }
+.sift-icon {
+    font-size: 42px;
+    display: inline-block;
+    margin-bottom: 12px;
+    will-change: transform;
+    user-select: none;
+}
+
+.btn-outline {
+    position: relative;
+    z-index: 2;
+    padding: 12px 24px;
+    background: #FFFFFF;
+    color: var(--maroon);
+    border: 1.5px solid var(--maroon);
+    border-radius: 999px;
+    font-size: 14.5px;
+    font-weight: 800;
+    cursor: pointer;
+    touch-action: manipulation; /* Bấm liên tiếp 3 lần không bị delay hay zoom */
+    user-select: none;
+}
 
 /* Hiệu ứng nhấn xuống nảy nhẹ */
 body :is(button, .btn-primary, .btn-ghost, .btn-outline, .back-link):not(:disabled) {
