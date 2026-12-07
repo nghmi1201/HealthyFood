@@ -423,7 +423,7 @@ body.product-page {
 
 /* Gợi ý lộ trình giảm cân (chỉ hiện khi BMI >= 25) */
 
-.calculator-page .weight-loss-cta {
+.calculator-page .plan-cta {
     display: none;
     margin-top: 18px;
     padding: 16px;
@@ -432,20 +432,20 @@ body.product-page {
     background-color: var(--white);
 }
 
-.calculator-page .weight-loss-cta .cta-title {
+.calculator-page .plan-cta .cta-title {
     margin: 0 0 6px;
     color: var(--primary-color);
     font-weight: bold;
 }
 
-.calculator-page .weight-loss-cta .cta-text {
+.calculator-page .plan-cta .cta-text {
     margin: 0 0 14px;
     color: var(--text-color);
     font-size: 14px;
     line-height: 1.5;
 }
 
-.calculator-page .weight-loss-cta .cta-link {
+.calculator-page .plan-cta .cta-link {
     display: inline-block;
     padding: 12px 20px;
     border-radius: 999px;
@@ -457,11 +457,11 @@ body.product-page {
     transition: background-color 0.2s ease;
 }
 
-.calculator-page .weight-loss-cta .cta-link:hover {
+.calculator-page .plan-cta .cta-link:hover {
     background-color: var(--primary-hover);
 }
 
-.calculator-page .weight-loss-cta .cta-link:focus-visible {
+.calculator-page .plan-cta .cta-link:focus-visible {
     outline: 3px solid var(--button-blue);
     outline-offset: 2px;
 }

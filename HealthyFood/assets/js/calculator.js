@@ -169,6 +169,61 @@
     }
 
     // ==============================
+    // GỢI Ý LỘ TRÌNH THEO BMI
+    // ==============================
+
+    function getPlanSuggestion(bmi) {
+
+        if (bmi < 18.5) {
+            return {
+                goal: "gain",
+                title: "Bạn đang thiếu cân",
+                text: "BMI dưới 18.5 thuộc nhóm thiếu cân. HealthyFood có thể thiết kế lộ trình ăn uống và tập luyện giúp tăng cân lành mạnh, tính sẵn theo chỉ số của bạn, hoàn toàn miễn phí.",
+                linkText: "Xem lộ trình tăng cân →"
+            };
+        }
+
+        if (bmi < 25) {
+            return {
+                goal: "maintain",
+                title: "Bạn đang có cân nặng khỏe mạnh",
+                text: "BMI của bạn nằm trong khoảng bình thường (18.5 - 24.9). HealthyFood có thể gợi ý lộ trình ăn uống và tập luyện giúp bạn giữ cân và duy trì vóc dáng, hoàn toàn miễn phí.",
+                linkText: "Xem lộ trình giữ cân →"
+            };
+        }
+
+        return {
+            goal: "lose",
+            title: "Bạn có thể cải thiện chỉ số này",
+            text: "BMI từ 25 trở lên thuộc nhóm thừa cân. HealthyFood có thể thiết kế lộ trình ăn uống và tập luyện giảm cân an toàn, tính sẵn theo chỉ số của bạn, hoàn toàn miễn phí.",
+            linkText: "Xem lộ trình giảm cân →"
+        };
+
+    }
+
+    function showPlanCta(bmi) {
+
+        const cta = document.getElementById("planCta");
+
+        if (!cta) return;
+
+        const plan = getPlanSuggestion(bmi);
+
+        document.getElementById("planCtaTitle").innerText = plan.title;
+
+        document.getElementById("planCtaText").innerText = plan.text;
+
+        const link = document.getElementById("planCtaLink");
+
+        link.innerText = plan.linkText;
+
+        link.href = "healthy-plan.html?goal=" + plan.goal + "#hp-builder";
+
+        cta.style.display = "block";
+
+    }
+
+    // ==============================
 
     // HIỂN THỊ KẾT QUẢ
 
@@ -228,15 +283,8 @@
 
         document.getElementById("bmiStatus").innerText = status;
 
-        // Gợi ý lộ trình giảm cân khi BMI từ 25 trở lên (nhóm "Thừa cân" và "Béo phì")
-
-        const weightLossCta = document.getElementById("weightLossCta");
-
-        if (weightLossCta) {
-
-            weightLossCta.style.display = bmi >= 25 ? "block" : "none";
-
-        }
+        // Gợi ý lộ trình phù hợp với BMI
+        showPlanCta(bmi);
 
         // Hiện khu vực kết quả
 
@@ -266,99 +314,17 @@
 
         document.getElementById("result").style.display = "none";
 
-        const weightLossCta = document.getElementById("weightLossCta");
+        const planCta = document.getElementById("planCta");
 
-        if (weightLossCta) {
+        if (planCta) {
 
-            weightLossCta.style.display = "none";
+            planCta.style.display = "none";
 
         }
 
     }
 
     // ==============================
-
-    // EVENT
-
-    // ==============================
-
-    document.getElementById("calculateBtn").addEventListener("click", function () {
-
-        // Kiểm tra dữ liệu
-
-        if (!validateCalculator()) {
-
-            return;
-
-        }
-
-        // Lấy dữ liệu từ DOM
-
-        let gender = document.getElementById("gender").value;
-
-        let age = Number(document.getElementById("age").value);
-
-        let weight = Number(document.getElementById("weight").value);
-
-        let height = Number(document.getElementById("height").value);
-
-        let activity = Number(document.getElementById("activity").value);
-
-        // Tính toán
-
-        let bmi = calculateBMI(weight, height);
-
-        let bmr = calculateBMR(
-
-            gender,
-
-            weight,
-
-            height,
-
-            age
-
-        );
-
-        let tdee = calculateTDEE(
-
-            bmr,
-
-            activity
-
-        );
-
-        let healthyWeight =
-
-            calculateHealthyWeight(height);
-
-        // Hiển thị kết quả
-
-        displayResult(
-
-            bmi,
-
-            bmr,
-
-            tdee,
-
-            healthyWeight
-
-        );
-
-    });
-
-    document.getElementById("resetBtn").addEventListener("click", function () {
-
-        resetCalculator();
-
-    });
-
-
-
-
-    //cái này là trà thêm thử để liên kết
- // ==============================
     // EVENT
     // ==============================
 
