@@ -1,0 +1,611 @@
+@import url("./account-menu.css");
+/* =========================================
+   MAIN.CSS - GIAO DIỆN CHUNG HEALTHYFOOD
+   Tông màu đồng bộ với home.css
+========================================= */
+
+
+:root {
+    --button-blue: #80AEE8;
+    --button-hover: #6A9CD7;
+    --button-ink: #5B0015;
+    --primary-color: #5B0015;
+    --primary-hover: #460011;
+    --primary-light: #F7F2E0;
+    --background-color: #F7F2E0;
+    --white: #ffffff;
+    --text-color: #30262a;
+    --text-muted: #716267;
+    --border-color: #decec5;
+    --shadow: 0 4px 16px rgba(81, 28, 44, 0.08);
+}
+
+/* ===== THIẾT LẬP CHUNG ===== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text-color);
+    background-color: var(--background-color);
+    line-height: 1.6;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+/* =========================================
+   TRANG SẢN PHẨM
+========================================= */
+
+#product-filter,
+#product-list,
+#product-detail {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+body.product-page {
+    background-color: var(--background-color) !important;
+    color: var(--text-color);
+}
+
+/* Header trang sản phẩm */
+
+.product-page header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 24px;
+    padding: 18px 5%;
+    background-color: var(--background-color);
+    box-shadow: var(--shadow);
+}
+
+/* Logo */
+
+.product-page header > div:first-child a {
+    color: var(--primary-color);
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Menu */
+
+.product-page header nav ul {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.product-page header nav a {
+    color: var(--primary-color);
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.product-page header nav a:hover {
+    color: var(--primary-hover);
+}
+
+/* Nút giỏ hàng */
+
+.product-page header button {
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    color: var(--button-ink);
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    background: var(--button-blue);
+}
+
+.product-page header button:hover {
+    background: var(--button-hover);
+    color: var(--button-ink);
+}
+
+/* Tiêu đề trang sản phẩm */
+
+.product-page #product-filter {
+    margin: 0 auto;
+    padding: 55px 24px 35px;
+    text-align: center;
+}
+
+.product-page #product-filter h1 {
+    margin: 0 0 15px;
+    color: var(--primary-hover);
+    font-size: 40px;
+}
+
+.product-page #product-filter p {
+    color: var(--text-muted);
+    font-size: 17px;
+}
+
+/* Thanh tìm kiếm và bộ lọc */
+
+.product-tools {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.product-tools input,
+.product-tools select {
+    min-height: 45px;
+    padding: 12px 14px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: var(--white);
+    color: var(--text-color);
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.logo a {
+    color: var(--primary-hover);
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.logo a::before {
+
+}
+
+.main-nav {
+    flex: 1;
+}
+
+.product-tools input:focus,
+.product-tools select:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(128, 0, 32, 0.1);
+}
+
+/* Lưới sản phẩm */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+/* Thẻ sản phẩm */
+
+.product-card {
+    overflow: hidden;
+    border: 1px solid #eaded5;
+    border-radius: 12px;
+    background-color: var(--white);
+    box-shadow: var(--shadow);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(81, 28, 44, 0.13);
+}
+
+.product-image {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    background-color: var(--primary-light);
+}
+
+.product-info {
+    padding: 16px;
+}
+
+.product-category {
+    color: var(--primary-color);
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.product-info h3 {
+    min-height: 48px;
+    color: var(--text-color);
+    font-size: 17px;
+}
+
+.product-description {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2; /* Thêm dòng này để hết cảnh báo vàng */
+    overflow: hidden;
+    min-height: 60px;
+    color: var(--text-muted);
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.6;
+}
+
+.product-price {
+    color: var(--primary-color);
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.stock-status {
+    color: var(--text-muted);
+    font-size: 13px;
+}
+
+/* Nút xem chi tiết */
+
+.detail-button,
+#closeDetail {
+    width: 100%;
+    padding: 11px;
+    border: none;
+    border-radius: 7px;
+    color: var(--button-ink);
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    background: var(--button-blue);
+}
+
+.detail-button:hover,
+#closeDetail:hover {
+    background: var(--button-hover);
+    color: var(--button-ink);
+}
+
+/* =========================================
+   TRANG BMI - BMR - TDEE
+========================================= */
+
+.calculator-page {
+    min-height: 100vh;
+    margin: 0;
+    padding: 40px 20px;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Khung máy tính */
+
+.calculator-page .container {
+    width: 500px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 30px;
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    background-color: var(--white);
+    box-shadow: var(--shadow);
+}
+
+/* Tiêu đề */
+
+.calculator-page h1 {
+    margin-top: 0;
+    margin-bottom: 25px;
+    color: var(--primary-hover);
+    text-align: center;
+    font-size: 30px;
+}
+
+.calculator-page h2 {
+    color: var(--primary-color);
+}
+
+/* Nhóm nhập liệu */
+
+.calculator-page .form-group {
+    margin-bottom: 18px;
+}
+
+.calculator-page label {
+    display: block;
+    margin-bottom: 7px;
+    color: var(--text-color);
+    font-weight: bold;
+}
+
+/* Ô nhập liệu */
+
+.calculator-page input,
+.calculator-page select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 7px;
+    background-color: var(--white);
+    color: var(--text-color);
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.calculator-page input:focus,
+.calculator-page select:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(128, 0, 32, 0.1);
+}
+
+/* Các nút */
+
+.calculator-page .buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.calculator-page button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.calculator-page #calculateBtn {
+    color: var(--button-ink);
+    background: var(--button-blue);
+}
+
+.calculator-page #calculateBtn:hover {
+    background: var(--button-hover);
+    color: var(--button-ink);
+}
+
+.calculator-page #resetBtn {
+    color: var(--button-ink);
+    background: var(--button-blue);
+}
+
+.calculator-page #resetBtn:hover {
+    background: var(--button-hover);
+    color: var(--button-ink);
+}
+
+/* Thông báo lỗi */
+
+.calculator-page #error {
+    margin-top: 12px;
+    color: #c0392b;
+    font-size: 14px;
+}
+
+/* Kết quả */
+
+.calculator-page #result {
+    display: none;
+    margin-top: 24px;
+    padding: 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    background-color: #F7F2E0;
+}
+
+.calculator-page #result h2 {
+    margin-top: 0;
+    color: var(--primary-color);
+}
+
+.calculator-page .result-item {
+    margin: 10px 0;
+    color: var(--text-color);
+}
+
+/* Gợi ý lộ trình giảm cân (chỉ hiện khi BMI >= 25) */
+
+.calculator-page .weight-loss-cta {
+    display: none;
+    margin-top: 18px;
+    padding: 16px;
+    border: 1px solid var(--primary-color);
+    border-radius: 10px;
+    background-color: var(--white);
+}
+
+.calculator-page .weight-loss-cta .cta-title {
+    margin: 0 0 6px;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.calculator-page .weight-loss-cta .cta-text {
+    margin: 0 0 14px;
+    color: var(--text-color);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.calculator-page .weight-loss-cta .cta-link {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 999px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.calculator-page .weight-loss-cta .cta-link:hover {
+    background-color: var(--primary-hover);
+}
+
+.calculator-page .weight-loss-cta .cta-link:focus-visible {
+    outline: 3px solid var(--button-blue);
+    outline-offset: 2px;
+}
+
+/* =========================================
+   RESPONSIVE - MÁY TÍNH BẢNG, ĐIỆN THOẠI
+========================================= */
+
+@media (max-width: 900px) {
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .product-page header {
+        gap: 16px;
+    }
+
+    .product-page header nav ul {
+        gap: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+    .product-page header {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .product-page header nav ul {
+        justify-content: center;
+    }
+
+    .product-page #product-filter h1 {
+        font-size: 30px;
+    }
+
+    .detail-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .calculator-page {
+        padding: 20px 14px;
+    }
+}
+
+@media (max-width: 520px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-tools input {
+        min-width: 100%;
+    }
+
+    .calculator-page .container {
+        padding: 20px;
+    }
+
+    .calculator-page h1 {
+        font-size: 25px;
+    }
+
+    .calculator-page .buttons {
+        flex-direction: column;
+    }
+}
+
+/* Căn giữa nút */
+.view-all-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 40px auto;
+}
+/* Chỉnh màu nút */
+.view-all-container .btn-primary {
+    color: var(--button-ink);
+    border: none;
+    padding: 14px 35px;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    background: var(--button-blue);
+}
+
+/* Hiệu ứng khi di chuột */
+.view-all-container .btn-primary:hover {
+    transform: translateY(-3px);
+    transition: 0.3s;
+    background: var(--button-hover);
+    color: var(--button-ink);
+}
+
+/* Tên tài khoản sau khi đăng nhập */
+.account-name {
+    color: #5B0015;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+/* Nút đổi tài khoản và đăng xuất */
+.account-btn {
+    padding: 8px 12px;
+    margin-left: 6px;
+    background: var(--button-blue);
+    color: var(--button-ink);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.account-btn:hover {
+    background: var(--button-hover);
+    color: var(--button-ink);
+}
+
+.product-page header .account-name { color: var(--primary-color); }
+body #cartToast { background-color: var(--primary-hover); }
+
+/* Nhấn xuống 3px và nảy nhẹ khi thả. */
+body :is(button, .detail-button, .cart-empty a):not(:disabled):not([aria-disabled="true"]) {
+    transition: transform 320ms cubic-bezier(0.2, 1.9, 0.4, 1),
+                background-color 150ms ease, box-shadow 150ms ease;
+}
+body :is(button, .detail-button, .cart-empty a):not(:disabled):not([aria-disabled="true"]):active {
+    transform: translateY(3px) scale(0.97);
+    transition-duration: 0s;
+}
+@media (prefers-reduced-motion: reduce) {
+    body :is(button, .detail-button, .cart-empty a):not(:disabled):not([aria-disabled="true"]),
+    body :is(button, .detail-button, .cart-empty a):not(:disabled):not([aria-disabled="true"]):active {
+        transition: none;
+        transform: none;
+    }
+}
+
+.product-page header > div:first-child > a:first-child::after {
+    content: "";
+    display: block;
+    width: 65%;
+    height: 5px;
+    margin-top: 2px;
+    background: var(--button-blue);
+}
