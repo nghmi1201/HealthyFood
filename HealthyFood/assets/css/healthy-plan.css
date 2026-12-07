@@ -1188,7 +1188,10 @@ body.healthy-plan-page .footer-grid {
     }
 }
 
-/* Header trang lộ trình dùng cùng phông với trang chủ */
+/* =====================================================
+   HEADER TRANG LỘ TRÌNH DÙNG CÙNG PHÔNG VỚI TRANG CHỦ
+===================================================== */
+
 .healthy-plan-page .site-header {
     font-family: "Be Vietnam Pro", Arial, sans-serif;
 }
@@ -1199,4 +1202,364 @@ body.healthy-plan-page .footer-grid {
 
 .healthy-plan-page .site-header .btn-cart {
     font-weight: 700;
+}
+
+
+/* =====================================================
+   15. FOOTER RESPONSIVE
+   iPad và điện thoại: 1 cột
+   Desktop: giữ nguyên 4 cột
+===================================================== */
+
+@media (max-width: 1024px) {
+
+    body.healthy-plan-page footer.site-footer .footer-grid {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        grid-auto-flow: row;
+        gap: 30px;
+        width: 100%;
+    }
+
+    body.healthy-plan-page footer.site-footer .footer-col {
+        display: block;
+        grid-column: 1 / -1;
+        width: 100%;
+        min-width: 0;
+    }
+
+    body.healthy-plan-page footer.site-footer .container {
+        width: calc(100% - 40px);
+        max-width: none;
+        margin: 0 auto;
+    }
+
+    body.healthy-plan-page footer.site-footer .footer-col h4 {
+        height: auto;
+        min-height: 0;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    body.healthy-plan-page footer.site-footer .footer-col p,
+    body.healthy-plan-page footer.site-footer .footer-col li,
+    body.healthy-plan-page footer.site-footer .footer-col a {
+        max-width: 100%;
+        overflow-wrap: anywhere;
+    }
+
+    body.healthy-plan-page footer.site-footer .footer-badges {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 9px;
+        width: 100%;
+    }
+
+    body.healthy-plan-page footer.site-footer .footer-bottom-flex {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    body.healthy-plan-page footer.site-footer .footer-socials {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+}
+
+
+/* =====================================================
+   16. HEADER MOBILE
+   Logo + giỏ hàng ở hàng trên
+   Menu nằm bên dưới
+===================================================== */
+
+@media (max-width: 576px) {
+
+    body.healthy-plan-page .site-header {
+        width: 100%;
+        padding: 8px 10px 0;
+        background: #F7F2E0;
+        border-bottom: 1px solid #e4d9c7;
+    }
+
+    body.healthy-plan-page .site-header .container.navbar {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        grid-template-areas:
+            "logo cart"
+            "nav nav";
+
+        align-items: center;
+        gap: 16px 8px;
+
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        padding: 12px 12px 16px;
+    }
+
+    /* Logo */
+    body.healthy-plan-page .site-header .logo {
+        grid-area: logo;
+        min-width: 0;
+    }
+
+    body.healthy-plan-page .site-header .logo a {
+        display: inline-block;
+        color: #5B0015;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: clamp(25px, 7vw, 32px);
+        font-weight: 800;
+        line-height: 1.2;
+        white-space: nowrap;
+    }
+
+    body.healthy-plan-page .site-header .logo a::after {
+        content: "";
+        display: block;
+        width: 75%;
+        height: 6px;
+        margin-top: 8px;
+        background: #80AEE8;
+    }
+
+    /* Giỏ hàng */
+    body.healthy-plan-page .site-header .header-actions {
+        grid-area: cart;
+        justify-self: end;
+        margin: 0;
+    }
+
+    body.healthy-plan-page .site-header .btn-cart {
+        padding: 12px 16px;
+        border: none;
+        border-radius: 30px;
+        background: #80AEE8;
+        box-shadow: 0 3px 0 rgba(70, 90, 60, 0.2);
+        white-space: nowrap;
+    }
+
+    body.healthy-plan-page .site-header .btn-cart a {
+        color: #5B0015;
+        font-size: 14px;
+        font-weight: 800;
+        text-decoration: none;
+    }
+
+    /* Menu */
+    body.healthy-plan-page .site-header .main-nav {
+        grid-area: nav;
+        display: block;
+        width: 100%;
+        min-width: 0;
+        margin: 0;
+    }
+
+    body.healthy-plan-page .site-header .nav-list {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 12px 18px;
+
+        width: 100%;
+        margin: 0;
+        padding: 4px 0 0;
+        list-style: none;
+    }
+
+    body.healthy-plan-page .site-header .nav-list li {
+        flex: 0 0 auto;
+        margin: 0;
+        padding: 0;
+    }
+
+    body.healthy-plan-page .site-header .nav-list li a {
+        display: inline-block;
+        padding: 4px 0;
+        color: #5B0015;
+        font-size: 14px;
+        font-weight: 700;
+        line-height: 1.5;
+        white-space: nowrap;
+        text-decoration: none;
+    }
+
+    /* Nút đăng nhập */
+    body.healthy-plan-page .site-header .nav-list li a#accountLink {
+        padding: 12px 22px;
+        color: #5B0015;
+        background: #80AEE8;
+        border: 1px solid #5B0015;
+        border-radius: 30px;
+        font-weight: 800;
+    }
+
+
+    /* =================================================
+       FOOTER MOBILE
+       Nền đỏ đô - chữ trắng - xếp một cột
+    ================================================= */
+
+    body.healthy-plan-page footer.site-footer {
+        display: block;
+        width: calc(100% - 12px);
+        max-width: none;
+        margin: 0 6px 6px;
+        padding: 28px 0 0;
+
+        color: #ffffff;
+        background: #5B0015;
+        border: 1px solid #e1d6c8;
+        border-radius: 12px;
+        overflow: hidden;
+        box-sizing: border-box;
+    }
+
+    body.healthy-plan-page footer.site-footer .container {
+        width: calc(100% - 42px);
+        max-width: none;
+        margin: 0 auto;
+        padding: 0;
+    }
+
+    body.healthy-plan-page footer.site-footer .footer-grid {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        grid-auto-flow: row;
+        gap: 30px;
+        width: 100%;
+        padding-bottom: 28px;
+    }
+
+    body.healthy-plan-page footer.site-footer .footer-col {
+        display: block;
+        grid-column: 1 / -1;
+        width: 100%;
+        min-width: 0;
+        margin: 0;
+        padding: 0;
+        color: #ffffff;
+    }
+
+    /* Tiêu đề từng nhóm */
+    body.healthy-plan-page footer.site-footer .footer-col h4 {
+        position: relative;
+        margin: 0 0 24px;
+        padding-bottom: 12px;
+
+        color: #ffffff;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 18px;
+        font-weight: 700;
+        line-height: 1.4;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    /* Gạch xanh dưới tiêu đề */
+    body.healthy-plan-page footer.site-footer .footer-col h4::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 44px;
+        height: 4px;
+        background: #80AEE8;
+        border-radius: 4px;
+    }
+
+    /* Nội dung footer */
+    body.healthy-plan-page footer.site-footer .footer-col p,
+    body.healthy-plan-page footer.site-footer .footer-col li,
+    body.healthy-plan-page footer.site-footer .footer-col a {
+        max-width: 100%;
+        color: #ffffff;
+        font-size: 15px;
+        line-height: 1.8;
+        overflow-wrap: anywhere;
+    }
+
+    body.healthy-plan-page footer.site-footer .footer-col ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    body.healthy-plan-page footer.site-footer .footer-col li {
+        margin-bottom: 10px;
+    }
+
+    body.healthy-plan-page footer.site-footer .footer-col a {
+        text-decoration: none;
+    }
+
+    /* Tiêu đề nhỏ trong nhóm đặt món */
+    body.healthy-plan-page footer.site-footer .footer-col h5 {
+        margin: 18px 0 12px;
+        color: #ffffff;
+        font-size: 15px;
+        font-weight: 800;
+        line-height: 1.5;
+    }
+
+    /* Nhãn GrabFood, ShopeeFood, BeFood */
+    body.healthy-plan-page footer.site-footer .footer-badges {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 9px;
+        width: 100%;
+    }
+
+    body.healthy-plan-page footer.site-footer .footer-badges > * {
+        max-width: 100%;
+    }
+
+    /* Phần cuối footer */
+    body.healthy-plan-page footer.site-footer .footer-bottom-flex {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        text-align: left;
+    }
+
+    body.healthy-plan-page footer.site-footer .footer-socials {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 8px;
+    }
+}
+
+
+/* =====================================================
+   17. ĐIỆN THOẠI MÀN HÌNH NHỎ
+===================================================== */
+
+@media (max-width: 360px) {
+
+    body.healthy-plan-page .site-header .nav-list {
+        column-gap: 12px;
+        row-gap: 10px;
+    }
+
+    body.healthy-plan-page .site-header .nav-list li a {
+        font-size: 13px;
+    }
+
+    body.healthy-plan-page .site-header .btn-cart {
+        padding: 10px 12px;
+    }
+
+    body.healthy-plan-page .site-header .btn-cart a {
+        font-size: 12px;
+    }
+
+    body.healthy-plan-page footer.site-footer .container {
+        width: calc(100% - 32px);
+    }
 }
