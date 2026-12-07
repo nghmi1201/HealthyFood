@@ -390,3 +390,436 @@
 #product-filter > p {
   text-align: center;
 }
+/* =========================================
+   RESPONSIVE RIENG - HEALTHYFOOD PRODUCT
+   ========================================= */
+
+/* Khung noi dung chinh */
+
+.hf-products-page .product-main {
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 24px 40px;
+    box-sizing: border-box;
+}
+
+/* Khung bo loc va danh sach san pham */
+
+.hf-products-page #product-filter,
+.hf-products-page #product-list {
+    width: 100%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+/* Tieu de trang */
+
+.hf-products-page #product-filter {
+    padding: 40px 0 30px;
+    text-align: center;
+}
+
+.hf-products-page #product-filter h1 {
+    font-size: 36px;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+}
+
+.hf-products-page #product-filter > p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Bo loc san pham */
+
+.hf-products-page .product-tools {
+    display: grid;
+    grid-template-columns:
+        minmax(0, 2fr)
+        minmax(0, 1.5fr)
+        minmax(0, 1fr);
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    max-width: 1000px;
+    margin: 24px auto 0;
+}
+
+/* O tim kiem va hai o select */
+
+.hf-products-page .product-tools #search,
+.hf-products-page .product-tools #category,
+.hf-products-page .product-tools #sort {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    min-height: 45px;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Danh sach san pham */
+
+.hf-products-page #product-list {
+    padding: 10px 0 30px;
+}
+
+/* Luoi san pham */
+
+.hf-products-page #productContainer {
+    display: grid !important;
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr)) !important;
+    gap: 24px !important;
+    width: 100%;
+    min-width: 0;
+}
+
+/* The san pham */
+
+.hf-products-page #productContainer .product-card {
+    width: 100% !important;
+    min-width: 0;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+/* Anh san pham */
+
+.hf-products-page .product-card .product-image {
+    width: 100% !important;
+    max-width: 100%;
+    height: auto !important;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+}
+
+/* Thong tin san pham */
+
+.hf-products-page .product-card .product-info {
+    padding: 16px;
+    min-width: 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow-wrap: anywhere;
+}
+
+/* Nut xem chi tiet */
+
+.hf-products-page .product-card .detail-button {
+    width: 100%;
+    min-height: 44px;
+    margin-top: auto;
+    box-sizing: border-box;
+    white-space: normal;
+    text-align: center;
+}
+/* =========================================
+   PRODUCT DETAIL
+   ========================================= */
+
+.hf-product-detail-page .detail-page-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 24px;
+    box-sizing: border-box;
+}
+
+.hf-product-detail-page .detail-layout {
+    display: flex;
+    align-items: flex-start;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.hf-product-detail-page .detail-image-col,
+.hf-product-detail-page .detail-info-col {
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.hf-product-detail-page .detail-image-col img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+}
+
+.hf-product-detail-page .detail-info-col {
+    overflow-wrap: anywhere;
+}
+
+/* Gia san pham */
+
+.hf-product-detail-page .price {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 10px;
+}
+
+/* Khu vuc mua hang */
+
+.hf-product-detail-page .buy-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+}
+
+/* Bo tang giam so luong */
+
+.hf-product-detail-page .qty {
+    display: flex;
+    align-items: center;
+    max-width: 100%;
+}
+
+.hf-product-detail-page #qtyMinus,
+.hf-product-detail-page #qtyPlus {
+    min-width: 40px;
+    min-height: 44px;
+}
+
+.hf-product-detail-page #qtyInput {
+    width: 55px;
+    min-width: 0;
+    min-height: 44px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* Nut mua hang */
+
+.hf-product-detail-page #btnAddCart,
+.hf-product-detail-page #btnBuyNow {
+    max-width: 100%;
+    min-height: 44px;
+    white-space: normal;
+    box-sizing: border-box;
+}
+/* =========================================
+   TABLET - 992PX
+   ========================================= */
+
+@media screen and (max-width: 992px) {
+
+    .hf-products-page #productContainer {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr)) !important;
+        gap: 18px !important;
+    }
+
+    .hf-products-page .product-main {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .hf-product-detail-page .detail-layout {
+        gap: 25px;
+        padding: 20px;
+    }
+}
+
+
+/* =========================================
+   MOBILE - 768PX
+   ========================================= */
+
+@media screen and (max-width: 768px) {
+
+    /* PRODUCT */
+
+    .hf-products-page .product-main {
+        padding: 0 16px 30px;
+    }
+
+    .hf-products-page #product-filter {
+        padding: 24px 0;
+    }
+
+    .hf-products-page #product-filter h1 {
+        font-size: 26px;
+    }
+
+    .hf-products-page #product-filter > p {
+        font-size: 14px;
+    }
+
+    .hf-products-page .product-tools {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        margin-top: 16px;
+    }
+
+    .hf-products-page .product-tools #search,
+    .hf-products-page .product-tools #category,
+    .hf-products-page .product-tools #sort {
+        width: 100%;
+        font-size: 16px;
+        min-height: 44px;
+    }
+
+    .hf-products-page #productContainer {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr)) !important;
+        gap: 14px !important;
+    }
+
+    /* PRODUCT DETAIL */
+
+    .hf-product-detail-page .detail-page-container {
+        margin: 20px auto;
+        padding: 0 16px;
+    }
+
+    .hf-product-detail-page .breadcrumb {
+        font-size: 13px;
+        line-height: 1.5;
+        overflow-wrap: anywhere;
+    }
+
+    .hf-product-detail-page .detail-layout {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+        padding: 16px;
+    }
+
+    .hf-product-detail-page .detail-image-col,
+    .hf-product-detail-page .detail-info-col {
+        width: 100%;
+        max-width: 100%;
+        flex: auto;
+    }
+
+    .hf-product-detail-page .detail-info-col h1 {
+        font-size: 24px;
+        line-height: 1.4;
+    }
+
+    .hf-product-detail-page .price {
+        font-size: 22px;
+    }
+
+    .hf-product-detail-page .description,
+    .hf-product-detail-page .meta-info {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+}
+
+
+/* =========================================
+   SMALL MOBILE - 576PX
+   ========================================= */
+
+@media screen and (max-width: 576px) {
+
+    .hf-products-page .product-main {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .hf-products-page #product-filter h1 {
+        font-size: 22px;
+    }
+
+    .hf-products-page #product-list h2 {
+        font-size: 20px;
+    }
+
+    .hf-products-page #productContainer {
+        gap: 10px !important;
+    }
+
+    .hf-products-page .product-card .product-info {
+        padding: 10px;
+    }
+
+    .hf-products-page .product-card h3 {
+        font-size: 15px;
+        line-height: 1.4;
+        min-height: 0;
+    }
+
+    .hf-products-page .product-category {
+        font-size: 11px;
+    }
+
+    .hf-products-page .product-description {
+        font-size: 13px;
+        min-height: 0;
+    }
+
+    .hf-products-page .product-price {
+        font-size: 16px;
+    }
+
+    .hf-products-page .detail-button {
+        font-size: 13px;
+        padding: 10px 6px;
+    }
+
+    /* PRODUCT DETAIL */
+
+    .hf-product-detail-page .detail-page-container {
+        padding: 0 12px;
+    }
+
+    .hf-product-detail-page .detail-layout {
+        padding: 12px;
+        gap: 16px;
+    }
+
+    .hf-product-detail-page .detail-info-col h1 {
+        font-size: 20px;
+    }
+
+    .hf-product-detail-page .buy-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hf-product-detail-page .qty {
+        align-self: flex-start;
+    }
+
+    .hf-product-detail-page #btnAddCart,
+    .hf-product-detail-page #btnBuyNow {
+        width: 100%;
+        padding: 12px;
+        font-size: 15px;
+    }
+}
+
+
+/* =========================================
+   EXTRA SMALL MOBILE - 360PX
+   ========================================= */
+
+@media screen and (max-width: 360px) {
+
+    .hf-products-page #productContainer {
+        grid-template-columns: 1fr !important;
+    }
+
+    .hf-products-page #product-filter h1 {
+        font-size: 20px;
+    }
+
+    .hf-product-detail-page .detail-info-col h1 {
+        font-size: 18px;
+    }
+}
