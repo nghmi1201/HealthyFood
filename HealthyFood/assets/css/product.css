@@ -386,7 +386,3 @@
     background-color: var(--button-hover, #6a9cd7) !important;
     color: var(--button-ink, #5b0015) !important;
 }
-#product-filter h1,
-#product-filter > p {
-  text-align: center;
-}

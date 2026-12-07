@@ -1,0 +1,233 @@
+
+/* Khung nút chính và nút phụ. Giữ kích thước của nút +/- và nút đóng. */
+.btn, .detail-button, .btn-buy-now, .btn-add-cart, .cart-empty a,
+.submit-btn, .auth-tabs button, .calculator-page button, .contact-form button,
+.product-page header button, .news-page header button, .btn-block,
+.btn-outline, .tool-row button, .account-btn, .hf-chat-toggle, .hf-chat-send {
+    border-radius: 999px;
+    font-weight: 700;
+}
+
+.btn-primary, .detail-button, .btn-buy-now, .submit-btn, .btn-order,
+.hf-chat-toggle, .hf-chat-send, .auth-tabs button.active {
+    background: var(--hf-green);
+    color: white;
+}
+
+.btn-primary:hover, .btn-buy-now:hover, .submit-btn:hover,
+.hf-chat-toggle:hover, .hf-chat-send:hover {
+    background: var(--hf-deep);
+    color: white;
+}
+
+.banner-inner .btn-primary + .btn-primary, .btn-add-cart,
+.auth-tabs button:not(.active), .calculator-page #resetBtn, .tool-row button {
+    background: #fff6f9;
+    border: 1px solid var(--hf-green);
+    color: var(--hf-green);
+}
+
+.banner-inner .btn-primary + .btn-primary:hover,
+.btn-add-cart:hover:not(:disabled), .auth-tabs button:not(.active):hover,
+.calculator-page #resetBtn:hover, .tool-row button:hover {
+    background: var(--hf-pink);
+}
+
+.site-header .btn-cart, .product-page header button, .news-page header button,
+header .account-btn {
+    background: var(--hf-pink);
+    color: var(--hf-deep);
+}
+
+.site-header .btn-cart:hover, .product-page header button:hover,
+.news-page header button:hover, header .account-btn:hover {
+    background: var(--hf-rose);
+}
+
+.game-btn {
+    width: 55px;
+    height: 55px;
+    padding: 0;
+    overflow: hidden;
+    border: 2px solid white;
+    border-radius: 50%;
+    background: var(--hf-green);
+    color: white;
+    cursor: pointer;
+}
+.game-btn img { width: 100%; height: 100%; object-fit: cover; }
+
+/* Bóng sát cạnh dưới tạo chiều sâu. Khi nhấn, nút hạ 3px và co nhẹ.
+   Khi thả, đường cong --hf-spring đưa nút vượt vị trí ban đầu rồi trở về. */
+body :is(button, .btn, .detail-button, .cart-empty a, .close-game):not(:disabled):not([aria-disabled="true"]) {
+    translate: 0 0;
+    scale: 1;
+    box-shadow: 0 3px 0 var(--hf-button-edge, rgba(4, 53, 28, .30));
+    transition: translate 320ms var(--hf-spring), scale 320ms var(--hf-spring),
+                background-color 140ms ease, box-shadow 140ms ease;
+}
+
+.qty, .hf-chat-close, .close-game {
+    --hf-button-edge: transparent;
+}
+
+/* Ghi đè hiệu ứng trượt lên khi rê chuột có sẵn trên .btn. */
+.btn:hover { transform: none; }
+
+body :is(button, .btn, .detail-button, .cart-empty a, .close-game):not(:disabled):not([aria-disabled="true"]):active {
+    translate: 0 3px;
+    scale: .97;
+    box-shadow: 0 0 0 transparent;
+    transition-duration: 0s;
+}
+
+body :is(button, a):focus-visible {
+    outline: 3px solid var(--hf-green);
+    outline-offset: 3px;
+}
+
+header :is(button, a):focus-visible, footer a:focus-visible, .hf-chat-close:focus-visible {
+    outline-color: var(--hf-rose);
+}
+
+@media (max-width: 768px) {
+    .product-tools { flex-wrap: wrap; gap: 10px; }
+    .product-tools :is(input, select) { flex: 1 1 180px; min-width: 0; max-width: 100%; }
+    .banner-inner .btn { margin-bottom: 8px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .floating-game-container { animation: none; }
+
+    body :is(button, .btn, .detail-button, .cart-empty a, .close-game):not(:disabled):not([aria-disabled="true"]) {
+        transition: none;
+        translate: none;
+        scale: none;
+    }
+    body :is(button, .btn, .detail-button, .cart-empty a, .close-game):not(:disabled):not([aria-disabled="true"]):active {
+        translate: none;
+        scale: none;
+    }
+}
+/* ĐỒNG BỘ FOOTER CHO TOÀN BỘ WEBSITE */
+.site-footer {
+  background-color: #5B0015 !important;
+  color: #fff4ec !important;
+  padding-top: 60px !important;
+  font-family: "Be Vietnam Pro", Arial, sans-serif !important;
+  font-size: 14px !important;
+  line-height: 1.6 !important;
+}
+
+.site-footer .container {
+  width: min(1200px, 92%) !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  padding: 0 20px !important;
+}
+
+.site-footer .footer-grid {
+  display: grid !important;
+  grid-template-columns: 1.3fr 1fr 1fr 1.15fr !important;
+  gap: 32px !important;
+  padding-bottom: 45px !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12) !important;
+  align-items: start !important;
+}
+
+.site-footer .footer-col h4 {
+  color: #FFFFFF !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  height: 36px !important;
+  margin: 0 0 18px 0 !important;
+  padding-bottom: 10px !important;
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  white-space: nowrap !important;
+}
+
+.site-footer .footer-col h4::after {
+  content: "" !important;
+  position: absolute !important;
+  left: 0 !important;
+  bottom: 0 !important;
+  width: 36px !important;
+  height: 3px !important;
+  background-color: #80AEE8 !important;
+  border-radius: 2px !important;
+}
+
+.site-footer .footer-col h4.footer-logo {
+  font-size: 24px !important;
+  font-weight: 800 !important;
+  text-transform: none !important;
+}
+
+.site-footer .footer-col h4.footer-logo span {
+  color: #80AEE8 !important;
+}
+
+.site-footer .footer-contact,
+.site-footer .footer-links {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.site-footer .footer-contact li,
+.site-footer .footer-links li {
+  margin-bottom: 10px !important;
+}
+
+.site-footer .footer-links li span,
+.site-footer .footer-contact li span,
+.site-footer .footer-socials span {
+  color: inherit !important;
+  text-decoration: none !important;
+  cursor: default !important;
+}
+
+.site-footer .footer-badges {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 8px !important;
+}
+
+.site-footer .footer-badges .badge {
+  background: #80AEE8 !important;
+  color: #5B0015 !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  padding: 6px 12px !important;
+  border-radius: 6px !important;
+  cursor: default !important;
+  user-select: none !important;
+}
+
+.site-footer .footer-badges .pay-tag {
+  background-color: rgba(255, 255, 255, 0.08) !important;
+  border: 1px solid rgba(255, 255, 255, 0.22) !important;
+  padding: 5px 12px !important;
+  border-radius: 6px !important;
+  font-size: 12px !important;
+  color: #FFFFFF !important;
+}
+
+.site-footer .footer-bottom {
+  background-color: #460011 !important;
+  padding: 20px 0 !important;
+  font-size: 13px !important;
+  color: #e7cfc4 !important;
+}
+
+.site-footer .footer-bottom-flex {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 15px !important;
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "c9278eef-eaaa-44ad-9509-2c492beae5f6",
+    "fullName": "Nguyen Van A",
+    "email": "vana@example.com",
+    "phone": "0912345678",
+    "passwordHash": "$2b$12$BVv3Sn4133QioYti3X0NP.XMQXT7RzWV7Rp.rt5DFleCBvQveFDE6",
+    "createdAt": "2026-11-13T10:45:00.894Z"
+  },
+  {
+    "id": "cd1de1ac-c00e-4e5a-a0d7-abd13500773e",
+    "fullName": "Duy Anh Nguyễn",
+    "email": "duyanhnr10@gmail.com",
+    "phone": "0916845586",
+    "passwordHash": "$2b$12$Hhkd9srdnhraWSvV7TjgU.TUdWImpaoa3tK2ghjlJOehZ4ys6PA/G",
+    "createdAt": "2026-11-13T14:32:04.149Z"
+  },
+  {
+    "id": "51addaad-8021-4a08-b46b-f2fa8ecc6738",
+    "fullName": "Hà My",
+    "email": "hamy123@gmail.com",
+    "phone": "0392042321",
+    "passwordHash": "$2b$12$pCvBtmlYvQ19ymPd2Nn0Negj4bgFLbIFgaNV96wNcycnJ/2vOL.Ru",
+    "createdAt": "2026-11-15T06:40:11.403Z"
+  },
+  {
+    "id": "4d097c63-717e-402b-86de-a2d0fb11d8e3",
+    "fullName": "việt bảo",
+    "email": "bachahui@gmail.com",
+    "phone": "0916845586",
+    "passwordHash": "$2b$12$UZt1IE28GyaZpXzhbiYYxuh/2uddX8ToyPnckVWx8wb1aJ76X4yfq",
+    "createdAt": "2026-11-16T03:48:07.061Z"
+  },
+  {
+    "id": "62e4e62f-64d2-4a0b-b89d-77e2a00db9a9",
+    "fullName": "Thu Trà My",
+    "email": "traancut@gmail.hihi",
+    "phone": "0392042321",
+    "passwordHash": "$2b$12$Wl7.aF6wBj.AltG6qQdbMOI0FO0YkTclZvJRyQRJ1eWhF9xynqeSS",
+    "createdAt": "2026-11-22T14:27:21.414Z"
+  },
+  {
+    "id": "3aa9a287-3617-46d7-bf48-a700248560e8",
+    "fullName": "Hà My",
+    "email": "hamy1234@gmail.com",
+    "phone": "0916845586",
+    "passwordHash": "$2b$12$UCyCmIHooEf9.hLLwmFm6e7lCS9r3jYMOT450RgVloz5PuVa1wP.S",
+    "createdAt": "2026-11-23T02:42:29.547Z"
+  },
+  {
+    "id": "e6c8a656-2d54-46b7-b643-31ddf50faccd",
+    "fullName": "PHÙNG THỊ THU TRÀ",
+    "email": "traphungthithu@gmail.com",
+    "phone": "0886608554",
+    "passwordHash": "$2b$12$6hBcKfBdEJcE5A0DTKXEy.Y9Hker.V20ZD8aIm6bG3Zsf4KErh9G.",
+    "createdAt": "2026-11-26T05:43:19.897Z"
+  }
+]

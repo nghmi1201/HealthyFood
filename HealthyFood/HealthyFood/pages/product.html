@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HealthyFood - Trang Sản Phẩm</title>
+  <!-- Font chữ -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&family=Playfair+Display:wght@900&display=swap">
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <link rel="stylesheet" href="../assets/css/product.css">
+   <link rel="stylesheet" href="../assets/css/home.css">
+  <link rel="stylesheet" href="../assets/css/theme.css">
+  
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container navbar">
+      <div class="logo">
+        <a href="../index.html">HealthyFood</a>
+      </div>
+      <nav class="main-nav">
+        <ul class="nav-list">
+          <li><a href="../index.html">Trang chủ</a></li>
+          <li><a href="../index.html#about">Giới thiệu</a></li>
+          <li><a href="product.html">Sản phẩm</a></li>
+          <li><a href="../index.html#news">Tin tức</a></li>
+          <li><a href="contact.html">Liên hệ</a></li>
+          <li><a href="healthy-plan.html">Lộ trình cá nhân</a></li>
+          <li><a href="login.html" id="accountLink">Đăng nhập</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="btn btn-cart">Giỏ hàng (0)</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO BANNER CHỈ HIỂN THỊ ẢNH (NẰM DƯỚI HEADER) -->
+  <section class="hero-banner">
+    <img src="../assets/images/bnner.jpg" alt="Banner HealthyFood">
+  </section>
+
+  <main>
+    <!-- BỘ LỌC SẢN PHẨM -->
+    <section id="product-filter">
+      <h1>Danh sách sản phẩm HealthyFood</h1>
+      <p>Lựa chọn thực phẩm lành mạnh cho bữa ăn hằng ngày của bạn.</p>
+
+      <div class="product-tools">
+        <input type="search" id="search" placeholder="Tìm kiếm sản phẩm..." aria-label="Tìm kiếm sản phẩm">
+
+        <select id="category" aria-label="Lọc theo danh mục">
+          <option value="all">Tất cả danh mục</option>
+          <option value="food">Đồ ăn tốt cho sức khỏe</option>
+          <option value="drink">Đồ uống tốt cho sức khỏe</option>
+          <option value="dry-food">Đồ khô tốt cho sức khỏe</option>
+          <option value="snack">Đồ ăn vặt tốt cho sức khỏe</option>
+        </select>
+
+        <select id="sort" aria-label="Sắp xếp giá">
+          <option value="default">Mặc định</option>
+          <option value="price-asc">Giá thấp đến cao</option>
+          <option value="price-desc">Giá cao đến thấp</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- DANH SÁCH SẢN PHẨM -->
+    <section id="product-list">
+      <h2>Tất cả sản phẩm</h2>
+      <p id="productCount">Đang tải sản phẩm...</p>
+      <div id="productContainer" class="product-grid"></div>
+    </section>
+  </main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    
+    <!-- Cột 1: Thông tin thương hiệu -->
+    <div class="footer-col">
+      <h4 class="footer-logo">Healthy<span>Food</span></h4>
+      <p class="footer-slogan">"Tròn vị thiên nhiên – Trọn vẹn sức khỏe"</p>
+      <p class="footer-desc">
+        Chuyên cung cấp các bữa ăn dinh dưỡng, nguyên liệu hữu cơ tươi sạch mỗi ngày, giúp bạn duy trì vóc dáng và lối sống lành mạnh.
+      </p>
+      <ul class="footer-contact">
+        <li>📍 <strong>Địa chỉ:</strong> Số 12, Chùa Bộc, Đống Đa, Hà Nội</li>
+        <li>📞 <strong>Hotline:</strong> <span>0827 827 564</span></li>
+        <li>✉️ <strong>Email:</strong> <span>27A4043361@hvnh.edu.vn</span></li>
+        <li>⏰ <strong>Mở cửa:</strong> 07:30 – 21:30 (Thứ 2 - Chủ Nhật)</li>
+      </ul>
+    </div>
+
+    <!-- Cột 2: Thực đơn & Khám phá -->
+    <div class="footer-col">
+      <h4>Thực Đơn</h4>
+      <ul class="footer-links">
+        <li><span>Thực đơn Eat Clean hàng ngày</span></li>
+        <li><span>Gói ăn giảm cân / Tăng cơ</span></li>
+        <li><span>Salad &amp; Nước ép Detox</span></li>
+        <li><span>Tính chỉ số Calo (TDEE / BMI)</span></li>
+        <li><span>Câu chuyện thương hiệu</span></li>
+        <li><span>Blog sống xanh &amp; Dinh dưỡng</span></li>
+      </ul>
+    </div>
+
+    <!-- Cột 3: Hỗ trợ & Chính sách -->
+    <div class="footer-col">
+      <h4>Hỗ Trợ Khách Hàng</h4>
+      <ul class="footer-links">
+        <li><span>Hướng dẫn đặt hàng &amp; Thanh toán</span></li>
+        <li><span>Chính sách giao hàng hỏa tốc</span></li>
+        <li><span>Cam kết tươi sạch &amp; Hoàn tiền</span></li>
+        <li><span>Chính sách bảo mật thông tin</span></li>
+        <li><span>Điều khoản dịch vụ</span></li>
+        <li><span>Câu hỏi thường gặp (Q&amp;A)</span></li>
+      </ul>
+    </div>
+
+    <!-- Cột 4: Nhận ưu đãi & Kênh đặt món -->
+    <div class="footer-col">
+      <h4>Phương thức đặt món</h4>
+      
+      <h5>Đặt món qua ứng dụng</h5>
+      <div class="footer-badges">
+        <span class="badge grab">GrabFood</span>
+        <span class="badge shopee">ShopeeFood</span>
+        <span class="badge be">BeFood</span>
+      </div>
+
+      <h5>Phương thức thanh toán</h5>
+      <div class="footer-badges">
+        <span class="pay-tag">Tiền mặt</span>
+        <span class="pay-tag">Chuyển khoản ngân hàng</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Thanh bản quyền dưới cùng -->
+  <div class="footer-bottom">
+    <div class="container footer-bottom-flex">
+      <div>
+        <p>&copy; 2026 <strong>HealthyFood</strong>. All rights reserved.</p>
+        <p class="footer-cert">Chứng nhận An toàn Vệ sinh Thực phẩm | Nguyên liệu chuẩn VietGAP</p>
+      </div>
+      <div class="footer-socials">
+        <span>Facebook</span>
+        <span>•</span>
+        <span>Instagram</span>
+        <span>•</span>
+        <span>TikTok</span>
+        <span>•</span>
+      </div>
+    </div>
+  </div>
+</footer>
+  <script src="../assets/js/cart.js"></script>
+  <script src="../assets/js/jquery.min.js"></script>
+  <script src="../assets/js/products.js"></script>
+  <script src="../assets/js/account-menu.js"></script>
+
+</body>
+</html>

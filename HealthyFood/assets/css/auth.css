@@ -178,3 +178,27 @@ body :is(button, .detail-button, .cart-empty a):not(:disabled):not([aria-disable
     outline: 3px solid #5B0015;
     outline-offset: 3px;
 }
+
+
+/* Kiểu chữ thanh đầu trang HealthyFood */
+header.auth-header > a:first-child {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 27px;
+    font-weight: 800;
+}
+
+header.auth-header > a:not(:first-child) {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+@media (max-width: 600px) {
+    header.auth-header > a:first-child {
+        font-size: 25px;
+    }
+
+    header.auth-header > a:not(:first-child) {
+        font-size: 13px;
+    }
+}

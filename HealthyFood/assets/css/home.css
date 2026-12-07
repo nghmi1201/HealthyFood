@@ -2054,5 +2054,51 @@ header .account-box .account-avatar { cursor: pointer; }
     object-fit: cover !important;
 }
 
-/* Ảnh tin tức ở trang chủ: phủ kín khung, không chừa padding */
-.news-img.has-photo { padding: 0; }
+
+
+/* Kiểu chữ thanh đầu trang HealthyFood */
+header.site-header .logo a {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 27px;
+    font-weight: 800;
+}
+
+header.site-header .main-nav .nav-list > li > a {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+header.site-header .header-actions .btn-cart,
+header.site-header .header-actions .btn-cart a {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+header.site-header .account-box .account-avatar,
+header.site-header .hf-account .hf-avatar {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+header.site-header #accountDropdown > a,
+header.site-header #accountDropdown > button,
+header.site-header .hf-account .hf-account-list > :is(a, button):not([hidden]) {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+@media (max-width: 600px) {
+    header.site-header .logo a {
+        font-size: 25px;
+    }
+
+    header.site-header .main-nav .nav-list > li > a,
+    header.site-header .header-actions .btn-cart,
+    header.site-header .header-actions .btn-cart a {
+        font-size: 13px;
+    }
+}

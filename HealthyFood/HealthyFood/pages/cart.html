@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HealthyFood - Giỏ Hàng</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <link rel="stylesheet" href="../assets/css/cart.css">
+</head>
+<body class="product-page">
+
+  <!-- HEADER -->
+  <header>
+    <div>
+      <a href="../index.html">HealthyFood</a>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Trang chủ</a></li>
+        <li><a href="../index.html#about">Giới thiệu</a></li>
+        <li><a href="product.html">Sản phẩm</a></li>
+        <li><a href="../index.html#benefits">Lợi ích</a></li>
+        <li><a href="../index.html#news">Tin tức</a></li>
+      </ul>
+    </nav>
+    <div>
+      <button type="button">Giỏ hàng (0)</button>
+    </div>
+  </header>
+
+  <main class="cart-page-container">
+
+    <!-- Giỏ hàng trống -->
+    <section id="cartEmpty" class="cart-box cart-empty" hidden>
+      <h1>Giỏ hàng của bạn đang trống</h1>
+      <p>Chọn vài món tốt cho sức khỏe rồi quay lại đây để đặt hàng.</p>
+      <a href="product.html">Xem sản phẩm</a>
+    </section>
+
+    <!-- Đặt hàng thành công -->
+    <section id="orderDone" class="cart-box order-done" hidden></section>
+
+    <div id="cartLayout" class="cart-layout">
+
+      <div>
+        <!-- Danh sách sản phẩm -->
+        <section class="cart-box">
+          <div class="cart-bar">
+            <h1>Giỏ hàng của bạn</h1>
+            <a class="cart-back" href="product.html">&lsaquo; Mua thêm sản phẩm khác</a>
+          </div>
+          <div style="text-align: right;">
+            <button type="button" id="clearCart" class="btn-outline">Xóa giỏ hàng</button>
+          </div>
+          <div id="cartItems"></div>
+        </section>
+
+        <form id="orderForm" novalidate>
+          <!-- Thông tin khách hàng -->
+          <section class="cart-box">
+            <h2>Thông tin khách hàng</h2>
+            <div class="form-grid">
+              <div class="field full">
+                <label for="fullName">Họ tên <b>*</b></label>
+                <input type="text" id="fullName" name="fullName" autocomplete="name">
+                <span class="error">Vui lòng nhập họ tên.</span>
+              </div>
+              <div class="field">
+                <label for="phone">Số điện thoại <b>*</b></label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel">
+                <span class="error">Nhập số điện thoại 10 số, ví dụ 0912345678.</span>
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email">
+                <span class="error">Email chưa đúng định dạng.</span>
+              </div>
+              <div class="field full">
+                <label for="address">Địa chỉ <b>*</b></label>
+                <input type="text" id="address" name="address" autocomplete="street-address" placeholder="Số nhà, tên đường, phường/xã">
+                <span class="error">Vui lòng nhập địa chỉ nhận hàng.</span>
+              </div>
+              <div class="field">
+                <label for="province">Tỉnh/Thành phố</label>
+                <select id="province"></select>
+              </div>
+              <div class="field">
+                <label for="district">Quận/Huyện</label>
+                <select id="district" disabled></select>
+              </div>
+              <div class="field full">
+                <label for="note">Ghi chú</label>
+                <textarea id="note" name="note" placeholder="Thời gian nhận hàng, lưu ý khi giao..."></textarea>
+              </div>
+            </div>
+
+            <label class="check-line">
+              <input type="checkbox" id="needInvoice">
+              Yêu cầu xuất hóa đơn công ty
+            </label>
+
+            <div id="companyFields" class="form-grid" hidden>
+              <div class="field full">
+                <label for="company">Tên công ty <b>*</b></label>
+                <input type="text" id="company" autocomplete="organization">
+                <span class="error">Vui lòng nhập tên công ty.</span>
+              </div>
+              <div class="field">
+                <label for="taxCode">Mã số thuế <b>*</b></label>
+                <input type="text" id="taxCode" inputmode="numeric">
+                <span class="error">Mã số thuế gồm 10 hoặc 13 chữ số.</span>
+              </div>
+              <div class="field">
+                <label for="companyAddress">Địa chỉ công ty</label>
+                <input type="text" id="companyAddress">
+              </div>
+            </div>
+          </section>
+
+          <!-- Phương thức thanh toán -->
+          <section class="cart-box">
+            <h2>Phương thức thanh toán</h2>
+
+            <div class="pay-tabs">
+              <label class="pay-tab active" id="tabCod">
+                <input type="radio" name="payment" value="cod" checked>
+                Thanh toán khi nhận hàng
+              </label>
+              <label class="pay-tab" id="tabQr">
+                <input type="radio" name="payment" value="qr">
+                Chuyển tiền QR
+              </label>
+            </div>
+
+            <div id="payCod" class="pay-panel">
+              <p>Bạn thanh toán bằng tiền mặt khi nhận hàng.</p>
+            </div>
+
+            <div id="payQr" class="pay-panel" hidden>
+              <p id="qrIdle">Bấm <b>Đặt hàng</b> để tạo mã QR. Mã có hiệu lực trong 5 phút.</p>
+
+              <div id="qrBox" hidden>
+                <table class="qr-table">
+                  <thead>
+                    <tr><th>Món ăn</th><th class="num">SL</th><th class="num">Đơn giá</th><th class="num">Thành tiền</th></tr>
+                  </thead>
+                  <tbody id="qrItems"></tbody>
+                  <tfoot>
+                    <tr><td colspan="3">Tổng cần chuyển</td><td class="num" id="qrTotal"></td></tr>
+                  </tfoot>
+                </table>
+
+                <div class="qr-main">
+                  <img id="qrImg" alt="Mã QR chuyển tiền" width="220" height="220">
+                  <div class="qr-info">
+                    <p>Ngân hàng: <b id="qrBank"></b></p>
+                    <p>Số tài khoản: <b id="qrAccount"></b></p>
+                    <p>Chủ tài khoản: <b id="qrName"></b></p>
+                    <p>Nội dung chuyển khoản: <b id="qrCode"></b></p>
+                    <p id="qrTimerRow">Mã hết hạn sau <strong id="qrTimer" class="qr-timer">05:00</strong></p>
+                    <p id="qrExpired" class="qr-expired" hidden>Mã QR đã hết hạn.</p>
+                  </div>
+                </div>
+
+                <div class="qr-actions">
+                  <button type="button" id="qrPaid" class="btn-order">Tôi đã chuyển tiền</button>
+                  <button type="button" id="qrRegen" class="btn-order" hidden>Tạo lại mã QR</button>
+                  <button type="button" id="qrCancel" class="btn-outline">Hủy</button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+      <!-- Tổng tiền + hành động -->
+      <aside class="cart-box cart-summary">
+        <h2>Tổng tiền</h2>
+        <p class="sum-row"><span>Tổng cộng</span><span id="sumSubtotal">0 ₫</span></p>
+        <p class="sum-row save" id="sumSaveRow" hidden><span>Tiết kiệm so với giá gốc</span><span id="sumSaved">0 ₫</span></p>
+        <p class="sum-row total"><span>Thành tiền</span><strong id="sumTotal">0 ₫</strong></p>
+        <p class="vat-note">(Giá đã bao gồm VAT)</p>
+
+        <button type="submit" form="orderForm" id="btnOrder" class="btn-block btn-order">Đặt hàng</button>
+        <p class="form-message" id="formMessage" role="alert" hidden></p>
+
+        <div class="tool-row">
+          <button type="button" id="btnExcel">Tải file Excel</button>
+          <button type="button" id="btnImage">Tải ảnh báo giá</button>
+          <button type="button" id="btnPrint">In báo giá</button>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Bản in báo giá -->
+  <div id="printArea"></div>
+
+  <footer class="site-footer">
+  <div class="container footer-grid">
+    
+    <!-- Cột 1: Thông tin thương hiệu -->
+    <div class="footer-col">
+      <h4 class="footer-logo">Healthy<span>Food</span></h4>
+      <p class="footer-slogan">"Tròn vị thiên nhiên – Trọn vẹn sức khỏe"</p>
+      <p class="footer-desc">
+        Chuyên cung cấp các bữa ăn dinh dưỡng, nguyên liệu hữu cơ tươi sạch mỗi ngày, giúp bạn duy trì vóc dáng và lối sống lành mạnh.
+      </p>
+      <ul class="footer-contact">
+        <li>📍 <strong>Địa chỉ:</strong> Số 12, Chùa Bộc, Đống Đa, Hà Nội</li>
+        <li>📞 <strong>Hotline:</strong> <span>0827 827 564</span></li>
+        <li>✉️ <strong>Email:</strong> <span>27A4043361@hvnh.edu.vn</span></li>
+        <li>⏰ <strong>Mở cửa:</strong> 07:30 – 21:30 (Thứ 2 - Chủ Nhật)</li>
+      </ul>
+    </div>
+
+    <!-- Cột 2: Thực đơn & Khám phá -->
+    <div class="footer-col">
+      <h4>Thực Đơn</h4>
+      <ul class="footer-links">
+        <li><span>Thực đơn Eat Clean hàng ngày</span></li>
+        <li><span>Gói ăn giảm cân / Tăng cơ</span></li>
+        <li><span>Salad &amp; Nước ép Detox</span></li>
+        <li><span>Tính chỉ số Calo (TDEE / BMI)</span></li>
+        <li><span>Câu chuyện thương hiệu</span></li>
+        <li><span>Blog sống xanh &amp; Dinh dưỡng</span></li>
+      </ul>
+    </div>
+
+    <!-- Cột 3: Hỗ trợ & Chính sách -->
+    <div class="footer-col">
+      <h4>Hỗ Trợ Khách Hàng</h4>
+      <ul class="footer-links">
+        <li><span>Hướng dẫn đặt hàng &amp; Thanh toán</span></li>
+        <li><span>Chính sách giao hàng hỏa tốc</span></li>
+        <li><span>Cam kết tươi sạch &amp; Hoàn tiền</span></li>
+        <li><span>Chính sách bảo mật thông tin</span></li>
+        <li><span>Điều khoản dịch vụ</span></li>
+        <li><span>Câu hỏi thường gặp (Q&amp;A)</span></li>
+      </ul>
+    </div>
+
+    <!-- Cột 4: Nhận ưu đãi & Kênh đặt món -->
+    <div class="footer-col">
+      <h4>Phương thức đặt món</h4>
+      
+      <h5>Đặt món qua ứng dụng</h5>
+      <div class="footer-badges">
+        <span class="badge grab">GrabFood</span>
+        <span class="badge shopee">ShopeeFood</span>
+        <span class="badge be">BeFood</span>
+      </div>
+
+      <h5>Phương thức thanh toán</h5>
+      <div class="footer-badges">
+        <span class="pay-tag">Tiền mặt</span>
+        <span class="pay-tag">Chuyển khoản ngân hàng</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Thanh bản quyền dưới cùng -->
+  <div class="footer-bottom">
+    <div class="container footer-bottom-flex">
+      <div>
+        <p>&copy; 2026 <strong>HealthyFood</strong>. All rights reserved.</p>
+        <p class="footer-cert">Chứng nhận An toàn Vệ sinh Thực phẩm | Nguyên liệu chuẩn VietGAP</p>
+      </div>
+      <div class="footer-socials">
+        <span>Facebook</span>
+        <span>•</span>
+        <span>Instagram</span>
+        <span>•</span>
+        <span>TikTok</span>
+        <span>•</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/cart.js"></script>
+<script src="../assets/js/cartpage.js"></script>
+</body>
+</html>
