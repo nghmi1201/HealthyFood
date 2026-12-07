@@ -174,11 +174,9 @@ body.product-page {
 }
 
 .logo a::before {
-<<<<<<< Updated upstream
+
     content: " ";
-=======
-    content: "";
->>>>>>> Stashed changes
+
 }
 
 .main-nav {
