@@ -1,3 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Merriweather:wght@700;900&display=swap');
+
+html, body, p, span, a, li, div, input, button, select, textarea, label, td, th {
+    font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif !important;
+}
+
+h1, h2, h3, h4, h5, h6, .sec-title, .site-header .logo a, .footer-col h4 {
+    font-family: 'Merriweather', serif !important;
+}
 
 /* Khung nút chính và nút phụ. Giữ kích thước của nút +/- và nút đóng. */
 .btn, .detail-button, .btn-buy-now, .btn-add-cart, .cart-empty a,
@@ -59,7 +68,7 @@ header .account-btn {
 
 /* Bóng sát cạnh dưới tạo chiều sâu. Khi nhấn, nút hạ 3px và co nhẹ.
    Khi thả, đường cong --hf-spring đưa nút vượt vị trí ban đầu rồi trở về. */
-body :is(button, .btn, .detail-button, .cart-empty a, .close-game):not(:disabled):not([aria-disabled="true"]) {
+body :is(button, .btn, .detail-button, .cart-empty a, .close-game):not(:disabled):not([aria-disabled="true"]):not(.banner-nav button) {
     translate: 0 0;
     scale: 1;
     box-shadow: 0 3px 0 var(--hf-button-edge, rgba(4, 53, 28, .30));
@@ -74,7 +83,7 @@ body :is(button, .btn, .detail-button, .cart-empty a, .close-game):not(:disabled
 /* Ghi đè hiệu ứng trượt lên khi rê chuột có sẵn trên .btn. */
 .btn:hover { transform: none; }
 
-body :is(button, .btn, .detail-button, .cart-empty a, .close-game):not(:disabled):not([aria-disabled="true"]):active {
+body :is(button, .btn, .detail-button, .cart-empty a, .close-game):not(:disabled):not([aria-disabled="true"]):not(.banner-nav button):active {
     translate: 0 3px;
     scale: .97;
     box-shadow: 0 0 0 transparent;
@@ -109,125 +118,549 @@ header :is(button, a):focus-visible, footer a:focus-visible, .hf-chat-close:focu
         scale: none;
     }
 }
-/* ĐỒNG BỘ FOOTER CHO TOÀN BỘ WEBSITE */
-.site-footer {
-  background-color: #5B0015 !important;
-  color: #fff4ec !important;
-  padding-top: 60px !important;
-  font-family: "Be Vietnam Pro", Arial, sans-serif !important;
-  font-size: 14px !important;
-  line-height: 1.6 !important;
+
+/* =====================================================
+   FOOTER CHUẨN TOÀN TRANG (DESKTOP > 1024px)
+   Áp dụng cho MỌI trang bất kể class trên thẻ <body>
+   ===================================================== */
+html body footer.site-footer,
+html body[class] footer.site-footer {
+    background: #5B0015 !important;
+    color: #ffffff !important;
+    padding: 48px 0 0 !important;
+    margin-top: 60px !important;
+    width: 100% !important;
+    max-width: none !important;
+    box-sizing: border-box !important;
 }
 
-.site-footer .container {
-  width: min(1200px, 92%) !important;
-  max-width: 1200px !important;
-  margin: 0 auto !important;
-  padding: 0 20px !important;
+html body footer.site-footer .container,
+html body[class] footer.site-footer .container {
+    width: 100% !important;
+    max-width: 1200px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+    box-sizing: border-box !important;
 }
 
-.site-footer .footer-grid {
-  display: grid !important;
-  grid-template-columns: 1.3fr 1fr 1fr 1.15fr !important;
-  gap: 32px !important;
-  padding-bottom: 45px !important;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12) !important;
-  align-items: start !important;
+html body footer.site-footer .footer-grid,
+html body[class] footer.site-footer .footer-grid {
+    display: grid !important;
+    grid-template-columns: 1.35fr 1fr 1.1fr !important;
+    gap: 48px !important;
+    padding-bottom: 40px !important;
+    align-items: start !important;
 }
 
-.site-footer .footer-col h4 {
-  color: #FFFFFF !important;
-  font-family: Georgia, "Times New Roman", serif !important;
-  font-size: 16px !important;
-  font-weight: 700 !important;
-  text-transform: uppercase !important;
-  height: 36px !important;
-  margin: 0 0 18px 0 !important;
-  padding-bottom: 10px !important;
-  position: relative !important;
-  display: flex !important;
-  align-items: center !important;
-  white-space: nowrap !important;
+html body footer.site-footer .footer-col h4,
+html body[class] footer.site-footer .footer-col h4 {
+    position: relative !important;
+    color: #ffffff !important;
+    font-size: 18px !important;
+    font-weight: 800 !important;
+    text-transform: uppercase !important;
+    margin: 0 0 22px !important;
+    padding-bottom: 12px !important;
 }
 
-.site-footer .footer-col h4::after {
-  content: "" !important;
-  position: absolute !important;
-  left: 0 !important;
-  bottom: 0 !important;
-  width: 36px !important;
-  height: 3px !important;
-  background-color: #80AEE8 !important;
-  border-radius: 2px !important;
+html body footer.site-footer .footer-col:first-child h4.footer-logo,
+html body[class] footer.site-footer .footer-col:first-child h4.footer-logo {
+    text-transform: none !important;
+    font-size: 26px !important;
 }
 
-.site-footer .footer-col h4.footer-logo {
-  font-size: 24px !important;
-  font-weight: 800 !important;
-  text-transform: none !important;
+html body footer.site-footer .footer-col h4.footer-logo span,
+html body[class] footer.site-footer .footer-col h4.footer-logo span {
+    font-family: 'Merriweather', serif !important;
+    color: #80AEE8 !important;
 }
 
-.site-footer .footer-col h4.footer-logo span {
-  color: #80AEE8 !important;
+html body footer.site-footer .footer-col h4::after,
+html body[class] footer.site-footer .footer-col h4::after {
+    content: "" !important;
+    position: absolute !important;
+    left: 0 !important;
+    bottom: 0 !important;
+    width: 44px !important;
+    height: 4px !important;
+    background: #80AEE8 !important;
+    border-radius: 4px !important;
 }
 
-.site-footer .footer-contact,
-.site-footer .footer-links {
-  list-style: none !important;
-  padding: 0 !important;
-  margin: 0 !important;
+html body footer.site-footer .footer-col p,
+html body footer.site-footer .footer-col li,
+html body footer.site-footer .footer-col a,
+html body[class] footer.site-footer .footer-col p,
+html body[class] footer.site-footer .footer-col li,
+html body[class] footer.site-footer .footer-col a {
+    color: #ffffff !important;
+    font-size: 15px !important;
+    line-height: 1.8 !important;
+    text-decoration: none !important;
 }
 
-.site-footer .footer-contact li,
-.site-footer .footer-links li {
-  margin-bottom: 10px !important;
+html body footer.site-footer .footer-col ul,
+html body[class] footer.site-footer .footer-col ul {
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
 }
 
-.site-footer .footer-links li span,
-.site-footer .footer-contact li span,
-.site-footer .footer-socials span {
-  color: inherit !important;
-  text-decoration: none !important;
-  cursor: default !important;
+html body footer.site-footer .footer-col li,
+html body[class] footer.site-footer .footer-col li {
+    margin-bottom: 10px !important;
 }
 
-.site-footer .footer-badges {
-  display: flex !important;
-  flex-wrap: wrap !important;
-  gap: 8px !important;
+html body footer.site-footer .footer-col h5,
+html body[class] footer.site-footer .footer-col h5 {
+    color: #ffffff !important;
+    font-size: 14px !important;
+    font-weight: 800 !important;
+    text-transform: uppercase !important;
+    margin: 18px 0 12px !important;
 }
 
-.site-footer .footer-badges .badge {
-  background: #80AEE8 !important;
-  color: #5B0015 !important;
-  font-size: 12px !important;
-  font-weight: 700 !important;
-  padding: 6px 12px !important;
-  border-radius: 6px !important;
-  cursor: default !important;
-  user-select: none !important;
+html body footer.site-footer .footer-badges,
+html body[class] footer.site-footer .footer-badges {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 10px !important;
+    align-items: center !important;
 }
 
-.site-footer .footer-badges .pay-tag {
-  background-color: rgba(255, 255, 255, 0.08) !important;
-  border: 1px solid rgba(255, 255, 255, 0.22) !important;
-  padding: 5px 12px !important;
-  border-radius: 6px !important;
-  font-size: 12px !important;
-  color: #FFFFFF !important;
+html body footer.site-footer .footer-bottom,
+html body[class] footer.site-footer .footer-bottom {
+    background: rgba(0, 0, 0, 0.25) !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.12) !important;
+    padding: 20px 0 !important;
 }
 
-.site-footer .footer-bottom {
-  background-color: #460011 !important;
-  padding: 20px 0 !important;
-  font-size: 13px !important;
-  color: #e7cfc4 !important;
+html body footer.site-footer .footer-bottom-flex,
+html body[class] footer.site-footer .footer-bottom-flex {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    gap: 16px !important;
 }
 
-.site-footer .footer-bottom-flex {
-  display: flex !important;
-  justify-content: space-between !important;
-  align-items: center !important;
-  flex-wrap: wrap !important;
-  gap: 15px !important;
+html body footer.site-footer .footer-socials,
+html body[class] footer.site-footer .footer-socials {
+    display: flex !important;
+    gap: 12px !important;
+    align-items: center !important;
+}
+/* Mở rộng nhẹ khung footer và ép màu trắng cho mọi link trong footer-bottom */
+html body footer.site-footer .container,
+html body[class] footer.site-footer .container {
+    max-width: 1280px !important;
+}
+
+html body footer.site-footer .footer-bottom p,
+html body footer.site-footer .footer-bottom a,
+html body footer.site-footer .footer-bottom span,
+html body[class] footer.site-footer .footer-bottom p,
+html body[class] footer.site-footer .footer-bottom a,
+html body[class] footer.site-footer .footer-bottom span {
+    color: #ffffff !important;
+    text-decoration: none !important;
+}
+
+/* =====================================================
+   TABLET & CHỐNG TRÀN LỀ + BANNER CHUẨN (<= 1024px)
+   ===================================================== */
+@media (max-width: 1024px) {
+    html, body {
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    /* Banner co giãn trọn vẹn theo tỷ lệ ảnh gốc */
+    .sec-banner {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        aspect-ratio: auto !important;
+        margin-top: 0 !important;
+        padding-top: 0 !important;
+    }
+
+    .sec-banner .banner-track {
+        display: flex !important;
+        align-items: center !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        aspect-ratio: auto !important;
+    }
+
+    .sec-banner .banner-slide {
+        display: block !important;
+        flex: 0 0 100% !important;
+        width: 100% !important;
+        min-width: 100% !important;
+        max-width: 100% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        aspect-ratio: auto !important;
+        padding: 0 !important;
+        overflow: visible !important;
+    }
+
+    .sec-banner .banner-slide:first-child {
+        padding: 32px 16px !important;
+    }
+
+    .sec-banner .banner-inner {
+        padding: 16px !important;
+    }
+
+    .sec-banner h1 {
+        font-size: clamp(24px, 6vw, 38px) !important;
+        line-height: 1.3 !important;
+        word-wrap: break-word;
+    }
+
+    .sec-banner .banner-slide > a,
+    .sec-banner .banner-challenge-link {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        aspect-ratio: auto !important;
+    }
+
+    .sec-banner .banner-slide img {
+        position: static !important;
+        display: block !important;
+        width: 100% !important;
+        min-width: 0 !important;
+        max-width: 100% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        aspect-ratio: auto !important;
+        object-fit: fill !important;
+        transform: none !important;
+        margin: 0 !important;
+    }
+
+    .banner-nav button {
+        width: 32px !important;
+        height: 32px !important;
+        font-size: 15px !important;
+        opacity: 0.85;
+    }
+
+    /* Co giãn các section nội dung */
+    .sec-title {
+        font-size: clamp(22px, 5.5vw, 32px) !important;
+        line-height: 1.3 !important;
+    }
+
+    .about-grid,
+    .benefit-grid {
+        grid-template-columns: 1fr !important;
+        gap: 24px !important;
+    }
+
+    .about-media img {
+        width: 100% !important;
+        height: auto !important;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        padding: 0 16px !important;
+        gap: 16px !important;
+    }
+
+    .product-grid .product-card {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .policy-container {
+        grid-template-columns: 1fr !important;
+    }
+
+    .policy-nav {
+        position: static !important;
+    }
+
+    /* Footer Tablet - Ép khoảng lề cách mép đều đẹp */
+    html body footer.site-footer .footer-grid,
+    html body[class] footer.site-footer .footer-grid {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        grid-auto-flow: row !important;
+        gap: 30px !important;
+        width: 100% !important;
+        padding-bottom: 28px !important;
+    }
+
+    html body footer.site-footer .footer-col,
+    html body[class] footer.site-footer .footer-col {
+        display: block !important;
+        grid-column: 1 / -1 !important;
+        width: 100% !important;
+        min-width: 0 !important;
+    }
+
+    html body footer.site-footer .container,
+    html body[class] footer.site-footer .container {
+        width: calc(100% - 40px) !important;
+        max-width: none !important;
+        margin: 0 auto !important;
+        padding: 0 !important;
+        box-sizing: border-box !important;
+    }
+
+    html body footer.site-footer .footer-col h4,
+    html body[class] footer.site-footer .footer-col h4 {
+        height: auto !important;
+        min-height: 0 !important;
+        white-space: normal !important;
+        overflow-wrap: anywhere !important;
+    }
+
+    html body footer.site-footer .footer-col p,
+    html body footer.site-footer .footer-col li,
+    html body footer.site-footer .footer-col a,
+    html body[class] footer.site-footer .footer-col p,
+    html body[class] footer.site-footer .footer-col li,
+    html body[class] footer.site-footer .footer-col a {
+        max-width: 100% !important;
+        overflow-wrap: anywhere !important;
+    }
+
+    html body footer.site-footer .footer-badges,
+    html body[class] footer.site-footer .footer-badges {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        align-items: center !important;
+        gap: 9px !important;
+        width: 100% !important;
+    }
+
+    html body footer.site-footer .footer-bottom-flex,
+    html body[class] footer.site-footer .footer-bottom-flex {
+        flex-wrap: wrap !important;
+        gap: 12px !important;
+    }
+
+    html body footer.site-footer .footer-socials,
+    html body[class] footer.site-footer .footer-socials {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        gap: 8px !important;
+    }
+}
+
+/* =====================================================
+   HEADER & FOOTER MOBILE (<= 576px)
+   Logo + giỏ hàng ở hàng trên, Menu nằm bên dưới
+   ===================================================== */
+@media (max-width: 576px) {
+    .product-grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    .policy-content-box {
+        padding: 24px 18px !important;
+    }
+
+    /* Header 2 tầng chuẩn của team */
+    .site-header {
+        position: relative !important;
+        width: 100%;
+        padding: 8px 10px 0;
+        background: #F7F2E0;
+        border-bottom: 1px solid #e4d9c7;
+        box-sizing: border-box;
+    }
+
+    .site-header .container.navbar {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) auto !important;
+        grid-template-areas:
+            "logo cart"
+            "nav nav" !important;
+        align-items: center;
+        gap: 16px 8px;
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        padding: 12px 12px 16px;
+        box-sizing: border-box;
+    }
+
+    /* Logo */
+    .site-header .logo {
+        grid-area: logo;
+        min-width: 0;
+    }
+
+    .site-header .logo a {
+        display: inline-block;
+        color: #5B0015;
+        font-size: clamp(25px, 7vw, 32px);
+        font-weight: 800;
+        line-height: 1.2;
+        white-space: nowrap;
+    }
+
+    .site-header .logo a::after {
+        content: "";
+        display: block;
+        width: 75%;
+        height: 6px;
+        margin-top: 8px;
+        background: #80AEE8;
+    }
+
+    /* Giỏ hàng */
+    .site-header .header-actions {
+        grid-area: cart;
+        justify-self: end;
+        margin: 0;
+    }
+
+    .site-header .btn-cart {
+        padding: 12px 16px;
+        border: none;
+        border-radius: 30px;
+        background: #80AEE8;
+        color: #5B0015;
+        box-shadow: 0 3px 0 rgba(70, 90, 60, 0.2);
+        font-size: 14px;
+        font-weight: 800;
+        white-space: nowrap;
+    }
+
+    /* Menu */
+    .site-header .main-nav {
+        grid-area: nav;
+        display: block !important;
+        width: 100%;
+        min-width: 0;
+        margin: 0;
+    }
+
+    .site-header .nav-list {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        align-items: center !important;
+        gap: 12px 18px !important;
+        width: 100%;
+        margin: 0;
+        padding: 4px 0 0;
+        list-style: none;
+    }
+
+    .site-header .nav-list li {
+        flex: 0 0 auto;
+        width: auto !important;
+        margin: 0;
+        padding: 0;
+    }
+
+    .site-header .nav-list li a {
+        display: inline-block;
+        padding: 4px 0;
+        color: #5B0015;
+        font-size: 14px;
+        font-weight: 700;
+        line-height: 1.5;
+        white-space: nowrap;
+        text-decoration: none;
+    }
+
+    /* Nút đăng nhập */
+    .site-header .nav-list li a#accountLink {
+        padding: 12px 22px;
+        color: #5B0015;
+        background: #80AEE8;
+        border: 1px solid #5B0015;
+        border-radius: 30px;
+        font-weight: 800;
+    }
+
+    /* =================================================
+       FOOTER MOBILE
+       Nền đỏ đô - chữ trắng - cách đều 2 mép
+       ================================================= */
+    html body footer.site-footer,
+    html body[class] footer.site-footer {
+        display: block !important;
+        width: calc(100% - 12px) !important;
+        max-width: none !important;
+        margin: 0 6px 6px !important;
+        padding: 28px 0 0 !important;
+        color: #ffffff !important;
+        background: #5B0015 !important;
+        border: 1px solid #e1d6c8 !important;
+        border-radius: 12px !important;
+        overflow: hidden !important;
+        box-sizing: border-box !important;
+    }
+
+    html body footer.site-footer .container,
+    html body[class] footer.site-footer .container {
+        width: calc(100% - 42px) !important;
+        max-width: none !important;
+        margin: 0 auto !important;
+        padding: 0 !important;
+        box-sizing: border-box !important;
+    }
+
+    html body footer.site-footer .footer-bottom-flex,
+    html body[class] footer.site-footer .footer-bottom-flex {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 12px !important;
+        text-align: left !important;
+    }
+
+    html body footer.site-footer .footer-socials,
+    html body[class] footer.site-footer .footer-socials {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        justify-content: flex-start !important;
+        gap: 8px !important;
+    }
+}
+
+/* =====================================================
+   ĐIỆN THOẠI MÀN HÌNH NHỎ (<= 360px)
+   ===================================================== */
+@media (max-width: 360px) {
+    .site-header .nav-list {
+        column-gap: 12px;
+        row-gap: 10px;
+    }
+
+    .site-header .nav-list li a {
+        font-size: 13px;
+    }
+
+    .site-header .btn-cart {
+        padding: 10px 12px;
+    }
+
+    html body footer.site-footer .container,
+    html body[class] footer.site-footer .container {
+        width: calc(100% - 32px) !important;
+    }
 }
