@@ -403,43 +403,684 @@
   font-weight: 600;
 }
 
-/* ===== 6. THANH NÚT CỐ ĐỊNH TRÊN ĐIỆN THOẠI ===== */
-.ts-sticky {
-  display: none;
+/* =========================================
+   6. NEN TANG RESPONSIVE TALKSHOW
+   ========================================= */
+
+.hf-talkshow-page {
+    margin: 0;
+    min-width: 0;
+    max-width: 100%;
 }
 
-@media (max-width: 700px) {
-  .ts-hero {
-    padding: 40px 0 70px;
-  }
-  .ts-speaker {
-    flex-direction: column;
-    text-align: center;
-  }
-  .ts-sticky {
-    display: block;
-    position: fixed;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    z-index: 999;
-    padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
-    background: var(--red);
-    box-shadow: 0 -4px 14px rgba(0, 0, 0, .25);
-  }
-  .ts-sticky .ts-btn {
-    display: block;
-    text-align: center;
-    font-size: 17px;
-    padding: 12px;
-  }
-  .ts-page {
-    padding-bottom: 76px;
-  }
+.hf-talkshow-page .ts-page,
+.hf-talkshow-page .ts-page *,
+.hf-talkshow-page .ts-page *::before,
+.hf-talkshow-page .ts-page *::after {
+    box-sizing: border-box;
 }
+
+.hf-talkshow-page .ts-page {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.hf-talkshow-page .ts-wrap {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+
+    padding-left: 20px;
+    padding-right: 20px;
+
+    padding-left: max(
+        clamp(14px, 3vw, 20px),
+        env(safe-area-inset-left, 0px)
+    );
+
+    padding-right: max(
+        clamp(14px, 3vw, 20px),
+        env(safe-area-inset-right, 0px)
+    );
+}
+
+.hf-talkshow-page .ts-page img,
+.hf-talkshow-page .ts-page video {
+    max-width: 100%;
+    height: auto;
+}
+
+.hf-talkshow-page .ts-page iframe {
+    max-width: 100%;
+}
+
+.hf-talkshow-page .ts-topics,
+.hf-talkshow-page .ts-topic,
+.hf-talkshow-page .ts-speaker,
+.hf-talkshow-page .ts-agenda,
+.hf-talkshow-page .ts-steps,
+.hf-talkshow-page .ts-gifts,
+.hf-talkshow-page .ts-faq {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.hf-talkshow-page .ts-speaker > div,
+.hf-talkshow-page .ts-steps li > div,
+.hf-talkshow-page .ts-gifts > div {
+    min-width: 0;
+}
+
+.hf-talkshow-page .ts-chips span {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+.hf-talkshow-page .ts-btn {
+    max-width: 100%;
+    min-height: 44px;
+    white-space: normal;
+    text-align: center;
+}
+
+.hf-talkshow-page .ts-faq summary {
+    min-height: 44px;
+}
+
+.hf-talkshow-page .ts-faq summary::after {
+    flex-shrink: 0;
+}
+
+/* Mac dinh an thanh mua hang co dinh */
+
+.hf-talkshow-page .ts-sticky {
+    display: none;
+}
+/* =========================================
+   8. RESPONSIVE TABLET - MAX 992PX
+   ========================================= */
+
+@media screen and (max-width: 992px) {
+
+    /* Hero */
+
+    .hf-talkshow-page .ts-hero {
+        padding: 48px 0 80px;
+    }
+
+    .hf-talkshow-page .ts-hero h1 {
+        font-size: clamp(32px, 6vw, 52px);
+    }
+
+    /* Cac phan noi dung */
+
+    .hf-talkshow-page .ts-sec {
+        padding-top: 36px;
+    }
+
+    .hf-talkshow-page .ts-page h2 {
+        font-size: 30px;
+        margin-bottom: 20px;
+    }
+
+    /* Qua tang */
+
+    .hf-talkshow-page .ts-gifts {
+        display: grid;
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    /* Banner cuoi trang */
+
+    .hf-talkshow-page .ts-final {
+        padding: 50px 24px;
+    }
+
+}
+/* =========================================
+   9. RESPONSIVE MOBILE - MAX 700PX
+   ========================================= */
+
+@media screen and (max-width: 700px) {
+
+    /* ----- KHUNG NOI DUNG ----- */
+
+    .hf-talkshow-page .ts-sec {
+        padding-top: 30px;
+    }
+
+    .hf-talkshow-page .ts-page h2 {
+        font-size: 26px;
+        line-height: 1.25;
+        margin-bottom: 18px;
+    }
+
+
+    /* ----- HERO ----- */
+
+    .hf-talkshow-page .ts-hero {
+        padding: 30px 0 55px;
+
+        clip-path: polygon(
+            0 0,
+            100% 0,
+            100% 96%,
+            0 100%
+        );
+    }
+
+    .hf-talkshow-page .ts-back {
+        font-size: 14px;
+    }
+
+    .hf-talkshow-page .ts-hero h1 {
+        font-size: clamp(28px, 8vw, 40px);
+        line-height: 1.2;
+        margin: 16px 0 12px;
+    }
+
+    .hf-talkshow-page .ts-tag {
+        font-size: 12px;
+        padding: 6px 12px;
+    }
+
+    .hf-talkshow-page .ts-hero p.ts-lead {
+        font-size: 16px;
+        line-height: 1.6;
+        margin-bottom: 20px;
+    }
+
+    .hf-talkshow-page .ts-brush {
+        height: 7px;
+        margin-bottom: 16px;
+    }
+
+
+    /* ----- THOI GIAN - DIA DIEM - VE ----- */
+
+    .hf-talkshow-page .ts-chips {
+        flex-direction: column;
+        gap: 10px;
+        margin-bottom: 22px;
+    }
+
+    .hf-talkshow-page .ts-chips span {
+        width: 100%;
+        font-size: 14px;
+        padding: 10px 12px;
+    }
+
+
+    /* ----- NUT MUA HANG ----- */
+
+    .hf-talkshow-page .ts-btn {
+        display: block;
+        width: 100%;
+        font-size: 16px;
+        padding: 13px 20px;
+        text-align: center;
+    }
+
+
+    /* ----- BAN SE NGHE GI ----- */
+
+    .hf-talkshow-page .ts-topics {
+        gap: 12px;
+    }
+
+    .hf-talkshow-page .ts-topic {
+        padding: 14px 16px;
+        border-left-width: 6px;
+    }
+
+    .hf-talkshow-page .ts-topic h3 {
+        font-size: 17px;
+        line-height: 1.4;
+    }
+
+    .hf-talkshow-page .ts-topic p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+
+    /* ----- DIEN GIA ----- */
+
+    .hf-talkshow-page .ts-speaker {
+        flex-direction: column;
+        text-align: center;
+        gap: 14px;
+        padding: 20px 16px;
+    }
+
+    .hf-talkshow-page .ts-avatar {
+        width: 80px;
+        height: 80px;
+        font-size: 32px;
+    }
+
+    .hf-talkshow-page .ts-speaker h3 {
+        font-size: 20px;
+    }
+
+    .hf-talkshow-page .ts-speaker p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+
+    /* ----- CHUONG TRINH TALKSHOW ----- */
+
+    .hf-talkshow-page .ts-agenda {
+        margin-left: 10px;
+    }
+
+    .hf-talkshow-page .ts-agenda li {
+        padding: 0 0 20px 22px;
+    }
+
+    .hf-talkshow-page .ts-agenda h3 {
+        font-size: 16px;
+        line-height: 1.4;
+    }
+
+    .hf-talkshow-page .ts-agenda p {
+        font-size: 15px;
+    }
+
+
+    /* ----- CACH NHAN VE ----- */
+
+    .hf-talkshow-page .ts-steps {
+        gap: 12px;
+    }
+
+    .hf-talkshow-page .ts-steps li {
+        gap: 12px;
+        padding: 14px;
+        font-size: 15px;
+    }
+
+    .hf-talkshow-page .ts-steps li::before {
+        width: 32px;
+        height: 32px;
+        font-size: 14px;
+    }
+
+    .hf-talkshow-page .ts-note {
+        padding: 12px 14px;
+        font-size: 14px;
+    }
+
+
+    /* ----- QUA TANG ----- */
+
+    .hf-talkshow-page .ts-gifts {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .hf-talkshow-page .ts-gifts > div {
+        padding: 16px;
+        font-size: 15px;
+    }
+
+
+    /* ----- CAU HOI THUONG GAP ----- */
+
+    .hf-talkshow-page .ts-faq {
+        padding: 0 14px;
+    }
+
+    .hf-talkshow-page .ts-faq summary {
+        font-size: 15px;
+        line-height: 1.5;
+        padding: 14px 0;
+        align-items: flex-start;
+    }
+
+    .hf-talkshow-page .ts-faq p {
+        font-size: 15px;
+    }
+
+
+    /* ----- BANNER CUOI TRANG ----- */
+
+    .hf-talkshow-page .ts-final {
+        margin-top: 36px;
+        padding: 45px 18px 35px;
+
+        clip-path: polygon(
+            0 4%,
+            100% 0,
+            100% 100%,
+            0 100%
+        );
+    }
+
+    .hf-talkshow-page .ts-final h2 {
+        font-size: 28px;
+    }
+
+    .hf-talkshow-page .ts-final p {
+        font-size: 15px;
+    }
+
+}
+/* =========================================
+   10. THANH MUA HANG CO DINH
+   ========================================= */
+
+@media screen and (max-width: 700px) {
+
+    .hf-talkshow-page {
+        padding-bottom: 100px;
+
+        padding-bottom: calc(
+            100px + env(safe-area-inset-bottom, 0px)
+        );
+    }
+
+    .hf-talkshow-page .ts-page {
+        padding-bottom: 0;
+    }
+
+    .hf-talkshow-page .ts-sticky {
+        display: block;
+        position: fixed;
+
+        left: 0;
+        right: 0;
+        bottom: 0;
+
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+
+        z-index: 999;
+
+        background: var(--red);
+
+        padding: 10px 16px 14px;
+
+        padding-bottom: calc(
+            14px + env(safe-area-inset-bottom, 0px)
+        );
+
+        padding-left: max(
+            16px,
+            env(safe-area-inset-left, 0px)
+        );
+
+        padding-right: max(
+            16px,
+            env(safe-area-inset-right, 0px)
+        );
+
+        box-shadow:
+            0 -4px 14px rgba(0, 0, 0, .25);
+    }
+
+    .hf-talkshow-page .ts-sticky .ts-btn {
+        display: block;
+        width: 100%;
+        min-height: 44px;
+        font-size: 16px;
+        padding: 12px 16px;
+        text-align: center;
+    }
+
+}
+/* =========================================
+   11. RESPONSIVE FOOTER TALKSHOW
+   ========================================= */
+
+/* Cau hinh chung */
+
+.hf-talkshow-page .site-footer,
+.hf-talkshow-page .site-footer * {
+    box-sizing: border-box;
+}
+
+.hf-talkshow-page .site-footer {
+    width: 100%;
+    max-width: 100%;
+}
+
+.hf-talkshow-page .site-footer .container {
+    max-width: 1200px !important;
+}
+
+.hf-talkshow-page .site-footer .footer-col {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+.hf-talkshow-page .site-footer .footer-col h4 {
+    white-space: normal !important;
+    height: auto !important;
+    min-height: 36px;
+}
+
+.hf-talkshow-page .site-footer .footer-badges,
+.hf-talkshow-page .site-footer .footer-socials {
+    flex-wrap: wrap !important;
+    max-width: 100%;
+}
+
+.hf-talkshow-page .site-footer .badge,
+.hf-talkshow-page .site-footer .pay-tag {
+    max-width: 100%;
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+}
+
+.hf-talkshow-page .site-footer .footer-bottom-flex > div {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+
+/* ----- FOOTER MAY TINH ----- */
+
+@media screen and (min-width: 993px) {
+
+    .hf-talkshow-page .site-footer .footer-grid {
+        grid-template-columns:
+            minmax(0, 1.3fr)
+            minmax(0, 1fr)
+            minmax(0, 1fr)
+            minmax(0, 1.15fr) !important;
+    }
+
+}
+
+
+/* ----- FOOTER TABLET ----- */
+
+@media screen and (max-width: 992px) {
+
+    .hf-talkshow-page .site-footer .container {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+    }
+
+    .hf-talkshow-page .site-footer .footer-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr)) !important;
+
+        gap: 24px !important;
+    }
+
+}
+
+
+/* ----- FOOTER DIEN THOAI ----- */
+
+@media screen and (max-width: 576px) {
+
+    .hf-talkshow-page .site-footer {
+        padding-top: 30px !important;
+    }
+
+    .hf-talkshow-page .site-footer .footer-grid {
+        grid-template-columns:
+            minmax(0, 1fr) !important;
+
+        gap: 28px !important;
+        padding-bottom: 30px !important;
+    }
+
+    .hf-talkshow-page .site-footer .footer-col h4 {
+        min-height: 0;
+    }
+
+    .hf-talkshow-page .site-footer .footer-bottom-flex {
+        flex-direction: column !important;
+        align-items: center !important;
+        text-align: center !important;
+    }
+
+    .hf-talkshow-page .site-footer .footer-socials {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+        max-width: 100%;
+    }
+
+}
+/* =========================================
+   12. DIEN THOAI MAN HINH NHO
+   ========================================= */
+
+@media screen and (max-width: 360px) {
+
+    .hf-talkshow-page .ts-hero h1 {
+        font-size: 28px;
+    }
+
+    .hf-talkshow-page .ts-page h2 {
+        font-size: 23px;
+    }
+
+    .hf-talkshow-page .ts-hero p.ts-lead {
+        font-size: 15px;
+    }
+
+    .hf-talkshow-page .ts-tag {
+        font-size: 11px;
+    }
+
+    .hf-talkshow-page .ts-topic {
+        padding: 12px;
+    }
+
+    .hf-talkshow-page .ts-steps li {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .hf-talkshow-page .ts-btn {
+        font-size: 15px;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .hf-talkshow-page .ts-sticky .ts-btn {
+        font-size: 15px;
+    }
+
+    .hf-talkshow-page .site-footer .container {
+        padding-left: 16px !important;
+        padding-right: 16px !important;
+    }
+
+    .hf-talkshow-page .site-footer .footer-col h4 {
+        font-size: 15px !important;
+    }
+
+}
+/* =========================================
+   13. DIEN THOAI XOAY NGANG
+   ========================================= */
+
+@media screen
+and (orientation: landscape)
+and (max-height: 500px)
+and (max-width: 1024px) {
+
+    .hf-talkshow-page .ts-sticky {
+        display: none;
+    }
+
+    .hf-talkshow-page {
+        padding-bottom: 0;
+    }
+
+    .hf-talkshow-page .ts-page {
+        padding-bottom: 0;
+    }
+
+    .hf-talkshow-page .ts-hero {
+        padding-top: 24px;
+        padding-bottom: 45px;
+    }
+
+    .hf-talkshow-page .ts-hero h1 {
+        font-size: clamp(28px, 5vw, 42px);
+    }
+
+    .hf-talkshow-page .ts-final {
+        padding-top: 40px;
+        padding-bottom: 30px;
+    }
+
+}
+/* =========================================
+   14. MAN HINH LON - FULL HD, 2K, 4K
+   ========================================= */
+
+@media screen and (min-width: 1600px) {
+
+    .hf-talkshow-page .ts-wrap {
+        max-width: 1000px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hf-talkshow-page .ts-hero {
+        padding-top: 70px;
+        padding-bottom: 100px;
+    }
+
+    .hf-talkshow-page .ts-page {
+        width: 100%;
+    }
+
+}
+/* =========================================
+   15. HO TRO GIAM HIEU UNG CHUYEN DONG
+   ========================================= */
 
 @media (prefers-reduced-motion: reduce) {
-  .ts-btn {
-    transition: none;
-  }
+
+    .hf-talkshow-page .ts-btn {
+        transition: none;
+    }
+
+    .hf-talkshow-page .ts-btn:hover {
+        transform: none;
+    }
+
 }
