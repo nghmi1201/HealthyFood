@@ -131,20 +131,17 @@
 
         </div>
 
-        <!-- Gợi ý lộ trình giảm cân: chỉ hiện khi BMI >= 25 (xử lý trong calculator.js) -->
-        <div id="weightLossCta" class="weight-loss-cta">
+        <!-- Gợi ý lộ trình theo BMI (nội dung & link được calculator.js điền tự động):
+             BMI < 18.5      -> goal=gain     (tăng cân)
+             18.5 <= BMI < 25 -> goal=maintain (giữ cân)
+             BMI >= 25       -> goal=lose     (giảm cân) -->
+        <div id="planCta" class="plan-cta">
 
-            <p class="cta-title">Bạn có thể cải thiện chỉ số này</p>
+            <p class="cta-title" id="planCtaTitle"></p>
 
-            <p class="cta-text">
-                BMI từ 25 trở lên thuộc nhóm thừa cân. HealthyFood có thể thiết kế
-                lộ trình ăn uống và tập luyện giảm cân an toàn, tính sẵn theo chỉ số
-                của bạn, hoàn toàn miễn phí.
-            </p>
+            <p class="cta-text" id="planCtaText"></p>
 
-            <a class="cta-link" href="healthy-plan.html?goal=lose#hp-builder">
-                Xem lộ trình giảm cân →
-            </a>
+            <a class="cta-link" id="planCtaLink" href="healthy-plan.html#hp-builder"></a>
 
         </div>
 
