@@ -823,3 +823,116 @@
         font-size: 18px;
     }
 }
+/* =========================================
+   RESPONSIVE FOOTER RIENG
+   PRODUCT VA PRODUCT DETAIL
+   ========================================= */
+
+/* Khung footer */
+
+:is(.hf-products-page, .hf-product-detail-page) .site-footer {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+/* Khung chua cac cot footer */
+
+:is(.hf-products-page, .hf-product-detail-page) .site-footer .container {
+    max-width: 1200px !important;
+    box-sizing: border-box;
+}
+
+/* Cho phep cac cot co gian */
+
+:is(.hf-products-page, .hf-product-detail-page) .site-footer .footer-col {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+/* =========================================
+   TABLET - TOI DA 992PX
+   ========================================= */
+
+@media screen and (max-width: 992px) {
+
+    :is(.hf-products-page, .hf-product-detail-page) .site-footer .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 24px !important;
+    }
+
+    :is(.hf-products-page, .hf-product-detail-page) .site-footer .footer-col h4 {
+        white-space: normal !important;
+        height: auto !important;
+        min-height: 36px;
+    }
+
+}
+
+/* =========================================
+   MOBILE - TOI DA 576PX
+   ========================================= */
+
+@media screen and (max-width: 576px) {
+
+    :is(.hf-products-page, .hf-product-detail-page) .site-footer {
+        padding-top: 30px !important;
+    }
+
+    :is(.hf-products-page, .hf-product-detail-page) .site-footer .container {
+        width: 100% !important;
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+    }
+
+    :is(.hf-products-page, .hf-product-detail-page) .site-footer .footer-grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 28px !important;
+        padding-bottom: 30px !important;
+    }
+
+    :is(.hf-products-page, .hf-product-detail-page) .site-footer .footer-bottom-flex {
+        flex-direction: column !important;
+        align-items: center !important;
+        text-align: center !important;
+    }
+
+    :is(.hf-products-page, .hf-product-detail-page) .site-footer .footer-socials {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+        max-width: 100%;
+    }
+
+    :is(.hf-products-page, .hf-product-detail-page) .site-footer .footer-badges {
+        flex-wrap: wrap !important;
+        max-width: 100%;
+    }
+
+    :is(.hf-products-page, .hf-product-detail-page) .site-footer .badge,
+    :is(.hf-products-page, .hf-product-detail-page) .site-footer .pay-tag {
+        max-width: 100%;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+}
+
+/* =========================================
+   DIEN THOAI NHO - TOI DA 360PX
+   ========================================= */
+
+@media screen and (max-width: 360px) {
+
+    :is(.hf-products-page, .hf-product-detail-page) .site-footer .container {
+        padding-left: 16px !important;
+        padding-right: 16px !important;
+    }
+
+    :is(.hf-products-page, .hf-product-detail-page) .site-footer .footer-col h4 {
+        font-size: 15px !important;
+    }
+
+}
