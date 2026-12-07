@@ -11,7 +11,7 @@ const app = express();
 const PORT = 3000;
 // Cho phép Live Server kết nối với Backend
 app.use(cors({
-   origin: ["http://127.0.0.1:5501", "http://127.0.0.1:5502"],
+    origin: "http://127.0.0.1:5502",
     credentials: true,
     methods: ["GET", "POST", "OPTIONS"],
     allowedHeaders: ["Content-Type"]
