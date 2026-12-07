@@ -936,3 +936,553 @@
     }
 
 }
+/* =========================================
+   BO SUNG 1. NEN TANG RESPONSIVE
+   PRODUCT VA PRODUCT DETAIL
+   ========================================= */
+
+:is(.hf-products-page, .hf-product-detail-page) {
+    margin: 0;
+    min-width: 0;
+    max-width: 100%;
+}
+
+/* Tinh kich thuoc chinh xac */
+
+.hf-products-page .product-main,
+.hf-products-page .product-main *,
+.hf-product-detail-page .detail-page-container,
+.hf-product-detail-page .detail-page-container * {
+    box-sizing: border-box;
+}
+
+/* Khung noi dung linh hoat */
+
+.hf-products-page .product-main,
+.hf-product-detail-page .detail-page-container {
+    width: 100%;
+    min-width: 0;
+}
+
+/* Hinh anh tu co gian */
+
+.hf-products-page .product-main img,
+.hf-product-detail-page .detail-page-container img {
+    max-width: 100%;
+}
+
+/* Chu dai tu xuong dong */
+
+.hf-products-page .product-info,
+.hf-products-page .product-price,
+.hf-product-detail-page .detail-info-col,
+.hf-product-detail-page .breadcrumb,
+.hf-product-detail-page .description,
+.hf-product-detail-page .meta-info {
+    overflow-wrap: anywhere;
+    min-width: 0;
+}
+
+/* Nut bam cam ung */
+
+.hf-products-page .detail-button,
+.hf-product-detail-page #btnAddCart,
+.hf-product-detail-page #btnBuyNow {
+    min-height: 44px;
+    max-width: 100%;
+    white-space: normal;
+}
+
+/* Nut tang giam so luong */
+
+.hf-product-detail-page #qtyMinus,
+.hf-product-detail-page #qtyPlus {
+    min-width: 44px;
+    min-height: 44px;
+}
+
+.hf-product-detail-page .buy-row > * {
+    min-width: 0;
+    max-width: 100%;
+}
+/* =========================================
+   BO SUNG 2. PRODUCT LINH HOAT
+   ========================================= */
+
+.hf-products-page .product-main {
+    max-width: 1240px;
+    margin-inline: auto;
+
+    padding-left: clamp(12px, 2.5vw, 24px);
+    padding-right: clamp(12px, 2.5vw, 24px);
+}
+
+.hf-products-page #product-filter h1 {
+    font-size: clamp(22px, 3.5vw, 36px);
+    line-height: 1.3;
+}
+
+.hf-products-page #product-filter > p {
+    font-size: clamp(14px, 1.8vw, 16px);
+}
+
+.hf-products-page .product-tools {
+    min-width: 0;
+    max-width: 1000px;
+}
+
+.hf-products-page .product-tools > * {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.hf-products-page #productContainer {
+    gap: clamp(10px, 2vw, 24px) !important;
+}
+
+.hf-products-page .product-card .product-info {
+    padding: clamp(10px, 1.5vw, 16px);
+}
+
+.hf-products-page .product-card h3 {
+    overflow-wrap: anywhere;
+}
+
+.hf-products-page .product-price {
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.hf-products-page .detail-button {
+    line-height: 1.4;
+}
+
+/* Man hinh rat nho */
+
+@media screen and (max-width: 360px) {
+
+    .hf-products-page #product-filter h1 {
+        font-size: 20px;
+    }
+
+    .hf-products-page #productContainer {
+        grid-template-columns:
+            minmax(0, 1fr) !important;
+    }
+
+}
+/* =========================================
+   BO SUNG 3. PRODUCT DETAIL LINH HOAT
+   ========================================= */
+
+.hf-product-detail-page .detail-page-container {
+    width: 100%;
+    max-width: 1200px;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    padding-left: clamp(12px, 2.5vw, 24px);
+    padding-right: clamp(12px, 2.5vw, 24px);
+}
+
+.hf-product-detail-page .detail-layout {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    gap: clamp(16px, 3vw, 36px);
+}
+
+.hf-product-detail-page .detail-image-col,
+.hf-product-detail-page .detail-info-col {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.hf-product-detail-page .detail-image-col img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+}
+
+.hf-product-detail-page .detail-info-col h1 {
+    font-size: clamp(20px, 3vw, 32px);
+    line-height: 1.4;
+}
+
+.hf-product-detail-page .price {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 12px;
+    align-items: baseline;
+    font-size: clamp(20px, 3vw, 30px);
+}
+
+.hf-product-detail-page .compare-price {
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.hf-product-detail-page .buy-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.hf-product-detail-page .qty {
+    max-width: 100%;
+    flex-shrink: 0;
+}
+
+/* Dien thoai va tablet nho */
+
+@media screen and (max-width: 768px) {
+
+    .hf-product-detail-page .detail-layout {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hf-product-detail-page .detail-image-col,
+    .hf-product-detail-page .detail-info-col {
+        width: 100%;
+        max-width: 100%;
+        flex: auto;
+    }
+
+    .hf-product-detail-page #qtyInput {
+        font-size: 16px;
+    }
+
+}
+
+/* Dien thoai nho */
+
+@media screen and (max-width: 576px) {
+
+    .hf-product-detail-page .buy-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hf-product-detail-page #btnAddCart,
+    .hf-product-detail-page #btnBuyNow {
+        width: 100%;
+        min-height: 44px;
+    }
+
+}
+
+@media screen and (max-width: 360px) {
+
+    .hf-product-detail-page .detail-info-col h1 {
+        font-size: 18px;
+    }
+
+}
+/* =========================================
+   BO SUNG 5. FOOTER MOI KICH THUOC
+   ========================================= */
+
+:is(.hf-products-page, .hf-product-detail-page)
+.site-footer,
+:is(.hf-products-page, .hf-product-detail-page)
+.site-footer * {
+    box-sizing: border-box;
+}
+
+:is(.hf-products-page, .hf-product-detail-page)
+.site-footer {
+    width: 100%;
+    max-width: 100%;
+}
+
+:is(.hf-products-page, .hf-product-detail-page)
+.site-footer .container {
+    max-width: 1200px !important;
+}
+
+:is(.hf-products-page, .hf-product-detail-page)
+.site-footer .footer-col {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+:is(.hf-products-page, .hf-product-detail-page)
+.site-footer .footer-col h4 {
+    white-space: normal !important;
+    height: auto !important;
+    min-height: 36px;
+}
+
+:is(.hf-products-page, .hf-product-detail-page)
+.site-footer .footer-badges,
+
+:is(.hf-products-page, .hf-product-detail-page)
+.site-footer .footer-socials {
+    flex-wrap: wrap !important;
+    max-width: 100%;
+}
+
+:is(.hf-products-page, .hf-product-detail-page)
+.site-footer .badge,
+
+:is(.hf-products-page, .hf-product-detail-page)
+.site-footer .pay-tag {
+    max-width: 100%;
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+}
+
+:is(.hf-products-page, .hf-product-detail-page)
+.site-footer .footer-bottom-flex > * {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+/* FOOTER MAY TINH - 4 COT */
+
+@media screen and (width > 992px) {
+
+    :is(.hf-products-page, .hf-product-detail-page)
+    .site-footer .footer-grid {
+        grid-template-columns:
+            minmax(0, 1.3fr)
+            minmax(0, 1fr)
+            minmax(0, 1fr)
+            minmax(0, 1.15fr) !important;
+    }
+
+}
+
+/* FOOTER TABLET - 2 COT */
+
+@media screen and (max-width: 992px) {
+
+    :is(.hf-products-page, .hf-product-detail-page)
+    .site-footer .container {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+    }
+
+    :is(.hf-products-page, .hf-product-detail-page)
+    .site-footer .footer-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr)) !important;
+
+        gap: 24px !important;
+    }
+
+}
+
+/* FOOTER DIEN THOAI - 1 COT */
+
+@media screen and (max-width: 576px) {
+
+    :is(.hf-products-page, .hf-product-detail-page)
+    .site-footer {
+        padding-top: 30px !important;
+    }
+
+    :is(.hf-products-page, .hf-product-detail-page)
+    .site-footer .footer-grid {
+        grid-template-columns:
+            minmax(0, 1fr) !important;
+
+        gap: 28px !important;
+        padding-bottom: 30px !important;
+    }
+
+    :is(.hf-products-page, .hf-product-detail-page)
+    .site-footer .footer-col h4 {
+        min-height: 0;
+    }
+
+    :is(.hf-products-page, .hf-product-detail-page)
+    .site-footer .footer-bottom-flex {
+        flex-direction: column !important;
+        align-items: center !important;
+        text-align: center !important;
+    }
+
+    :is(.hf-products-page, .hf-product-detail-page)
+    .site-footer .footer-socials {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+}
+
+/* FOOTER DIEN THOAI RAT NHO */
+
+@media screen and (max-width: 360px) {
+
+    :is(.hf-products-page, .hf-product-detail-page)
+    .site-footer .container {
+        padding-left: 16px !important;
+        padding-right: 16px !important;
+    }
+
+    :is(.hf-products-page, .hf-product-detail-page)
+    .site-footer .footer-col h4 {
+        font-size: 15px !important;
+    }
+
+}
+/* =========================================
+   BO SUNG 6. HO TRO SAFE AREA
+   ========================================= */
+
+.hf-products-page .product-main,
+.hf-product-detail-page .detail-page-container {
+
+    padding-left: max(
+        clamp(12px, 2.5vw, 24px),
+        env(safe-area-inset-left, 0px)
+    );
+
+    padding-right: max(
+        clamp(12px, 2.5vw, 24px),
+        env(safe-area-inset-right, 0px)
+    );
+}
+
+:is(.hf-products-page, .hf-product-detail-page)
+.site-header {
+
+    padding-left: env(safe-area-inset-left, 0px);
+
+    padding-right: env(safe-area-inset-right, 0px);
+
+    box-sizing: border-box;
+}
+
+:is(.hf-products-page, .hf-product-detail-page)
+.site-footer {
+
+    padding-left: env(safe-area-inset-left, 0px);
+
+    padding-right: env(safe-area-inset-right, 0px);
+
+    padding-bottom: calc(
+        16px + env(safe-area-inset-bottom, 0px)
+    );
+
+    box-sizing: border-box;
+}
+/* =========================================
+   BO SUNG 7. DIEN THOAI XOAY NGANG
+   ========================================= */
+
+@media screen
+and (orientation: landscape)
+and (max-height: 500px)
+and (max-width: 1024px) {
+
+    /* PRODUCT */
+
+    .hf-products-page #product-filter {
+        padding-top: 16px;
+        padding-bottom: 16px;
+    }
+
+    .hf-products-page #product-filter h1 {
+        font-size: clamp(22px, 4vw, 30px);
+    }
+
+    .hf-products-page .product-tools {
+        margin-top: 12px;
+    }
+
+    .hf-products-page #product-list {
+        padding-top: 8px;
+    }
+
+    /* PRODUCT DETAIL */
+
+    .hf-product-detail-page .detail-page-container {
+        margin-top: 16px;
+        margin-bottom: 16px;
+    }
+
+    .hf-product-detail-page .detail-layout {
+        padding: 14px;
+        gap: 16px;
+    }
+
+    .hf-product-detail-page .detail-info-col h1 {
+        font-size: clamp(20px, 3vw, 26px);
+    }
+
+}
+
+/* Dien thoai xoay ngang du rong de hien thi 2 cot */
+
+@media screen
+and (orientation: landscape)
+and (max-height: 500px)
+and (min-width: 700px)
+and (max-width: 1024px) {
+
+    .hf-product-detail-page .detail-layout {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+
+    .hf-product-detail-page .detail-image-col {
+        flex: 0 1 42%;
+        width: 42%;
+        max-width: 42%;
+    }
+
+    .hf-product-detail-page .detail-info-col {
+        flex: 1 1 0;
+        width: auto;
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    .hf-product-detail-page .detail-image-col img {
+        max-height: 65vh;
+        object-fit: contain;
+    }
+
+}
+/* =========================================
+   BO SUNG 8. MAN HINH LON
+   FULL HD - 2K - 4K
+   ========================================= */
+
+@media screen and (min-width: 1600px) {
+
+    .hf-products-page .product-main {
+        max-width: 1240px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hf-products-page #productContainer {
+        grid-template-columns:
+            repeat(4, minmax(0, 1fr)) !important;
+
+        gap: 24px !important;
+    }
+
+    .hf-product-detail-page .detail-page-container {
+        max-width: 1200px;
+        margin: 40px auto;
+    }
+
+    :is(.hf-products-page, .hf-product-detail-page)
+    .site-footer .container {
+        max-width: 1200px !important;
+    }
+
+}
