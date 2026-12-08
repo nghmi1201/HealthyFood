@@ -62,5 +62,13 @@
     "phone": "dtvb@gmail.com",
     "passwordHash": "$2b$12$B27/ZRU9rTuLm.BEogUsUe3eliwUk8Jdd7q2FccKM1uxks6Dp8OgO",
     "createdAt": "2026-11-30T03:07:19.572Z"
+  },
+  {
+    "id": "9884104d-0d2d-4eae-a3e0-1a289abe496b",
+    "fullName": "Hà My",
+    "email": "hami1010@gmail.com",
+    "phone": "0943823498",
+    "passwordHash": "$2b$12$0VsAKaSB3gVKNvxdNKjuOeUk.ir79mCYF7Ylr7wJuNa9ic7B5n6Va",
+    "createdAt": "2026-12-08T10:35:45.871Z"
   }
 ]
