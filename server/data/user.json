@@ -64,11 +64,20 @@
     "createdAt": "2026-11-30T03:07:19.572Z"
   },
   {
+<<<<<<< HEAD
     "id": "9884104d-0d2d-4eae-a3e0-1a289abe496b",
     "fullName": "Hà My",
     "email": "hami1010@gmail.com",
     "phone": "0943823498",
     "passwordHash": "$2b$12$0VsAKaSB3gVKNvxdNKjuOeUk.ir79mCYF7Ylr7wJuNa9ic7B5n6Va",
     "createdAt": "2026-12-08T10:35:45.871Z"
+=======
+    "id": "d042c36f-4d53-4e83-9d18-131f2d0b94af",
+    "fullName": "trà",
+    "email": "27a4043361@hvnh.edu.vn",
+    "phone": "0346541973",
+    "passwordHash": "$2b$12$DX9ME1EbrIrzXorO4M/eQe/qSdNYaLfAN/wZ6v6MTPewwGxUhTdZu",
+    "createdAt": "2026-12-07T20:54:19.382Z"
+>>>>>>> dc4c4461a68cb007a2b0cf02be9e059043d5ad34
   }
 ]
