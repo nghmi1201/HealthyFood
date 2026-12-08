@@ -1557,13 +1557,6 @@ header .account-box .account-avatar { cursor: pointer; }
     border-color: #6A9CD7;
 }
 
-/* Căn giữa nút Xem tất cả dưới hàng sản phẩm */
-.products-more {
-    display: flex;
-    justify-content: center;
-    grid-column: 1 / -1;
-    margin: 24px 0 0;
-}
 
 /* Màu nút Xem tất cả và Xem chi tiết */
 .products-more > a.btn,
@@ -2101,4 +2094,195 @@ header.site-header .hf-account .hf-account-list > :is(a, button):not([hidden]) {
     header.site-header .header-actions .btn-cart a {
         font-size: 13px;
     }
+}
+/* Căn giữa nút Xem tất cả dưới hàng sản phẩm */
+.products-more {
+    display: flex;
+    justify-content: center;
+    grid-column: 1 / -1;
+}
+
+/* =========================================================
+   RESPONSIVE BANNER TRANG CHỦ - KHÍT 100% KHÔNG CẮT XÉN
+   ========================================================= */
+@media (max-width: 768px) {
+    html body section#banner.sec-banner {
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        aspect-ratio: auto !important;
+        background-color: var(--burgundy) !important;
+    }
+
+    html body #banner.sec-banner .banner-track {
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        aspect-ratio: auto !important;
+        align-items: center !important;
+    }
+
+    html body #banner.sec-banner .banner-slide {
+        flex: 0 0 100% !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        aspect-ratio: auto !important;
+    }
+
+    html body #banner.sec-banner .banner-inner {
+        position: relative !important;
+        top: auto !important;
+        left: auto !important;
+        transform: none !important;
+        width: 100% !important;
+        height: auto !important;
+        padding: 36px 46px !important;
+        box-sizing: border-box !important;
+    }
+
+    html body #banner.sec-banner .banner-inner h1 {
+        font-size: 22px !important;
+        line-height: 1.3 !important;
+        margin: 0 0 10px !important;
+    }
+
+    html body #banner.sec-banner .banner-inner p {
+        font-size: 13.5px !important;
+        line-height: 1.45 !important;
+        margin: 0 0 16px !important;
+    }
+
+    html body #banner.sec-banner .banner-inner .btn {
+        display: inline-block !important;
+        padding: 8px 14px !important;
+        font-size: 13px !important;
+        margin: 4px 6px 4px 0 !important;
+    }
+
+    html body #banner.sec-banner .banner-slide > a,
+    html body #banner.sec-banner .banner-challenge-link {
+        display: block !important;
+        width: 100% !important;
+        height: auto !important;
+    }
+
+    html body #banner.sec-banner .banner-slide img {
+        width: 100% !important;
+        height: auto !important;
+        max-height: none !important;
+        object-fit: contain !important;
+        display: block !important;
+    }
+
+    html body #banner.sec-banner .banner-nav button {
+        width: 30px !important;
+        height: 30px !important;
+        font-size: 13px !important;
+    }
+
+    html body #bannerPrev {
+        left: 6px !important;
+    }
+
+    html body #bannerNext {
+        right: 6px !important;
+    }
+}
+/* =========================================================
+   RESPONSIVE BANNER - KHÍT 100% TỪNG SLIDE (Dán cuối home.css)
+   ========================================================= */
+@media (max-width: 768px) {
+    /* 1. Khung chứa tổng tự co giãn theo slide đang hiện */
+    html body section#banner.sec-banner {
+        display: block !important;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        padding: 0 !important;
+        background-color: var(--burgundy) !important;
+    }
+
+    /* 2. Tắt flex ở track để chiều cao không bị kéo giãn bởi slide cao nhất */
+    html body #banner.sec-banner .banner-track {
+        display: flex !important;
+        align-items: flex-start !important;
+        overflow-x: auto !important;
+        scroll-snap-type: x mandatory !important;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+    }
+
+    /* 3. Khóa chiều cao từng slide theo đúng nội dung của chính nó */
+    html body #banner.sec-banner .banner-slide {
+        flex: 0 0 100% !important;
+        width: 100% !important;
+        height: fit-content !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        scroll-snap-align: start !important;
+    }
+
+    /* 4. SLIDE 1 (Chữ + Nút): Gọn gàng, vừa khung */
+    html body #banner.sec-banner .banner-inner {
+        position: relative !important;
+        top: auto !important;
+        left: auto !important;
+        transform: none !important;
+        width: 100% !important;
+        height: auto !important;
+        padding: 32px 46px !important;
+        box-sizing: border-box !important;
+    }
+
+    html body #banner.sec-banner .banner-inner h1 {
+        font-size: 21px !important;
+        line-height: 1.3 !important;
+        margin: 0 0 10px !important;
+    }
+
+    html body #banner.sec-banner .banner-inner p {
+        font-size: 13.5px !important;
+        line-height: 1.5 !important;
+        margin: 0 0 16px !important;
+    }
+
+    html body #banner.sec-banner .banner-inner .btn {
+        display: inline-flex !important;
+        width: auto !important;
+        min-height: 36px !important;
+        padding: 8px 16px !important;
+        font-size: 13px !important;
+        margin: 4px 8px 4px 0 !important;
+    }
+
+    /* 5. SLIDE 2, 3, 4, 5 (Ảnh banner): Triệt tiêu hoàn toàn dải đỏ */
+    html body #banner.sec-banner .banner-slide > a,
+    html body #banner.sec-banner .banner-challenge-link {
+        display: block !important;
+        width: 100% !important;
+        height: auto !important;
+        line-height: 0 !important;
+    }
+
+    html body #banner.sec-banner .banner-slide img {
+        width: 100% !important;
+        height: auto !important;
+        max-height: none !important;
+        object-fit: contain !important;
+        display: block !important;
+    }
+
+    /* 6. Căn giữa 2 nút mũi tên theo chiều cao thực tế */
+    html body #banner.sec-banner .banner-nav button {
+        width: 30px !important;
+        height: 30px !important;
+        min-height: 30px !important;
+        font-size: 13px !important;
+    }
+
+    html body #bannerPrev { left: 6px !important; }
+    html body #bannerNext { right: 6px !important; }
 }
