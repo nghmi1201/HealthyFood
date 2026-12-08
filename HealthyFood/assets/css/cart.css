@@ -8,6 +8,7 @@
 }
 
 :root {
+    --hf-green: #6A9CD7;
     --price-red: #922a43;
     --danger: #c0392b;
 }
@@ -940,3 +941,4 @@
         text-align: center;
     }
 }
+
