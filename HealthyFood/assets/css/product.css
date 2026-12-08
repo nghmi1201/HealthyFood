@@ -1,1490 +1,626 @@
-/* --- GIAO DIỆN TRANG CHI TIẾT SẢN PHẨM 2 CỘT --- */
-.detail-page-container {
-  max-width: 1200px;
-  margin: 30px auto;
-  padding: 0 20px;
-}
-
-.breadcrumb {
-  font-size: 14px;
-  color: #666;
-  margin-bottom: 20px;
-}
-
-.breadcrumb a {
-  color: #5B0015;
-  text-decoration: none;
-}
-
-/* Khung chia 2 cột */
-.detail-layout {
-  display: flex;
-  gap: 50px;
-  background: #ffffff;
-  padding: 30px;
-  border-radius: 12px;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
-  align-items: flex-start;
-}
-
-/* Cột Ảnh Bên Trái */
-.detail-image-col {
-  flex: 1;
-  max-width: 480px;
-}
-
-.detail-image-col img {
+/* =========================================
+   1. BANNER & BỘ LỌC TRANG SẢN PHẨM
+   ========================================= */
+.hero-banner {
+  position: relative;
   width: 100%;
-  height: auto;
-  border-radius: 12px;
-  object-fit: cover;
-}
-
-/* Cột Thông Tin Bên Phải */
-.detail-info-col {
-  flex: 1.2;
-}
-
-.detail-info-col h1 {
-  font-size: 26px;
-  color: #5B0015;
-  margin-bottom: 15px;
-}
-
-.detail-info-col .price {
-  font-size: 24px;
-  font-weight: bold;
-  color: #922a43;
-  margin-bottom: 20px;
-}
-
-.detail-info-col .meta-info {
-  font-size: 15px;
-  line-height: 1.8;
-  color: #444;
-  margin-bottom: 20px;
-}
-
-.detail-info-col .description {
-  font-size: 14px;
-  line-height: 1.6;
-  color: #555;
-  padding-top: 15px;
-  border-top: 1px solid #eee;
-  margin-bottom: 25px;
-}
-
-.btn-buy-now {
-  color: var(--button-ink);
-  border: none;
-  padding: 12px 35px;
-  font-size: 16px;
-  font-weight: bold;
-  border-radius: 8px;
-  cursor: pointer;
-  transition: background 0.2s;
-    background: var(--button-blue);
-}
-
-.btn-buy-now:hover {
-  background: var(--button-hover);
-    color: var(--button-ink);
-}
-
-@media (max-width: 768px) {
-  .detail-layout {
-    flex-direction: column;
-  }
-  .detail-image-col {
-    max-width: 100%;
-  }
-}
-.product-image,
-.product-card img,
-.product-item img {
-  width: 100% !important;
-  height: auto !important;
-  aspect-ratio: 1 / 1 !important; /* Ép tỷ lệ vuông 1:1 khớp tuyệt đối với ảnh */
-  object-fit: cover !important;   /* Tràn khít khung, loại bỏ hoàn toàn viền hở */
-  display: block;
-  background-color: #eff4ec;
-}
-
-
-.product-image-wrap,
-.product-card-img,
-.product-thumb {
-  height: auto !important;
-  aspect-ratio: 1 / 1 !important;
-  background-color: #eff4ec !important;
+  height: 300px;
   overflow: hidden;
-}
-/* Tự động tìm thẻ bao ngoài trực tiếp và thẻ card chứa ảnh để xóa khoảng trắng trên */
-*:has(> .product-image) {
-  padding: 0 !important;
-  margin-top: 0 !important;
-  overflow: hidden !important;
-}
-
-*:has(> *:has(> .product-image)) {
-  padding-top: 0 !important;
-  overflow: hidden !important;
-}
-
-.product-image {
-  margin-top: 0 !important;
-  border-radius: 0 !important;
-}
-/* Hai nút mua hàng trên trang chi tiết sản phẩm */
-.buy-row #btnAddCart,
-.buy-row #btnBuyNow {
-    background: var(--button-blue, #80aee8);
-    color: var(--button-ink, #5b0015);
-    border: 1px solid var(--button-ink, #5b0015);
-}
-
-.buy-row #btnAddCart:hover:not(:disabled),
-.buy-row #btnBuyNow:hover:not(:disabled) {
-    background: var(--button-hover, #6a9cd7);
-}
-
-.hero-banner {
-    position: relative;
-    width: 100%;
-    height: 400px;
-    overflow: hidden;
-    margin-bottom: 40px;
-}
-.hero-banner img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-    display: block;
-}
-.hero-banner::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(rgba(25, 12, 12, 0.33), rgba(15, 10, 10, 0.33));
-    pointer-events: none;
-}
-/* --- BANNER TRANG SẢN PHẨM --- */
-.hero-banner {
-    position: relative;
-    width: 100%;
-    height: 300px;
-    overflow: hidden;
-    margin-bottom: 40px;
+  margin-bottom: 40px;
 }
 
 .hero-banner img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-    display: block;
-}
-
-.hero-banner::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(rgba(25, 12, 12, 0.33), rgba(15, 10, 10, 0.33));
-    pointer-events: none;
-}
-
-/* --- GIAO DIỆN TRANG CHI TIẾT SẢN PHẨM 2 CỘT --- */
-.detail-page-container {
-  max-width: 1200px;
-  margin: 30px auto;
-  padding: 0 20px;
-}
-
-.breadcrumb {
-  font-size: 14px;
-  color: #666;
-  margin-bottom: 20px;
-}
-
-.breadcrumb a {
-  color: #5B0015;
-  text-decoration: none;
-}
-
-.detail-layout {
-  display: flex;
-  gap: 50px;
-  background: #ffffff;
-  padding: 30px;
-  border-radius: 12px;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
-  align-items: flex-start;
-}
-
-.detail-image-col {
-  flex: 1;
-  max-width: 480px;
-}
-
-.detail-image-col img {
   width: 100%;
-  height: auto;
-  border-radius: 12px;
+  height: 100%;
   object-fit: cover;
+  object-position: center;
+  display: block;
 }
 
-.detail-info-col {
-  flex: 1.2;
+.hero-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(25, 12, 12, 0.33), rgba(15, 10, 10, 0.33));
+  pointer-events: none;
 }
 
-.detail-info-col h1 {
-  font-size: 26px;
-  color: #5B0015;
-  margin-bottom: 15px;
+#product-filter h1,
+#product-filter > p {
+  text-align: center;
 }
 
-.detail-info-col .price {
-  font-size: 24px;
-  font-weight: bold;
-  color: #922a43;
-  margin-bottom: 20px;
-}
-
-.detail-info-col .meta-info {
-  font-size: 15px;
-  line-height: 1.8;
-  color: #444;
-  margin-bottom: 20px;
-}
-
-.detail-info-col .description {
-  font-size: 14px;
-  line-height: 1.6;
-  color: #555;
-  padding-top: 15px;
-  border-top: 1px solid #eee;
-  margin-bottom: 25px;
-}
-
-.btn-buy-now {
-  color: var(--button-ink);
-  border: none;
-  padding: 12px 35px;
-  font-size: 16px;
-  font-weight: bold;
-  border-radius: 8px;
-  cursor: pointer;
-  transition: background 0.2s;
-  background: var(--button-blue);
-}
-
-.btn-buy-now:hover {
-  background: var(--button-hover);
-  color: var(--button-ink);
-}
-
-.buy-row #btnAddCart,
-.buy-row #btnBuyNow {
-    background: var(--button-blue, #80aee8);
-    color: var(--button-ink, #5b0015);
-    border: 1px solid var(--button-ink, #5b0015);
-}
-
-.buy-row #btnAddCart:hover:not(:disabled),
-.buy-row #btnBuyNow:hover:not(:disabled) {
-    background: var(--button-hover, #6a9cd7);
-}
-
-/* --- KHÔI PHỤC LƯỚI VÀ THẺ SẢN PHẨM CHUẨN --- */
 #product-list {
-  text-align: left !important;
+  text-align: left;
 }
 
+/* =========================================
+   2. LƯỚI & THẺ SẢN PHẨM (PRODUCT.HTML)
+   ========================================= */
 #productContainer {
-  display: grid !important;
-  grid-template-columns: repeat(4, 1fr) !important;
-  gap: 24px !important;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
 }
 
 #productContainer > div,
 .product-card,
 .product-item {
-  width: 100% !important;
-  text-align: left !important;
-  display: flex !important;
-  flex-direction: column !important;
-}
-
-.product-image,
-.product-card img,
-.product-item img {
-  width: 100% !important;
-  height: auto !important;
-  aspect-ratio: 1 / 1 !important;
-  object-fit: cover !important;
-  display: block;
-  background-color: #eff4ec;
-  margin-top: 0 !important;
-  border-radius: 0 !important;
+  width: 100%;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
 }
 
 .product-image-wrap,
 .product-card-img,
 .product-thumb {
-  height: auto !important;
-  aspect-ratio: 1 / 1 !important;
-  background-color: #eff4ec !important;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  background-color: #eff4ec;
   overflow: hidden;
-  padding: 0 !important;
+  padding: 0;
 }
 
-@media (max-width: 992px) {
-  #productContainer {
-    grid-template-columns: repeat(2, 1fr) !important;
-  }
+.product-image,
+.product-card img,
+.product-item img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+  background-color: #eff4ec;
+  margin-top: 0;
+  border-radius: 0;
 }
 
-@media (max-width: 768px) {
-  .detail-layout {
-    flex-direction: column;
-  }
-  .detail-image-col {
-    max-width: 100%;
-  }
-  .hero-banner {
-    height: 200px;
-  }
-}
-
-@media (max-width: 576px) {
-  #productContainer {
-    grid-template-columns: 1fr !important;
-  }
-}
-
-
-/* Tô lại màu nền xanh và chữ đỏ nâu cho nút bấm (dù là thẻ <a> hay <button>) */
+/* Nút bấm trên card sản phẩm */
 #productContainer a,
 #productContainer button,
 .product-card a,
 .product-card button {
-    background-color: var(--button-blue, #80aee8) !important;
-    color: var(--button-ink, #5b0015) !important;
-    border: 1px solid var(--button-ink, #5b0015) !important;
-    font-weight: 600 !important;
-    text-decoration: none !important;
-    display: inline-flex !important;
-    align-items: center;
-    justify-content: center;
+  background-color: var(--button-blue, #80aee8);
+  color: var(--button-ink, #5b0015);
+  border: 1px solid var(--button-ink, #5b0015);
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
 
 #productContainer a:hover,
 #productContainer button:hover,
 .product-card a:hover,
 .product-card button:hover {
-    background-color: var(--button-hover, #6a9cd7) !important;
-    color: var(--button-ink, #5b0015) !important;
+  background-color: var(--button-hover, #6a9cd7);
+  color: var(--button-ink, #5b0015);
+}
 
-}
-#product-filter h1,
-#product-filter > p {
-  text-align: center;
-}
 /* =========================================
-   RESPONSIVE RIENG - HEALTHYFOOD PRODUCT
+   3. GIAO DIỆN TRANG CHI TIẾT 2 CỘT
    ========================================= */
-
-/* Khung noi dung chinh */
-
-.hf-products-page .product-main {
-    width: 100%;
-    max-width: 1240px;
-    margin: 0 auto;
-    padding: 0 24px 40px;
-    box-sizing: border-box;
+.detail-page-container {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 20px;
 }
 
-/* Khung bo loc va danh sach san pham */
+.breadcrumb {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.breadcrumb a {
+  color: #5B0015;
+  text-decoration: none;
+}
+
+.detail-layout {
+  display: flex;
+  gap: 50px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  align-items: flex-start;
+}
+
+.detail-image-col {
+  flex: 1;
+  max-width: 480px;
+}
+
+.detail-image-col img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+  display: block;
+}
+
+.detail-info-col {
+  flex: 1.2;
+}
+
+.detail-info-col h1 {
+  font-size: 26px;
+  color: #5B0015;
+  margin-bottom: 15px;
+}
+
+.detail-info-col .price {
+  font-size: 24px;
+  font-weight: bold;
+  color: #922a43;
+  margin-bottom: 20px;
+}
+
+.detail-info-col .meta-info {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+.detail-info-col .description {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #555;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+  margin-bottom: 25px;
+}
+
+.btn-buy-now,
+.buy-row #btnAddCart,
+.buy-row #btnBuyNow {
+  background: var(--button-blue, #80aee8);
+  color: var(--button-ink, #5b0015);
+  border: 1px solid var(--button-ink, #5b0015);
+  padding: 12px 35px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-buy-now:hover,
+.buy-row #btnAddCart:hover:not(:disabled),
+.buy-row #btnBuyNow:hover:not(:disabled) {
+  background: var(--button-hover, #6a9cd7);
+  color: var(--button-ink, #5b0015);
+}
+
+/* =========================================
+   4. RESPONSIVE RIÊNG - HEALTHYFOOD PRODUCT
+   ========================================= */
+.hf-products-page .product-main {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 clamp(12px, 2.5vw, 24px) 40px;
+  box-sizing: border-box;
+}
 
 .hf-products-page #product-filter,
 .hf-products-page #product-list {
-    width: 100%;
-    max-width: 1200px;
-    margin-left: auto;
-    margin-right: auto;
-    min-width: 0;
-    box-sizing: border-box;
+  width: 100%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  min-width: 0;
+  box-sizing: border-box;
 }
 
-/* Tieu de trang */
-
 .hf-products-page #product-filter {
-    padding: 40px 0 30px;
-    text-align: center;
+  padding: 40px 0 30px;
+  text-align: center;
 }
 
 .hf-products-page #product-filter h1 {
-    font-size: 36px;
-    line-height: 1.3;
-    overflow-wrap: anywhere;
+  font-size: clamp(22px, 3.5vw, 36px);
+  line-height: 1.3;
+  overflow-wrap: anywhere;
 }
 
 .hf-products-page #product-filter > p {
-    font-size: 16px;
-    line-height: 1.6;
+  font-size: clamp(14px, 1.8vw, 16px);
+  line-height: 1.6;
 }
-
-/* Bo loc san pham */
 
 .hf-products-page .product-tools {
-    display: grid;
-    grid-template-columns:
-        minmax(0, 2fr)
-        minmax(0, 1.5fr)
-        minmax(0, 1fr);
-    align-items: center;
-    gap: 16px;
-    width: 100%;
-    max-width: 1000px;
-    margin: 24px auto 0;
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1.5fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  max-width: 1000px;
+  min-width: 0;
+  margin: 24px auto 0;
 }
 
-/* O tim kiem va hai o select */
+.hf-products-page .product-tools > * {
+  min-width: 0;
+  max-width: 100%;
+}
 
 .hf-products-page .product-tools #search,
 .hf-products-page .product-tools #category,
 .hf-products-page .product-tools #sort {
-    width: 100%;
-    min-width: 0;
-    max-width: 100%;
-    min-height: 45px;
-    margin: 0;
-    box-sizing: border-box;
+  width: 100%;
+  min-height: 45px;
+  margin: 0;
+  box-sizing: border-box;
 }
-
-/* Danh sach san pham */
 
 .hf-products-page #product-list {
-    padding: 10px 0 30px;
+  padding: 10px 0 30px;
 }
-
-/* Luoi san pham */
 
 .hf-products-page #productContainer {
-    display: grid !important;
-    grid-template-columns:
-        repeat(4, minmax(0, 1fr)) !important;
-    gap: 24px !important;
-    width: 100%;
-    min-width: 0;
+  gap: clamp(10px, 2vw, 24px);
+  width: 100%;
+  min-width: 0;
 }
-
-/* The san pham */
 
 .hf-products-page #productContainer .product-card {
-    width: 100% !important;
-    min-width: 0;
-    max-width: 100%;
-    display: flex;
-    flex-direction: column;
-    box-sizing: border-box;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
 }
-
-/* Anh san pham */
-
-.hf-products-page .product-card .product-image {
-    width: 100% !important;
-    max-width: 100%;
-    height: auto !important;
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
-    display: block;
-}
-
-/* Thong tin san pham */
 
 .hf-products-page .product-card .product-info {
-    padding: 16px;
-    min-width: 0;
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    overflow-wrap: anywhere;
+  padding: clamp(10px, 1.5vw, 16px);
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow-wrap: anywhere;
 }
-
-/* Nut xem chi tiet */
 
 .hf-products-page .product-card .detail-button {
-    width: 100%;
-    min-height: 44px;
-    margin-top: auto;
-    box-sizing: border-box;
-    white-space: normal;
-    text-align: center;
+  width: 100%;
+  min-height: 44px;
+  margin-top: auto;
+  box-sizing: border-box;
+  white-space: normal;
+  text-align: center;
+  line-height: 1.4;
 }
-/* =========================================
-   PRODUCT DETAIL
-   ========================================= */
 
+/* =========================================
+   5. RESPONSIVE PRODUCT DETAIL
+   ========================================= */
 .hf-product-detail-page .detail-page-container {
-    width: 100%;
-    max-width: 1200px;
-    margin: 30px auto;
-    padding: 0 24px;
-    box-sizing: border-box;
+  width: 100%;
+  max-width: 1200px;
+  margin: 30px auto;
+  padding-left: max(clamp(12px, 2.5vw, 24px), env(safe-area-inset-left, 0px));
+  padding-right: max(clamp(12px, 2.5vw, 24px), env(safe-area-inset-right, 0px));
+  box-sizing: border-box;
 }
 
 .hf-product-detail-page .detail-layout {
-    display: flex;
-    align-items: flex-start;
-    width: 100%;
-    min-width: 0;
-    box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  gap: clamp(16px, 3vw, 36px);
+  box-sizing: border-box;
 }
 
 .hf-product-detail-page .detail-image-col,
 .hf-product-detail-page .detail-info-col {
-    min-width: 0;
-    box-sizing: border-box;
-}
-
-.hf-product-detail-page .detail-image-col img {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    height: auto;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
 }
 
 .hf-product-detail-page .detail-info-col {
-    overflow-wrap: anywhere;
-}
-
-/* Gia san pham */
-
-.hf-product-detail-page .price {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: 10px;
-}
-
-/* Khu vuc mua hang */
-
-.hf-product-detail-page .buy-row {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 12px;
-    min-width: 0;
-}
-
-/* Bo tang giam so luong */
-
-.hf-product-detail-page .qty {
-    display: flex;
-    align-items: center;
-    max-width: 100%;
-}
-
-.hf-product-detail-page #qtyMinus,
-.hf-product-detail-page #qtyPlus {
-    min-width: 40px;
-    min-height: 44px;
-}
-
-.hf-product-detail-page #qtyInput {
-    width: 55px;
-    min-width: 0;
-    min-height: 44px;
-    text-align: center;
-    box-sizing: border-box;
-}
-
-/* Nut mua hang */
-
-.hf-product-detail-page #btnAddCart,
-.hf-product-detail-page #btnBuyNow {
-    max-width: 100%;
-    min-height: 44px;
-    white-space: normal;
-    box-sizing: border-box;
-}
-/* =========================================
-   TABLET - 992PX
-   ========================================= */
-
-@media screen and (max-width: 992px) {
-
-    .hf-products-page #productContainer {
-        grid-template-columns:
-            repeat(3, minmax(0, 1fr)) !important;
-        gap: 18px !important;
-    }
-
-    .hf-products-page .product-main {
-        padding-left: 20px;
-        padding-right: 20px;
-    }
-
-    .hf-product-detail-page .detail-layout {
-        gap: 25px;
-        padding: 20px;
-    }
-}
-
-
-/* =========================================
-   MOBILE - 768PX
-   ========================================= */
-
-@media screen and (max-width: 768px) {
-
-    /* PRODUCT */
-
-    .hf-products-page .product-main {
-        padding: 0 16px 30px;
-    }
-
-    .hf-products-page #product-filter {
-        padding: 24px 0;
-    }
-
-    .hf-products-page #product-filter h1 {
-        font-size: 26px;
-    }
-
-    .hf-products-page #product-filter > p {
-        font-size: 14px;
-    }
-
-    .hf-products-page .product-tools {
-        grid-template-columns: 1fr;
-        gap: 10px;
-        margin-top: 16px;
-    }
-
-    .hf-products-page .product-tools #search,
-    .hf-products-page .product-tools #category,
-    .hf-products-page .product-tools #sort {
-        width: 100%;
-        font-size: 16px;
-        min-height: 44px;
-    }
-
-    .hf-products-page #productContainer {
-        grid-template-columns:
-            repeat(2, minmax(0, 1fr)) !important;
-        gap: 14px !important;
-    }
-
-    /* PRODUCT DETAIL */
-
-    .hf-product-detail-page .detail-page-container {
-        margin: 20px auto;
-        padding: 0 16px;
-    }
-
-    .hf-product-detail-page .breadcrumb {
-        font-size: 13px;
-        line-height: 1.5;
-        overflow-wrap: anywhere;
-    }
-
-    .hf-product-detail-page .detail-layout {
-        flex-direction: column;
-        align-items: stretch;
-        gap: 20px;
-        padding: 16px;
-    }
-
-    .hf-product-detail-page .detail-image-col,
-    .hf-product-detail-page .detail-info-col {
-        width: 100%;
-        max-width: 100%;
-        flex: auto;
-    }
-
-    .hf-product-detail-page .detail-info-col h1 {
-        font-size: 24px;
-        line-height: 1.4;
-    }
-
-    .hf-product-detail-page .price {
-        font-size: 22px;
-    }
-
-    .hf-product-detail-page .description,
-    .hf-product-detail-page .meta-info {
-        font-size: 14px;
-        line-height: 1.6;
-    }
-}
-
-
-/* =========================================
-   SMALL MOBILE - 576PX
-   ========================================= */
-
-@media screen and (max-width: 576px) {
-
-    .hf-products-page .product-main {
-        padding-left: 12px;
-        padding-right: 12px;
-    }
-
-    .hf-products-page #product-filter h1 {
-        font-size: 22px;
-    }
-
-    .hf-products-page #product-list h2 {
-        font-size: 20px;
-    }
-
-    .hf-products-page #productContainer {
-        gap: 10px !important;
-    }
-
-    .hf-products-page .product-card .product-info {
-        padding: 10px;
-    }
-
-    .hf-products-page .product-card h3 {
-        font-size: 15px;
-        line-height: 1.4;
-        min-height: 0;
-    }
-
-    .hf-products-page .product-category {
-        font-size: 11px;
-    }
-
-    .hf-products-page .product-description {
-        font-size: 13px;
-        min-height: 0;
-    }
-
-    .hf-products-page .product-price {
-        font-size: 16px;
-    }
-
-    .hf-products-page .detail-button {
-        font-size: 13px;
-        padding: 10px 6px;
-    }
-
-    /* PRODUCT DETAIL */
-
-    .hf-product-detail-page .detail-page-container {
-        padding: 0 12px;
-    }
-
-    .hf-product-detail-page .detail-layout {
-        padding: 12px;
-        gap: 16px;
-    }
-
-    .hf-product-detail-page .detail-info-col h1 {
-        font-size: 20px;
-    }
-
-    .hf-product-detail-page .buy-row {
-        flex-direction: column;
-        align-items: stretch;
-    }
-
-    .hf-product-detail-page .qty {
-        align-self: flex-start;
-    }
-
-    .hf-product-detail-page #btnAddCart,
-    .hf-product-detail-page #btnBuyNow {
-        width: 100%;
-        padding: 12px;
-        font-size: 15px;
-    }
-}
-
-
-/* =========================================
-   EXTRA SMALL MOBILE - 360PX
-   ========================================= */
-
-@media screen and (max-width: 360px) {
-
-    .hf-products-page #productContainer {
-        grid-template-columns: 1fr !important;
-    }
-
-    .hf-products-page #product-filter h1 {
-        font-size: 20px;
-    }
-
-    .hf-product-detail-page .detail-info-col h1 {
-        font-size: 18px;
-    }
-}
-/* =========================================
-   RESPONSIVE FOOTER RIENG
-   PRODUCT VA PRODUCT DETAIL
-   ========================================= */
-
-/* Khung footer */
-
-:is(.hf-products-page, .hf-product-detail-page) .site-footer {
-    width: 100%;
-    max-width: 100%;
-    box-sizing: border-box;
-}
-
-/* Khung chua cac cot footer */
-
-:is(.hf-products-page, .hf-product-detail-page) .site-footer .container {
-    max-width: 1200px !important;
-    box-sizing: border-box;
-}
-
-/* Cho phep cac cot co gian */
-
-:is(.hf-products-page, .hf-product-detail-page) .site-footer .footer-col {
-    min-width: 0;
-    max-width: 100%;
-    overflow-wrap: anywhere;
-}
-
-/* =========================================
-   TABLET - TOI DA 992PX
-   ========================================= */
-
-@media screen and (max-width: 992px) {
-
-    :is(.hf-products-page, .hf-product-detail-page) .site-footer .footer-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-        gap: 24px !important;
-    }
-
-    :is(.hf-products-page, .hf-product-detail-page) .site-footer .footer-col h4 {
-        white-space: normal !important;
-        height: auto !important;
-        min-height: 36px;
-    }
-
-}
-
-/* =========================================
-   MOBILE - TOI DA 576PX
-   ========================================= */
-
-@media screen and (max-width: 576px) {
-
-    :is(.hf-products-page, .hf-product-detail-page) .site-footer {
-        padding-top: 30px !important;
-    }
-
-    :is(.hf-products-page, .hf-product-detail-page) .site-footer .container {
-        width: 100% !important;
-        padding-left: 20px !important;
-        padding-right: 20px !important;
-    }
-
-    :is(.hf-products-page, .hf-product-detail-page) .site-footer .footer-grid {
-        grid-template-columns: minmax(0, 1fr) !important;
-        gap: 28px !important;
-        padding-bottom: 30px !important;
-    }
-
-    :is(.hf-products-page, .hf-product-detail-page) .site-footer .footer-bottom-flex {
-        flex-direction: column !important;
-        align-items: center !important;
-        text-align: center !important;
-    }
-
-    :is(.hf-products-page, .hf-product-detail-page) .site-footer .footer-socials {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 8px;
-        max-width: 100%;
-    }
-
-    :is(.hf-products-page, .hf-product-detail-page) .site-footer .footer-badges {
-        flex-wrap: wrap !important;
-        max-width: 100%;
-    }
-
-    :is(.hf-products-page, .hf-product-detail-page) .site-footer .badge,
-    :is(.hf-products-page, .hf-product-detail-page) .site-footer .pay-tag {
-        max-width: 100%;
-        white-space: normal;
-        overflow-wrap: anywhere;
-    }
-
-}
-
-/* =========================================
-   DIEN THOAI NHO - TOI DA 360PX
-   ========================================= */
-
-@media screen and (max-width: 360px) {
-
-    :is(.hf-products-page, .hf-product-detail-page) .site-footer .container {
-        padding-left: 16px !important;
-        padding-right: 16px !important;
-    }
-
-    :is(.hf-products-page, .hf-product-detail-page) .site-footer .footer-col h4 {
-        font-size: 15px !important;
-    }
-
-}
-/* =========================================
-   BO SUNG 1. NEN TANG RESPONSIVE
-   PRODUCT VA PRODUCT DETAIL
-   ========================================= */
-
-:is(.hf-products-page, .hf-product-detail-page) {
-    margin: 0;
-    min-width: 0;
-    max-width: 100%;
-}
-
-/* Tinh kich thuoc chinh xac */
-
-.hf-products-page .product-main,
-.hf-products-page .product-main *,
-.hf-product-detail-page .detail-page-container,
-.hf-product-detail-page .detail-page-container * {
-    box-sizing: border-box;
-}
-
-/* Khung noi dung linh hoat */
-
-.hf-products-page .product-main,
-.hf-product-detail-page .detail-page-container {
-    width: 100%;
-    min-width: 0;
-}
-
-/* Hinh anh tu co gian */
-
-.hf-products-page .product-main img,
-.hf-product-detail-page .detail-page-container img {
-    max-width: 100%;
-}
-
-/* Chu dai tu xuong dong */
-
-.hf-products-page .product-info,
-.hf-products-page .product-price,
-.hf-product-detail-page .detail-info-col,
-.hf-product-detail-page .breadcrumb,
-.hf-product-detail-page .description,
-.hf-product-detail-page .meta-info {
-    overflow-wrap: anywhere;
-    min-width: 0;
-}
-
-/* Nut bam cam ung */
-
-.hf-products-page .detail-button,
-.hf-product-detail-page #btnAddCart,
-.hf-product-detail-page #btnBuyNow {
-    min-height: 44px;
-    max-width: 100%;
-    white-space: normal;
-}
-
-/* Nut tang giam so luong */
-
-.hf-product-detail-page #qtyMinus,
-.hf-product-detail-page #qtyPlus {
-    min-width: 44px;
-    min-height: 44px;
-}
-
-.hf-product-detail-page .buy-row > * {
-    min-width: 0;
-    max-width: 100%;
-}
-/* =========================================
-   BO SUNG 2. PRODUCT LINH HOAT
-   ========================================= */
-
-.hf-products-page .product-main {
-    max-width: 1240px;
-    margin-inline: auto;
-
-    padding-left: clamp(12px, 2.5vw, 24px);
-    padding-right: clamp(12px, 2.5vw, 24px);
-}
-
-.hf-products-page #product-filter h1 {
-    font-size: clamp(22px, 3.5vw, 36px);
-    line-height: 1.3;
-}
-
-.hf-products-page #product-filter > p {
-    font-size: clamp(14px, 1.8vw, 16px);
-}
-
-.hf-products-page .product-tools {
-    min-width: 0;
-    max-width: 1000px;
-}
-
-.hf-products-page .product-tools > * {
-    min-width: 0;
-    max-width: 100%;
-}
-
-.hf-products-page #productContainer {
-    gap: clamp(10px, 2vw, 24px) !important;
-}
-
-.hf-products-page .product-card .product-info {
-    padding: clamp(10px, 1.5vw, 16px);
-}
-
-.hf-products-page .product-card h3 {
-    overflow-wrap: anywhere;
-}
-
-.hf-products-page .product-price {
-    white-space: normal;
-    overflow-wrap: anywhere;
-}
-
-.hf-products-page .detail-button {
-    line-height: 1.4;
-}
-
-/* Man hinh rat nho */
-
-@media screen and (max-width: 360px) {
-
-    .hf-products-page #product-filter h1 {
-        font-size: 20px;
-    }
-
-    .hf-products-page #productContainer {
-        grid-template-columns:
-            minmax(0, 1fr) !important;
-    }
-
-}
-/* =========================================
-   BO SUNG 3. PRODUCT DETAIL LINH HOAT
-   ========================================= */
-
-.hf-product-detail-page .detail-page-container {
-    width: 100%;
-    max-width: 1200px;
-
-    margin-left: auto;
-    margin-right: auto;
-
-    padding-left: clamp(12px, 2.5vw, 24px);
-    padding-right: clamp(12px, 2.5vw, 24px);
-}
-
-.hf-product-detail-page .detail-layout {
-    width: 100%;
-    max-width: 100%;
-    min-width: 0;
-    gap: clamp(16px, 3vw, 36px);
-}
-
-.hf-product-detail-page .detail-image-col,
-.hf-product-detail-page .detail-info-col {
-    min-width: 0;
-    max-width: 100%;
-}
-
-.hf-product-detail-page .detail-image-col img {
-    display: block;
-    width: 100%;
-    height: auto;
-    max-width: 100%;
+  overflow-wrap: anywhere;
 }
 
 .hf-product-detail-page .detail-info-col h1 {
-    font-size: clamp(20px, 3vw, 32px);
-    line-height: 1.4;
+  font-size: clamp(20px, 3vw, 32px);
+  line-height: 1.4;
 }
 
 .hf-product-detail-page .price {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px 12px;
-    align-items: baseline;
-    font-size: clamp(20px, 3vw, 30px);
-}
-
-.hf-product-detail-page .compare-price {
-    white-space: normal;
-    overflow-wrap: anywhere;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 12px;
+  font-size: clamp(20px, 3vw, 30px);
 }
 
 .hf-product-detail-page .buy-row {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
 }
 
 .hf-product-detail-page .qty {
-    max-width: 100%;
-    flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  max-width: 100%;
+  flex-shrink: 0;
 }
 
-/* Dien thoai va tablet nho */
+.hf-product-detail-page #qtyMinus,
+.hf-product-detail-page #qtyPlus {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.hf-product-detail-page #qtyInput {
+  width: 55px;
+  min-width: 0;
+  min-height: 44px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.hf-product-detail-page #btnAddCart,
+.hf-product-detail-page #btnBuyNow {
+  max-width: 100%;
+  min-height: 44px;
+  white-space: normal;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   6. BREAKPOINTS (TABLET & MOBILE)
+   ========================================= */
+@media screen and (max-width: 992px) {
+  #productContainer,
+  .hf-products-page #productContainer {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .hf-product-detail-page .detail-layout {
+    gap: 25px;
+    padding: 20px;
+  }
+}
 
 @media screen and (max-width: 768px) {
+  .hero-banner {
+    height: 200px;
+  }
 
-    .hf-product-detail-page .detail-layout {
-        flex-direction: column;
-        align-items: stretch;
-    }
+  .hf-products-page #product-filter {
+    padding: 24px 0;
+  }
 
-    .hf-product-detail-page .detail-image-col,
-    .hf-product-detail-page .detail-info-col {
-        width: 100%;
-        max-width: 100%;
-        flex: auto;
-    }
+  .hf-products-page .product-tools {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin-top: 16px;
+  }
 
-    .hf-product-detail-page #qtyInput {
-        font-size: 16px;
-    }
+  .hf-products-page .product-tools #search,
+  .hf-products-page .product-tools #category,
+  .hf-products-page .product-tools #sort {
+    font-size: 16px;
+    min-height: 44px;
+  }
 
-}
+  #productContainer,
+  .hf-products-page #productContainer {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
 
-/* Dien thoai nho */
+  .detail-layout,
+  .hf-product-detail-page .detail-layout {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+    padding: 16px;
+  }
 
-@media screen and (max-width: 576px) {
-
-    .hf-product-detail-page .buy-row {
-        flex-direction: column;
-        align-items: stretch;
-    }
-
-    .hf-product-detail-page #btnAddCart,
-    .hf-product-detail-page #btnBuyNow {
-        width: 100%;
-        min-height: 44px;
-    }
-
-}
-
-@media screen and (max-width: 360px) {
-
-    .hf-product-detail-page .detail-info-col h1 {
-        font-size: 18px;
-    }
-
-}
-/* =========================================
-   BO SUNG 5. FOOTER MOI KICH THUOC
-   ========================================= */
-
-:is(.hf-products-page, .hf-product-detail-page)
-.site-footer,
-:is(.hf-products-page, .hf-product-detail-page)
-.site-footer * {
-    box-sizing: border-box;
-}
-
-:is(.hf-products-page, .hf-product-detail-page)
-.site-footer {
+  .detail-image-col,
+  .detail-info-col,
+  .hf-product-detail-page .detail-image-col,
+  .hf-product-detail-page .detail-info-col {
     width: 100%;
     max-width: 100%;
+    flex: auto;
+  }
+
+  .hf-product-detail-page #qtyInput {
+    font-size: 16px;
+  }
 }
-
-:is(.hf-products-page, .hf-product-detail-page)
-.site-footer .container {
-    max-width: 1200px !important;
-}
-
-:is(.hf-products-page, .hf-product-detail-page)
-.site-footer .footer-col {
-    min-width: 0;
-    max-width: 100%;
-    overflow-wrap: anywhere;
-}
-
-:is(.hf-products-page, .hf-product-detail-page)
-.site-footer .footer-col h4 {
-    white-space: normal !important;
-    height: auto !important;
-    min-height: 36px;
-}
-
-:is(.hf-products-page, .hf-product-detail-page)
-.site-footer .footer-badges,
-
-:is(.hf-products-page, .hf-product-detail-page)
-.site-footer .footer-socials {
-    flex-wrap: wrap !important;
-    max-width: 100%;
-}
-
-:is(.hf-products-page, .hf-product-detail-page)
-.site-footer .badge,
-
-:is(.hf-products-page, .hf-product-detail-page)
-.site-footer .pay-tag {
-    max-width: 100%;
-    white-space: normal !important;
-    overflow-wrap: anywhere;
-}
-
-:is(.hf-products-page, .hf-product-detail-page)
-.site-footer .footer-bottom-flex > * {
-    min-width: 0;
-    max-width: 100%;
-    overflow-wrap: anywhere;
-}
-
-/* FOOTER MAY TINH - 4 COT */
-
-@media screen and (width > 992px) {
-
-    :is(.hf-products-page, .hf-product-detail-page)
-    .site-footer .footer-grid {
-        grid-template-columns:
-            minmax(0, 1.3fr)
-            minmax(0, 1fr)
-            minmax(0, 1fr)
-            minmax(0, 1.15fr) !important;
-    }
-
-}
-
-/* FOOTER TABLET - 2 COT */
-
-@media screen and (max-width: 992px) {
-
-    :is(.hf-products-page, .hf-product-detail-page)
-    .site-footer .container {
-        width: 100% !important;
-        max-width: 100% !important;
-        padding-left: 20px !important;
-        padding-right: 20px !important;
-    }
-
-    :is(.hf-products-page, .hf-product-detail-page)
-    .site-footer .footer-grid {
-        grid-template-columns:
-            repeat(2, minmax(0, 1fr)) !important;
-
-        gap: 24px !important;
-    }
-
-}
-
-/* FOOTER DIEN THOAI - 1 COT */
 
 @media screen and (max-width: 576px) {
+  #productContainer,
+  .hf-products-page #productContainer {
+    gap: 10px;
+  }
 
-    :is(.hf-products-page, .hf-product-detail-page)
-    .site-footer {
-        padding-top: 30px !important;
-    }
+  .hf-products-page .product-card h3 {
+    font-size: 15px;
+    line-height: 1.4;
+  }
 
-    :is(.hf-products-page, .hf-product-detail-page)
-    .site-footer .footer-grid {
-        grid-template-columns:
-            minmax(0, 1fr) !important;
+  .hf-products-page .product-category {
+    font-size: 11px;
+  }
 
-        gap: 28px !important;
-        padding-bottom: 30px !important;
-    }
+  .hf-products-page .product-description {
+    font-size: 13px;
+  }
 
-    :is(.hf-products-page, .hf-product-detail-page)
-    .site-footer .footer-col h4 {
-        min-height: 0;
-    }
+  .hf-products-page .product-price {
+    font-size: 16px;
+  }
 
-    :is(.hf-products-page, .hf-product-detail-page)
-    .site-footer .footer-bottom-flex {
-        flex-direction: column !important;
-        align-items: center !important;
-        text-align: center !important;
-    }
+  .hf-products-page .detail-button {
+    font-size: 13px;
+    padding: 10px 6px;
+  }
 
-    :is(.hf-products-page, .hf-product-detail-page)
-    .site-footer .footer-socials {
-        display: flex;
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 8px;
-    }
+  .hf-product-detail-page .detail-layout {
+    padding: 12px;
+    gap: 16px;
+  }
 
+  .hf-product-detail-page .buy-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hf-product-detail-page .qty {
+    align-self: flex-start;
+  }
+
+  .hf-product-detail-page #btnAddCart,
+  .hf-product-detail-page #btnBuyNow {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+  }
 }
-
-/* FOOTER DIEN THOAI RAT NHO */
 
 @media screen and (max-width: 360px) {
+  #productContainer,
+  .hf-products-page #productContainer {
+    grid-template-columns: minmax(0, 1fr);
+  }
 
-    :is(.hf-products-page, .hf-product-detail-page)
-    .site-footer .container {
-        padding-left: 16px !important;
-        padding-right: 16px !important;
-    }
+  .hf-products-page #product-filter h1 {
+    font-size: 20px;
+  }
 
-    :is(.hf-products-page, .hf-product-detail-page)
-    .site-footer .footer-col h4 {
-        font-size: 15px !important;
-    }
-
+  .hf-product-detail-page .detail-info-col h1 {
+    font-size: 18px;
+  }
 }
+
+/* Điện thoại xoay ngang */
+@media screen and (orientation: landscape) and (max-height: 500px) and (min-width: 700px) and (max-width: 1024px) {
+  .hf-product-detail-page .detail-layout {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .hf-product-detail-page .detail-image-col {
+    flex: 0 1 42%;
+    width: 42%;
+    max-width: 42%;
+  }
+
+  .hf-product-detail-page .detail-info-col {
+    flex: 1 1 0;
+  }
+
+  .hf-product-detail-page .detail-image-col img {
+    max-height: 65vh;
+    object-fit: contain;
+  }
+}
+
 /* =========================================
-   BO SUNG 6. HO TRO SAFE AREA
+   7. RESPONSIVE FOOTER & SAFE AREA
    ========================================= */
-
-.hf-products-page .product-main,
-.hf-product-detail-page .detail-page-container {
-
-    padding-left: max(
-        clamp(12px, 2.5vw, 24px),
-        env(safe-area-inset-left, 0px)
-    );
-
-    padding-right: max(
-        clamp(12px, 2.5vw, 24px),
-        env(safe-area-inset-right, 0px)
-    );
+:is(.hf-products-page, .hf-product-detail-page) .site-header {
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+  box-sizing: border-box;
 }
 
-:is(.hf-products-page, .hf-product-detail-page)
-.site-header {
-
-    padding-left: env(safe-area-inset-left, 0px);
-
-    padding-right: env(safe-area-inset-right, 0px);
-
-    box-sizing: border-box;
+:is(.hf-products-page, .hf-product-detail-page) .site-footer {
+  width: 100%;
+  max-width: 100%;
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+  padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  box-sizing: border-box;
 }
 
-:is(.hf-products-page, .hf-product-detail-page)
-.site-footer {
-
-    padding-left: env(safe-area-inset-left, 0px);
-
-    padding-right: env(safe-area-inset-right, 0px);
-
-    padding-bottom: calc(
-        16px + env(safe-area-inset-bottom, 0px)
-    );
-
-    box-sizing: border-box;
-}
-/* =========================================
-   BO SUNG 7. DIEN THOAI XOAY NGANG
-   ========================================= */
-
-@media screen
-and (orientation: landscape)
-and (max-height: 500px)
-and (max-width: 1024px) {
-
-    /* PRODUCT */
-
-    .hf-products-page #product-filter {
-        padding-top: 16px;
-        padding-bottom: 16px;
-    }
-
-    .hf-products-page #product-filter h1 {
-        font-size: clamp(22px, 4vw, 30px);
-    }
-
-    .hf-products-page .product-tools {
-        margin-top: 12px;
-    }
-
-    .hf-products-page #product-list {
-        padding-top: 8px;
-    }
-
-    /* PRODUCT DETAIL */
-
-    .hf-product-detail-page .detail-page-container {
-        margin-top: 16px;
-        margin-bottom: 16px;
-    }
-
-    .hf-product-detail-page .detail-layout {
-        padding: 14px;
-        gap: 16px;
-    }
-
-    .hf-product-detail-page .detail-info-col h1 {
-        font-size: clamp(20px, 3vw, 26px);
-    }
-
+:is(.hf-products-page, .hf-product-detail-page) .site-footer * {
+  box-sizing: border-box;
 }
 
-/* Dien thoai xoay ngang du rong de hien thi 2 cot */
-
-@media screen
-and (orientation: landscape)
-and (max-height: 500px)
-and (min-width: 700px)
-and (max-width: 1024px) {
-
-    .hf-product-detail-page .detail-layout {
-        flex-direction: row;
-        align-items: flex-start;
-    }
-
-    .hf-product-detail-page .detail-image-col {
-        flex: 0 1 42%;
-        width: 42%;
-        max-width: 42%;
-    }
-
-    .hf-product-detail-page .detail-info-col {
-        flex: 1 1 0;
-        width: auto;
-        max-width: 100%;
-        min-width: 0;
-    }
-
-    .hf-product-detail-page .detail-image-col img {
-        max-height: 65vh;
-        object-fit: contain;
-    }
-
+:is(.hf-products-page, .hf-product-detail-page) .site-footer .container {
+  max-width: 1200px !important;
 }
-/* =========================================
-   BO SUNG 8. MAN HINH LON
-   FULL HD - 2K - 4K
-   ========================================= */
 
-@media screen and (min-width: 1600px) {
+:is(.hf-products-page, .hf-product-detail-page) .site-footer .footer-col {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
 
-    .hf-products-page .product-main {
-        max-width: 1240px;
-        margin-left: auto;
-        margin-right: auto;
-    }
+:is(.hf-products-page, .hf-product-detail-page) .site-footer .footer-col h4 {
+  white-space: normal !important;
+  height: auto !important;
+  min-height: 36px;
+}
 
-    .hf-products-page #productContainer {
-        grid-template-columns:
-            repeat(4, minmax(0, 1fr)) !important;
+:is(.hf-products-page, .hf-product-detail-page) .site-footer .footer-badges,
+:is(.hf-products-page, .hf-product-detail-page) .site-footer .footer-socials {
+  flex-wrap: wrap !important;
+  max-width: 100%;
+}
 
-        gap: 24px !important;
-    }
+:is(.hf-products-page, .hf-product-detail-page) .site-footer .badge,
+:is(.hf-products-page, .hf-product-detail-page) .site-footer .pay-tag {
+  max-width: 100%;
+  white-space: normal !important;
+  overflow-wrap: anywhere;
+}
 
-    .hf-product-detail-page .detail-page-container {
-        max-width: 1200px;
-        margin: 40px auto;
-    }
+@media screen and (min-width: 993px) {
+  :is(.hf-products-page, .hf-product-detail-page) .site-footer .footer-grid {
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.15fr) !important;
+  }
+}
 
-    :is(.hf-products-page, .hf-product-detail-page)
-    .site-footer .container {
-        max-width: 1200px !important;
-    }
+@media screen and (max-width: 992px) {
+  :is(.hf-products-page, .hf-product-detail-page) .site-footer .container {
+    width: 100% !important;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
 
+  :is(.hf-products-page, .hf-product-detail-page) .site-footer .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 24px !important;
+  }
+}
 
+@media screen and (max-width: 576px) {
+  :is(.hf-products-page, .hf-product-detail-page) .site-footer {
+    padding-top: 30px !important;
+  }
+
+  :is(.hf-products-page, .hf-product-detail-page) .site-footer .footer-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 28px !important;
+    padding-bottom: 30px !important;
+  }
+
+  :is(.hf-products-page, .hf-product-detail-page) .site-footer .footer-col h4 {
+    min-height: 0;
+  }
+
+  :is(.hf-products-page, .hf-product-detail-page) .site-footer .footer-bottom-flex {
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+  }
+
+  :is(.hf-products-page, .hf-product-detail-page) .site-footer .footer-socials {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+  }
 }
