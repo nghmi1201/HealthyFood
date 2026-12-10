@@ -6,7 +6,9 @@ const bcrypt = require("bcryptjs");
 const { randomUUID } = require("crypto");
 const express = require("express");
 const path = require("path");
+require("dotenv").config();
 
+const rateLimit = require("express-rate-limit");
 const app = express();
 const PORT = 3000;
 // Cho phép Live Server kết nối với Backend
@@ -454,6 +456,46 @@ app.post("/api/profile/contact", async (req, res) => {
         console.error("Lỗi lưu hồ sơ:", error);
         res.status(500).json({ message: "Chưa lưu được hồ sơ." });
     }
+});
+const aiLimiter = rateLimit({ windowMs: 60_000, limit: 3 });
+const auditCache = new Map();
+const dailyCount = new Map();
+const DAILY_CAP = 15, TTL = 6 * 3600_000;
+
+const cut = (arr, n) => Array.isArray(arr) ? arr.slice(0, n).map(s => String(s).slice(0, 60)) : [];
+
+app.post("/api/meal-audit", aiLimiter, async (req, res) => {
+  const b = req.body || {};
+  const text = JSON.stringify({
+    protein: Number(b.protein) || 0, target: Number(b.target) || 0,
+    sugar: Number(b.sugar) || 0, upf: cut(b.upf, 8), unknown: cut(b.unknown, 8)
+  });
+
+  const hit = auditCache.get(text);
+  if (hit && Date.now() - hit.at < TTL) return res.json(hit.data);
+
+  const day = `${req.ip}|${new Date().toISOString().slice(0, 10)}`;
+  const used = dailyCount.get(day) || 0;
+  if (used >= DAILY_CAP) return res.status(429).json({ message: "Hết lượt phân tích AI hôm nay" });
+
+  try {
+    const r = await fetch(process.env.DIFY_API_URL, {
+      method: "POST",
+      headers: { Authorization: `Bearer ${process.env.DIFY_KEY_AUDIT}`, "Content-Type": "application/json" },
+      body: JSON.stringify({ inputs: { query: text }, response_mode: "blocking", user: req.ip })
+    });
+ const j = await r.json();
+console.log("Dify trả về:", r.status, JSON.stringify(j).slice(0, 300));
+if (!r.ok) throw new Error(j.message || r.status);
+    if (!r.ok) throw new Error(j.message || r.status);
+    const data = JSON.parse((j.answer || "{}").replace(/```json|```/gi, "").trim());
+    dailyCount.set(day, used + 1);
+    auditCache.set(text, { at: Date.now(), data });
+    res.json(data);
+  } catch (e) {
+    console.error(e);
+    res.status(502).json({ message: "AI tạm thời không phản hồi" });
+  }
 });
 // Khởi động server
 app.listen(PORT, () => {
