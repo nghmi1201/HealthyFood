@@ -1,0 +1,1931 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HealthyFood — Tháp Dinh Dưỡng Đảo Chiều (DGA 2025–2030) &amp; Sinh Hóa Phòng Bệnh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-paper: #FBF9F5;
+      --ivory: #F7F2E0;
+      --surface-card: #F6F2EA;
+      --surface-white: #FFFFFF;
+      --border-soft: #E6DFD3;
+      --ink-primary: #2D221B;
+      --ink-secondary: #6B5D54;
+      --burgundy: #5B0015;
+      --burgundy-dark: #460011;
+      --accent-wine: #4A1C17;
+      --burgundy-tint: #F2E8E0;
+      --btn-blue: #80AEE8;
+      --btn-hover: #6A9CD7;
+      --btn-ink: #5B0015;
+      --radius-lg: 22px;
+      --radius-md: 16px;
+      --radius-sm: 12px;
+      --shadow-editorial: 0 10px 30px rgba(45, 34, 27, 0.06);
+      --shadow-soft: 0 4px 16px rgba(45, 34, 27, 0.04);
+    }
+    * {
+      box-sizing: border-box;
+    }
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 96px;
+    }
+    body {
+      margin: 0;
+      background: var(--bg-paper);
+      color: var(--ink-primary);
+      font-family: "Plus Jakarta Sans", "Be Vietnam Pro", Arial, sans-serif;
+      font-size: 15.5px;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3, .font-serif-editorial {
+      font-family: "Fraunces", Georgia, "Times New Roman", serif;
+      letter-spacing: -0.015em;
+      line-height: 1.24;
+      margin-top: 0;
+    }
+    p {
+      margin-top: 0;
+    }
+    .prose-limit {
+      max-width: 68ch;
+    }
+    button, input, select {
+      font-family: inherit;
+    }
+    button {
+      cursor: pointer;
+    }
+    .container {
+      width: min(1180px, 92%);
+      margin: 0 auto;
+    }
+    /* HEADER */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      background: rgba(251, 249, 245, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-soft);
+    }
+    .navbar {
+      min-height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+      padding: 10px 0;
+    }
+    .brand-link {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 25px;
+      font-weight: 700;
+      color: var(--burgundy);
+      text-decoration: none;
+      display: inline-flex;
+      flex-direction: column;
+    }
+    .brand-link::after {
+      content: "";
+      width: 58%;
+      height: 3.5px;
+      background: var(--btn-blue);
+      border-radius: 99px;
+      margin-top: 3px;
+    }
+    .nav-tabs {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .nav-pill {
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--ink-secondary);
+      font-weight: 600;
+      font-size: 14px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      transition: all 0.2s ease;
+    }
+    .nav-pill:hover {
+      color: var(--burgundy);
+      background: var(--surface-card);
+    }
+    .nav-pill.is-active {
+      background: var(--burgundy);
+      color: var(--ivory);
+    }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 42px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      font-weight: 700;
+      font-size: 13.5px;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+    .btn:active {
+      transform: translateY(1px);
+    }
+    .btn-accent {
+      background: var(--btn-blue);
+      color: var(--btn-ink);
+      border-color: rgba(91, 0, 21, 0.28);
+    }
+    .btn-accent:hover {
+      background: var(--btn-hover);
+    }
+    .btn-secondary {
+      background: var(--surface-white);
+      color: var(--burgundy);
+      border-color: var(--border-soft);
+    }
+    .btn-secondary:hover,
+    .btn-secondary.is-active {
+      background: var(--burgundy);
+      color: var(--ivory);
+      border-color: var(--burgundy);
+    }
+    /* VIEWS */
+    .view-panel {
+      display: none;
+      padding: 44px 0 84px;
+    }
+    .view-panel.is-visible {
+      display: block;
+    }
+    /* TRANG CHỦ EDITORIAL */
+    .home-hero {
+      background: var(--ivory);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 52px 44px;
+      box-shadow: var(--shadow-editorial);
+      margin-bottom: 36px;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-wine);
+      background: var(--burgundy-tint);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .home-hero h1 {
+      font-size: clamp(32px, 4.4vw, 48px);
+      color: var(--burgundy);
+      max-width: 22ch;
+      margin-bottom: 16px;
+    }
+    .home-hero p {
+      color: var(--ink-secondary);
+      font-size: 16.5px;
+      max-width: 62ch;
+      margin-bottom: 26px;
+    }
+    .home-pillars {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+    .pillar-card {
+      background: var(--surface-white);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      box-shadow: var(--shadow-soft);
+    }
+    .pillar-card h3 {
+      font-size: 20px;
+      color: var(--burgundy);
+      margin-bottom: 8px;
+    }
+    .pillar-card p {
+      margin: 0;
+      color: var(--ink-secondary);
+      font-size: 14.5px;
+    }
+    /* TRANG CHUYÊN BIỆT */
+    .special-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 20px;
+      flex-wrap: wrap;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border-soft);
+      margin-bottom: 32px;
+    }
+    .special-header h1 {
+      font-size: clamp(28px, 3.6vw, 40px);
+      color: var(--burgundy);
+      margin: 4px 0 8px;
+    }
+    .subnav-bar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
+    }
+    .subnav-btn {
+      padding: 9px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border-soft);
+      background: var(--surface-white);
+      color: var(--ink-primary);
+      font-weight: 600;
+      font-size: 13.5px;
+    }
+    .subnav-btn.is-active {
+      background: var(--burgundy);
+      color: var(--ivory);
+      border-color: var(--burgundy);
+    }
+    .chapter-section {
+      display: none;
+      animation: fadeIn 0.25s ease;
+    }
+    .chapter-section.is-visible {
+      display: block;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .editorial-block {
+      background: var(--surface-white);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-soft);
+      margin-bottom: 28px;
+    }
+    .block-heading {
+      font-size: clamp(22px, 2.5vw, 28px);
+      color: var(--burgundy);
+      margin-bottom: 12px;
+    }
+    /* EVOLUTION 3 MILESTONES */
+    .evolution-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin: 22px 0 26px;
+    }
+    .milestone-card {
+      background: var(--surface-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 20px;
+    }
+    .milestone-year {
+      font-weight: 800;
+      font-size: 13px;
+      color: var(--accent-wine);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .milestone-card h3 {
+      font-size: 19px;
+      color: var(--burgundy);
+      margin: 6px 0 8px;
+    }
+    /* 4 METRICS */
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+      margin: 22px 0 28px;
+    }
+    .metric-card {
+      background: var(--ivory);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 20px;
+    }
+    .metric-val {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--burgundy);
+      margin-bottom: 6px;
+    }
+    .metric-title {
+      font-weight: 700;
+      font-size: 13.5px;
+      color: var(--ink-primary);
+      margin-bottom: 6px;
+    }
+    .metric-note {
+      font-size: 13px;
+      color: var(--ink-secondary);
+      margin: 0;
+    }
+    /* TABLE */
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+    }
+    table.editorial-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      background: var(--surface-white);
+    }
+    table.editorial-table th,
+    table.editorial-table td {
+      padding: 14px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border-soft);
+      vertical-align: top;
+    }
+    table.editorial-table th {
+      background: var(--surface-card);
+      color: var(--burgundy);
+      font-weight: 700;
+    }
+    table.editorial-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* ================= KHỐI SVG THÁP ĐẢO CHIỀU & THÁP 1992 (NÂNG CẤP) ================= */
+    .split-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 28px;
+      align-items: start;
+      margin-bottom: 28px;
+    }
+    .pyramid-left-col {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .pyramid-stage-card {
+      background-color: var(--surface-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 22px;
+      padding: 20px 18px 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .pyramid-stage-title {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: #827368;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+    .pyramid-dashed-line {
+      width: 92%;
+      border-top: 1.5px dashed #DCD3C6;
+      margin-bottom: 14px;
+    }
+    .dual-pyramids-wrap {
+      display: grid;
+      grid-template-columns: 1.18fr 0.82fr;
+      gap: 14px;
+      width: 100%;
+      align-items: stretch;
+    }
+    .pyramid-box-new {
+      background-color: var(--surface-white);
+      border: 2px solid var(--burgundy);
+      border-radius: 18px;
+      padding: 14px 10px 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .pyramid-box-old {
+      background-color: #FBF8F3;
+      border: 1px solid var(--border-soft);
+      border-radius: 18px;
+      padding: 14px 10px 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      opacity: 0.94;
+    }
+    .box-tag-new {
+      background-color: var(--burgundy);
+      color: var(--ivory);
+      font-size: 10px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+      letter-spacing: 0.4px;
+      text-align: center;
+    }
+    .box-tag-old {
+      background-color: #E6DFD3;
+      color: #5C4F46;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+      letter-spacing: 0.4px;
+      text-align: center;
+    }
+    svg.pyramid-svg {
+      width: 100%;
+      height: auto;
+      overflow: visible;
+      user-select: none;
+    }
+    .tier-group {
+      cursor: pointer;
+      transition: filter 0.2s ease;
+    }
+    .tier-group:hover {
+      filter: brightness(0.95);
+    }
+    .tier-shape {
+      stroke: transparent;
+      stroke-width: 3.5;
+      transition: stroke 0.25s ease;
+    }
+    .tier-group.is-selected .tier-shape {
+      stroke: var(--burgundy);
+      stroke-linejoin: round;
+    }
+    .svg-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 12px;
+      text-anchor: middle;
+    }
+    .svg-emoji {
+      font-size: 17px;
+      text-anchor: middle;
+    }
+    .svg-sub {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 600;
+      font-size: 10px;
+      text-anchor: middle;
+    }
+    .pyramid-caption-box {
+      width: 100%;
+      background-color: #EFE9DE;
+      border-radius: 14px;
+      padding: 12px 15px;
+      margin-top: 14px;
+      font-size: 13px;
+      color: #4A3E36;
+      line-height: 1.55;
+    }
+    .exclusion-banner {
+      background-color: #FDF4F4;
+      border: 1.5px dashed #E5B8B8;
+      border-radius: 16px;
+      padding: 13px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+    .exclusion-banner:hover,
+    .exclusion-banner.is-selected {
+      border-style: solid;
+      border-color: #8E2424;
+      background-color: #FCEBEB;
+    }
+    .exclusion-text {
+      font-size: 12.8px;
+      font-weight: 700;
+      color: #8E2424;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .exclusion-action {
+      font-size: 12px;
+      font-weight: 800;
+      color: #8E2424;
+      white-space: nowrap;
+    }
+    .hidden {
+      display: none !important;
+    }
+
+    .dish-pair-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin: 16px 0;
+    }
+    .dish-box {
+      background: var(--surface-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+      font-size: 13.5px;
+    }
+    .dish-box h4 {
+      margin: 0 0 6px;
+      color: var(--burgundy);
+      font-size: 14px;
+    }
+    .contrast-box {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+    .contrast-old {
+      background: #FAF5F3;
+      border: 1px solid #E5D4CE;
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      font-size: 13px;
+    }
+    .contrast-new {
+      background: #F3F7F4;
+      border: 1px solid #CFE0D4;
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      font-size: 13px;
+    }
+    /* AUDIT & BMI FORM */
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .input-field {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-soft);
+      background: var(--bg-paper);
+      color: var(--ink-primary);
+      font-size: 14px;
+    }
+    .input-field:focus {
+      outline: 2px solid var(--btn-blue);
+      border-color: var(--burgundy);
+    }
+    .log-list {
+      margin: 14px 0;
+      padding: 0;
+      list-style: none;
+    }
+    .log-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 12px;
+      background: var(--surface-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-sm);
+      margin-bottom: 8px;
+      font-size: 13.5px;
+    }
+    .bars-compare {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    .bar-col {
+      background: var(--surface-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-sm);
+      padding: 14px;
+    }
+    .bar-col h4 {
+      margin: 0 0 10px;
+      font-size: 14px;
+      color: var(--burgundy);
+    }
+    .bar-track {
+      height: 12px;
+      background: #E8E1D5;
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 8px;
+    }
+    .bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      transition: width 0.3s ease;
+    }
+    .bar-label-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12.5px;
+      margin-bottom: 3px;
+    }
+    /* 4 CONDITIONS */
+    .cond-pills {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin: 12px 0 14px;
+    }
+    .cond-btn {
+      text-align: left;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-soft);
+      background: var(--bg-paper);
+      font-size: 13px;
+    }
+    .cond-btn.is-active {
+      background: var(--burgundy-tint);
+      border-color: var(--burgundy);
+      font-weight: 700;
+      color: var(--burgundy);
+    }
+    /* PRODUCTS GRID */
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 16px;
+    }
+    .prod-card {
+      background: var(--surface-white);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: var(--shadow-soft);
+    }
+    .prod-card h4 {
+      margin: 4px 0 4px;
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 18px;
+      color: var(--burgundy);
+    }
+    /* 20 BIOCHEMISTRY MATRIX */
+    .matrix-toolbar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+    .bio-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .bio-card {
+      background: var(--surface-white);
+      border: 1px solid var(--border-soft);
+      border-left: 5px solid var(--burgundy);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-soft);
+      transition: transform 0.2s ease;
+    }
+    .bio-card:hover {
+      transform: translateY(-2px);
+    }
+    .bio-cat-badge {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    .bio-card h3 {
+      font-size: 18px;
+      color: var(--burgundy);
+      margin-bottom: 6px;
+    }
+    .bio-summary {
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      margin-bottom: 10px;
+    }
+    .bio-detail {
+      display: none;
+      background: var(--surface-card);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      font-size: 13px;
+      color: var(--ink-primary);
+      margin-top: 10px;
+    }
+    .bio-card.is-open .bio-detail {
+      display: block;
+    }
+    .bio-source {
+      font-size: 12px;
+      color: var(--accent-wine);
+      font-weight: 600;
+      margin-top: 6px;
+    }
+    /* POPUP & CART */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(45, 34, 27, 0.52);
+      backdrop-filter: blur(3px);
+      z-index: 1200;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-backdrop.is-open {
+      display: flex;
+    }
+    .modal-card {
+      width: min(520px, 100%);
+      background: var(--ivory);
+      border: 1.5px solid var(--burgundy);
+      border-radius: var(--radius-lg);
+      padding: 28px 24px;
+      position: relative;
+      box-shadow: var(--shadow-editorial);
+    }
+    .close-icon-btn {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--border-soft);
+      background: var(--surface-white);
+      color: var(--burgundy);
+      font-size: 19px;
+      line-height: 1;
+    }
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(45, 34, 27, 0.45);
+      z-index: 1300;
+      display: none;
+      justify-content: flex-end;
+    }
+    .drawer-backdrop.is-open {
+      display: flex;
+    }
+    .drawer-panel {
+      width: min(400px, 100%);
+      height: 100%;
+      background: var(--ivory);
+      border-left: 1.5px solid var(--burgundy);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow-y: auto;
+    }
+    .cart-row {
+      background: var(--surface-white);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-sm);
+      padding: 12px;
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .qty-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .qty-btn {
+      width: 26px;
+      height: 26px;
+      border-radius: 6px;
+      border: 1px solid var(--border-soft);
+      background: var(--surface-card);
+      font-weight: 700;
+      color: var(--burgundy);
+    }
+    .site-footer {
+      border-top: 1px solid var(--border-soft);
+      background: var(--ivory);
+      padding: 26px 0;
+      color: var(--ink-secondary);
+      font-size: 13.5px;
+    }
+    @media (max-width: 960px) {
+      .home-pillars,
+      .evolution-grid,
+      .metrics-grid,
+      .split-grid,
+      .products-grid,
+      .bio-grid,
+      .bars-compare,
+      .dish-pair-grid,
+      .contrast-box,
+      .dual-pyramids-wrap {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media (max-width: 600px) {
+      .home-hero,
+      .editorial-block {
+        padding: 24px 18px;
+      }
+      .form-row-2,
+      .cond-pills {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="#home" class="brand-link" id="brandHome">HealthyFood</a>
+      <div class="nav-tabs" role="tablist">
+        <button type="button" class="nav-pill is-active" data-main-view="home">Trang chủ</button>
+        <button type="button" class="nav-pill" data-main-view="special">Trang chuyên biệt (DGA &amp; Sinh hóa)</button>
+      </div>
+      <div class="header-actions">
+        <button type="button" class="btn btn-secondary" id="openWelcomeBtn">Pop-up mở đầu</button>
+        <button type="button" class="btn btn-accent" id="openCartBtn">
+          Giỏ hàng (<span id="cartBadge">0</span>)
+        </button>
+      </div>
+    </div>
+  </header>
+  <!-- VIEW 1: TRANG CHỦ -->
+  <main class="view-panel is-visible" id="view-home">
+    <div class="container">
+      <section class="home-hero">
+        <span class="eyebrow">Organic Editorial • Eat Real Food</span>
+        <h1>Tháp Dinh Dưỡng Đảo Chiều (DGA 2025–2030) &amp; Sinh Hóa Phòng Bệnh</h1>
+        <p>
+          Nền tảng đối chiếu chuẩn mực dinh dưỡng toàn phần, kiểm toán nhật ký ăn uống 24 giờ, tính BMI theo tình trạng sức khỏe
+          và tra cứu 20 cơ chế sinh hóa thực phẩm được thiết kế theo tinh thần biên tập rõ ràng, dễ theo dõi.
+        </p>
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <button type="button" class="btn btn-accent" id="goSpecialFromHero">
+            Khám phá trang chuyên biệt →
+          </button>
+          <button type="button" class="btn btn-secondary" id="showPopupFromHero">
+            Mở lại Pop-up chào mừng
+          </button>
+        </div>
+      </section>
+      <section class="home-pillars">
+        <div class="pillar-card">
+          <h3>Phần 1: DGA 2025–2030 &amp; 2 Tháp</h3>
+          <p>Lý do lật ngược tháp 1992, 4 chỉ số định lượng vàng, so sánh song song tháp mới 2025–2030 và tháp cũ kèm thực đơn bản địa hóa.</p>
+        </div>
+        <div class="pillar-card">
+          <h3>Phần 2: Kiểm Toán 24h, BMI &amp; Món Thật</h3>
+          <p>Nhập bữa ăn 24h, đối chiếu biểu đồ tháp, nhận cảnh báo chuyển hóa, tính BMI + chọn bệnh lý và thêm 15 món thật từ products.json.</p>
+        </div>
+        <div class="pillar-card">
+          <h3>Phần 3: 20 Trường Hợp Sinh Hóa</h3>
+          <p>Tra cứu nhanh 20 tương tác sinh hóa thực phẩm chia 5 nhóm phòng bệnh (Ung thư/Ngộ độc, Tim mạch, Dạ dày, Gan/Viêm, Thận/Xương).</p>
+        </div>
+      </section>
+    </div>
+  </main>
+  <!-- VIEW 2: TRANG CHUYÊN BIỆT -->
+  <section class="view-panel" id="view-special">
+    <div class="container">
+      <div class="special-header">
+        <div>
+          <span class="eyebrow">Không gian chuyên biệt HealthyFood</span>
+          <h1>DGA 2025–2030, Kiểm Toán Bữa Ăn &amp; Sinh Hóa Thực Phẩm</h1>
+          <p class="prose-limit" style="color: var(--ink-secondary); margin: 0;">
+            Chuyển đổi giữa 3 phần liền mạch bên dưới để trình bày trọn vẹn lý thuyết dinh dưỡng, công cụ kiểm toán và ma trận sinh hóa.
+          </p>
+        </div>
+        <button type="button" class="btn btn-secondary" id="backToHomeBtn">← Về Trang chủ</button>
+      </div>
+      <!-- SUB-NAV 3 PHẦN -->
+      <div class="subnav-bar" role="tablist" aria-label="Các phần nội dung chuyên biệt">
+        <button type="button" class="subnav-btn is-active" data-chapter="chap1">1. Tổng quan &amp; So sánh 2 Tháp</button>
+        <button type="button" class="subnav-btn" data-chapter="chap2">2. Kiểm toán 24h, BMI &amp; Thực đơn</button>
+        <button type="button" class="subnav-btn" data-chapter="chap3">3. Ma trận 20 Sinh hóa</button>
+      </div>
+      <!-- PHẦN 1: TỔNG QUAN & SO SÁNH 2 THÁP -->
+      <div class="chapter-section is-visible" id="chap1">
+        <div class="editorial-block">
+          <h2 class="block-heading">Vì sao Hoa Kỳ "lật ngược" Tháp Dinh Dưỡng 1992?</h2>
+          <p class="prose-limit" style="color: var(--ink-secondary);">
+            Mô hình năm 1992 đặt tinh bột 6–11 khẩu phần làm nền tảng đáy rộng và khuyến nghị hạn chế chất béo chung chung,
+            góp phần làm gia tăng tình trạng kháng insulin, rối loạn chuyển hóa và thực phẩm siêu chế biến (UPF).
+            Định hướng <strong>DGA 2025–2030 (Eat Real Food)</strong> đảo chiều ưu tiên sang thực phẩm toàn phần giàu đạm nguyên bản,
+            chất béo lành mạnh, rau củ quả và ngũ cốc nguyên hạt, đồng thời thu hẹp thực phẩm siêu chế biến và đường bổ sung.
+          </p>
+          <div class="evolution-grid">
+            <div class="milestone-card">
+              <div class="milestone-year">Mốc 1992 • Food Pyramid</div>
+              <h3>Đáy tinh bột rộng</h3>
+              <p style="margin:0; font-size:13.5px; color:var(--ink-secondary);">
+                Ưu tiên 6–11 khẩu phần ngũ cốc/tinh bột làm nền; chưa phân biệt rõ chất béo tốt và thực phẩm siêu chế biến.
+              </p>
+            </div>
+            <div class="milestone-card">
+              <div class="milestone-year">Mốc 2011 • MyPlate</div>
+              <h3>Chia tỷ lệ đĩa ăn</h3>
+              <p style="margin:0; font-size:13.5px; color:var(--ink-secondary);">
+                Chuyển sang hình ảnh đĩa ăn trực quan với rau củ, trái cây, ngũ cốc và protein, nhưng ít nhấn mạnh độ chế biến sâu.
+              </p>
+            </div>
+            <div class="milestone-card">
+              <div class="milestone-year">Mốc 2025–2030 • Inverted Pyramid</div>
+              <h3>Đảo chiều Eat Real Food</h3>
+              <p style="margin:0; font-size:13.5px; color:var(--ink-secondary);">
+                Ưu tiên đạm nguyên bản, chất béo tốt, rau quả tươi và lợi khuẩn; giảm mạnh đường tinh luyện và loại bỏ UPF.
+              </p>
+            </div>
+          </div>
+          <div class="metrics-grid">
+            <div class="metric-card">
+              <div class="metric-val">1,2 – 1,6 g/kg</div>
+              <div class="metric-title">Protein mục tiêu / ngày</div>
+              <p class="metric-note">Hỗ trợ bảo tồn khối cơ, tạo cảm giác no và ổn định đường huyết sau bữa ăn.</p>
+            </div>
+            <div class="metric-card">
+              <div class="metric-val">&lt; 10 g / bữa</div>
+              <div class="metric-title">Trần đường bổ sung</div>
+              <p class="metric-note">Hạn chế đỉnh đường huyết và gánh nặng chuyển hóa gan – tụy trong từng bữa.</p>
+            </div>
+            <div class="metric-card">
+              <div class="metric-val">3 khẩu phần/ngày</div>
+              <div class="metric-title">Sữa nguyên kem &amp; lên men</div>
+              <p class="metric-note">Ưu tiên sữa ít/không đường và thực phẩm lên men tự nhiên hỗ trợ hệ vi sinh.</p>
+            </div>
+            <div class="metric-card">
+              <div class="metric-val">0% UPF</div>
+              <div class="metric-title">Thực phẩm siêu chế biến</div>
+              <p class="metric-note">Loại bỏ tối đa sản phẩm công nghiệp nhiều phụ gia, chất bảo quản và đường ẩn.</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="editorial-table">
+              <thead>
+                <tr>
+                  <th>Tiêu chí đối chiếu</th>
+                  <th>Tháp Cổ Điển 1992</th>
+                  <th>Tháp Đảo Chiều 2025–2030</th>
+                  <th>Ý nghĩa phòng bệnh</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Nền tảng bữa ăn</strong></td>
+                  <td>Tinh bột/ngũ cốc chiếm đáy lớn nhất</td>
+                  <td>Đạm nguyên bản, rau củ quả &amp; chất béo tốt làm trọng tâm</td>
+                  <td>Giảm dao động đường huyết và tăng độ no bền vững</td>
+                </tr>
+                <tr>
+                  <td><strong>Chất béo &amp; Sữa</strong></td>
+                  <td>Nhấn mạnh cắt giảm chất béo tổng thể</td>
+                  <td>Phân biệt chất béo tốt (cá béo, dầu ô liu, hạt) &amp; sữa không đường</td>
+                  <td>Hỗ trợ mỡ máu lành mạnh, bảo vệ tim mạch và xương khớp</td>
+                </tr>
+                <tr>
+                  <td><strong>Hệ vi sinh đường ruột</strong></td>
+                  <td>Ít đề cập thực phẩm lên men</td>
+                  <td>Tăng chất xơ thực vật &amp; thực phẩm lên men/lợi khuẩn</td>
+                  <td>Nuôi lợi khuẩn ruột, củng cố hàng rào niêm mạc tiêu hóa</td>
+                </tr>
+                <tr>
+                  <td><strong>Thực phẩm công nghiệp</strong></td>
+                  <td>Chưa tách bạch rõ mức độ chế biến</td>
+                  <td>Cảnh báo mạnh UPF, nitrit và đường tinh luyện</td>
+                  <td>Giảm viêm mạn tính mức độ thấp và nguy cơ bệnh chuyển hóa</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- SO SÁNH 2 THÁP SVG & THỰC ĐƠN BẢN ĐỊA HÓA (PHẦN ĐÃ THAY THEO MẪU BẠN CHỌN) -->
+        <div class="editorial-block">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:18px;">
+            <div>
+              <h2 class="block-heading" style="margin-bottom:4px;">So Sánh 2 Tháp Dinh Dưỡng &amp; Thực Đơn Bản Địa Hóa</h2>
+              <p style="margin:0; font-size:14px; color:var(--ink-secondary);">
+                Bấm vào từng vùng trên tháp đảo chiều mới hoặc tháp cũ 1992 để xem cơ chế sinh hóa và gợi ý thực đơn quốc tế / Việt Nam.
+              </p>
+            </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button type="button" class="btn btn-secondary is-active" id="modeSideBySideBtn">So Sánh Song Song 2 Tháp</button>
+              <button type="button" class="btn btn-secondary" id="modeZoomNewBtn">Phóng To Tháp Mới 2025–2030</button>
+            </div>
+          </div>
+
+          <div class="split-grid" id="pyramidCompareLayout">
+            <!-- CỘT TRÁI: THÁP MỚI BÊN CẠNH THÁP CŨ (SVG) -->
+            <div class="pyramid-left-col">
+              <div class="pyramid-stage-card">
+                <div class="pyramid-stage-title" id="pyramidStageHeader">ĐỐI CHIẾU HAI KỶ NGUYÊN: DGA 2025–2030 (TRÁI) vs. USDA 1992 (PHẢI)</div>
+                <div class="pyramid-dashed-line"></div>
+
+                <!-- CHẾ ĐỘ 1: ĐẶT SONG SONG 2 THÁP SVG -->
+                <div class="dual-pyramids-wrap" id="viewDualPyramids">
+                  <!-- THÁP MỚI 2025–2030 -->
+                  <div class="pyramid-box-new">
+                    <span class="box-tag-new">THÁP MỚI 2025–2030 (ĐẢO CHIỀU)</span>
+                    <svg class="pyramid-svg" viewBox="0 0 320 295">
+                      <g class="tier-group" data-zone="protein" id="dual-zone-protein">
+                        <polygon class="tier-shape" points="8,10 157,10 157,138 78,138" fill="#F3DDD0" />
+                        <text class="svg-title" x="98" y="45" fill="#7A2E1D" font-size="11">ĐẠM, SỮA &amp;</text>
+                        <text class="svg-title" x="98" y="60" fill="#7A2E1D" font-size="11">CHẤT BÉO TỐT</text>
+                        <text class="svg-emoji" x="100" y="88" font-size="16">🐟 🥚 🥑</text>
+                        <text class="svg-sub" x="104" y="110" fill="#7A2E1D" font-size="9.5">1,2–1,6g/kg</text>
+                      </g>
+
+                      <g class="tier-group is-selected" data-zone="veggie" id="dual-zone-veggie">
+                        <polygon class="tier-shape" points="163,10 312,10 242,138 163,138" fill="#CBE0D2" />
+                        <text class="svg-title" x="224" y="45" fill="#1E5631" font-size="11">RAU HỌ CẢI &amp;</text>
+                        <text class="svg-title" x="224" y="60" fill="#1E5631" font-size="11">TRÁI CÂY TƯƠI</text>
+                        <text class="svg-emoji" x="220" y="88" font-size="16">🥦 🍅 🍇</text>
+                        <text class="svg-sub" x="215" y="110" fill="#1E5631" font-size="9.5">Sulforaphane</text>
+                      </g>
+
+                      <g class="tier-group" data-zone="fermented" id="dual-zone-fermented">
+                        <polygon class="tier-shape" points="82,144 238,144 204,210 116,210" fill="#DCEBF7" />
+                        <text class="svg-title" x="160" y="172" fill="#1B4F72" font-size="10.5">THỰC PHẨM LÊN MEN</text>
+                        <text class="svg-sub" x="160" y="190" fill="#1B4F72" font-size="9.5">🥛 Sữa chua, Kefir, Dưa cải</text>
+                      </g>
+
+                      <g class="tier-group" data-zone="grain" id="dual-zone-grain">
+                        <polygon class="tier-shape" points="120,216 200,216 160,285" fill="#F6E6BD" />
+                        <text class="svg-title" x="160" y="238" fill="#7D5A14" font-size="9.5">NGŨ CỐC</text>
+                        <text class="svg-sub" x="160" y="252" fill="#7D5A14" font-size="8.5">🌾 15–25%</text>
+                      </g>
+                    </svg>
+                  </div>
+
+                  <!-- THÁP CŨ 1992 -->
+                  <div class="pyramid-box-old">
+                    <span class="box-tag-old">THÁP CŨ 1992 (ĐỐI CHIẾU)</span>
+                    <svg class="pyramid-svg" viewBox="0 0 240 295">
+                      <g class="tier-group" data-zone="old_top" id="dual-zone-old_top">
+                        <polygon class="tier-shape" points="120,12 158,76 82,76" fill="#F9D6D5" />
+                        <text class="svg-title" x="120" y="54" fill="#8E2424" font-size="9">ĐƯỜNG &amp; MỠ</text>
+                        <text class="svg-sub" x="120" y="68" fill="#8E2424" font-size="8">Dùng ít</text>
+                      </g>
+                      <g class="tier-group" data-zone="old_mid" id="dual-zone-old_mid">
+                        <polygon class="tier-shape" points="78,82 162,82 192,144 48,144" fill="#F3DDD0" />
+                        <text class="svg-title" x="120" y="110" fill="#7A2E1D" font-size="9.5">ĐẠM &amp; SỮA</text>
+                        <text class="svg-sub" x="120" y="126" fill="#7A2E1D" font-size="8.5">0,8g/kg (Tách béo)</text>
+                      </g>
+                      <g class="tier-group" data-zone="old_veggie" id="dual-zone-old_veggie">
+                        <polygon class="tier-shape" points="44,150 196,150 222,212 18,212" fill="#CBE0D2" />
+                        <text class="svg-title" x="120" y="178" fill="#1E5631" font-size="9.5">RAU &amp; TRÁI CÂY</text>
+                        <text class="svg-sub" x="120" y="194" fill="#1E5631" font-size="8.5">Gồm cả nước ép</text>
+                      </g>
+                      <g class="tier-group" data-zone="old_base" id="dual-zone-old_base">
+                        <polygon class="tier-shape" points="14,218 226,218 236,285 4,285" fill="#F6E6BD" />
+                        <text class="svg-title" x="120" y="246" fill="#7D5A14" font-size="10">TINH BỘT (6–11 PHẦN)</text>
+                        <text class="svg-sub" x="120" y="264" fill="#7D5A14" font-size="8.5">55–65% Calo (Đỉnh đường huyết)</text>
+                      </g>
+                    </svg>
+                  </div>
+                </div>
+
+                <!-- CHẾ ĐỘ 2: PHÓNG TO THÁP NGƯỢC 2025–2030 -->
+                <div class="hidden" id="viewSinglePyramid" style="width: 100%; max-width: 450px;">
+                  <svg class="pyramid-svg" viewBox="0 0 460 365">
+                    <g class="tier-group" data-zone="protein" id="single-zone-protein">
+                      <polygon class="tier-shape" points="16,12 226,12 226,174 114,174" fill="#F3DDD0" />
+                      <text class="svg-title" x="142" y="54" fill="#7A2E1D">ĐẠM, SỮA &amp;</text>
+                      <text class="svg-title" x="142" y="72" fill="#7A2E1D">CHẤT BÉO TỐT</text>
+                      <text class="svg-emoji" x="144" y="106">🐟 🥚 🥑 🫒</text>
+                      <text class="svg-sub" x="148" y="132" fill="#7A2E1D">Cá béo, trứng, đậu phụ, hạt</text>
+                    </g>
+                    <g class="tier-group is-selected" data-zone="veggie" id="single-zone-veggie">
+                      <polygon class="tier-shape" points="234,12 444,12 346,174 234,174" fill="#CBE0D2" />
+                      <text class="svg-title" x="322" y="54" fill="#1E5631">RAU HỌ CẢI &amp;</text>
+                      <text class="svg-title" x="322" y="72" fill="#1E5631">TRÁI CÂY TƯƠI</text>
+                      <text class="svg-emoji" x="318" y="106">🥦 🍅 🥕 🍇</text>
+                      <text class="svg-sub" x="310" y="132" fill="#1E5631">Sulforaphane, Lycopene</text>
+                    </g>
+                    <g class="tier-group" data-zone="fermented" id="single-zone-fermented">
+                      <polygon class="tier-shape" points="118,181 342,181 294,262 166,262" fill="#DCEBF7" />
+                      <text class="svg-title" x="230" y="213" fill="#1B4F72">THỰC PHẨM LÊN MEN &amp; LỢI KHUẨN (ĐIỂM MỚI DGA)</text>
+                      <text class="svg-sub" x="230" y="236" fill="#1B4F72">🥛 Sữa chua Hy Lạp, Kefir, Kim chi, Dưa cải ít muối</text>
+                    </g>
+                    <g class="tier-group" data-zone="grain" id="single-zone-grain">
+                      <polygon class="tier-shape" points="170,269 290,269 230,358" fill="#F6E6BD" />
+                      <text class="svg-title" x="230" y="294" fill="#7D5A14">NGŨ CỐC NGUYÊN HẠT</text>
+                      <text class="svg-sub" x="230" y="313" fill="#7D5A14">🌾 Yến mạch, gạo lứt (15–25%)</text>
+                    </g>
+                  </svg>
+                </div>
+
+                <div class="pyramid-caption-box">
+                  <strong>Tư duy đối chiếu:</strong> Bấm vào bất kỳ vùng nào trên cả 2 tháp bên trên để xem gợi ý thực đơn <em>Chuẩn Quốc Tế</em>, <em>Bản Địa Hóa Việt Nam</em> và phân tích sinh hóa chuyển hóa.
+                </div>
+              </div>
+
+              <!-- VÙNG LOẠI BỎ NGOÀI THÁP -->
+              <div class="exclusion-banner" data-zone="upf" id="zone-upf-banner">
+                <div class="exclusion-text">
+                  <span>🚫</span>
+                  <span>VÙNG LOẠI BỎ NGOÀI THÁP: Thực phẩm siêu chế biến (UPF), Nitrit &amp; Đường tinh luyện (&gt;10g/bữa)</span>
+                </div>
+                <div class="exclusion-action">Soi độc tính →</div>
+              </div>
+            </div>
+
+            <!-- CỘT PHẢI: PHÂN TÍCH SINH HÓA & GỢI Ý MÓN -->
+            <div id="zoneAnalysisPanel" style="background:var(--bg-paper); border:1px solid var(--border-soft); border-radius:var(--radius-md); padding:22px;"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PHẦN 2: KIỂM TOÁN 24H, BMI & THỰC ĐƠN (GIỮ NGUYÊN XI) -->
+      <div class="chapter-section" id="chap2">
+        <div class="split-grid">
+          <!-- BƯỚC 1 & 2: NHẬT KÝ 24H + KIỂM TOÁN BỮA ĂN -->
+          <div class="editorial-block" style="margin-bottom:0;">
+            <h2 class="block-heading">Nhật Ký Ăn Uống 24h &amp; Kiểm Toán Bữa Ăn</h2>
+            <p style="font-size:13.5px; color:var(--ink-secondary);">
+              Nhập món đã ăn trong 24 giờ qua kèm nhóm chất và số khẩu phần, sau đó bấm <strong>Kiểm toán bữa ăn ngay</strong>.
+            </p>
+            <form id="mealLogForm">
+              <div class="form-row-2">
+                <div>
+                  <label for="mealNameInput" style="display:block; font-size:12.5px; font-weight:700; color:var(--burgundy); margin-bottom:4px;">
+                    Tên món ăn
+                  </label>
+                  <input type="text" id="mealNameInput" class="input-field" placeholder="VD: 1 tô phở bò, 1 ly trà sữa..." required />
+                </div>
+                <div>
+                  <label for="mealGroupSelect" style="display:block; font-size:12.5px; font-weight:700; color:var(--burgundy); margin-bottom:4px;">
+                    Nhóm chất chính
+                  </label>
+                  <select id="mealGroupSelect" class="input-field">
+                    <option value="refined">Tinh bột tinh chế &amp; Đồ ngọt</option>
+                    <option value="protein">Đạm &amp; Sữa</option>
+                    <option value="veggie">Rau củ &amp; Trái cây</option>
+                    <option value="whole_grain">Ngũ cốc nguyên hạt &amp; Hạt tốt</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-row-2" style="align-items:end;">
+                <div>
+                  <label for="mealServingInput" style="display:block; font-size:12.5px; font-weight:700; color:var(--burgundy); margin-bottom:4px;">
+                    Số khẩu phần
+                  </label>
+                  <input type="number" id="mealServingInput" class="input-field" min="0.5" max="10" step="0.5" value="1" />
+                </div>
+                <div style="display:flex; gap:8px;">
+                  <button type="submit" class="btn btn-secondary" style="flex:1;">+ Thêm vào 24h</button>
+                  <button type="button" class="btn btn-accent" id="auditMealsBtn" style="flex:1;">Kiểm toán bữa ăn ngay</button>
+                </div>
+              </div>
+            </form>
+            <ul class="log-list" id="mealLogList"></ul>
+            <div id="auditResultBox" style="background:var(--surface-card); border:1px solid var(--border-soft); border-radius:var(--radius-sm); padding:16px;"></div>
+          </div>
+          <!-- TÍNH BMI + CHỌN TÌNH TRẠNG BỆNH -->
+          <div class="editorial-block" style="margin-bottom:0;">
+            <h2 class="block-heading">Tính BMI &amp; Chọn Tình Trạng Sức Khỏe</h2>
+            <p style="font-size:13.5px; color:var(--ink-secondary);">
+              Nhập chiều cao, cân nặng và chọn tình trạng/mục tiêu để tính BMI, làm nổi bật tầng tháp ưu tiên và lọc món ăn thật.
+            </p>
+            <form id="bmiCalcForm">
+              <div class="form-row-2">
+                <div>
+                  <label for="bmiHeight" style="display:block; font-size:12.5px; font-weight:700; color:var(--burgundy); margin-bottom:4px;">
+                    Chiều cao (cm)
+                  </label>
+                  <input type="number" id="bmiHeight" class="input-field" min="100" max="240" step="0.1" value="160" required />
+                </div>
+                <div>
+                  <label for="bmiWeight" style="display:block; font-size:12.5px; font-weight:700; color:var(--burgundy); margin-bottom:4px;">
+                    Cân nặng (kg)
+                  </label>
+                  <input type="number" id="bmiWeight" class="input-field" min="25" max="250" step="0.1" value="54" required />
+                </div>
+              </div>
+              <div class="cond-pills" id="bmiCondGrid">
+                <button type="button" class="cond-btn is-active" data-cond="sugar">🩸 Kiểm soát đường huyết</button>
+                <button type="button" class="cond-btn" data-cond="lipid">❤️ Mỡ máu &amp; Cân nặng</button>
+                <button type="button" class="cond-btn" data-cond="stomach">🌿 Dạ dày &amp; Tiêu hóa</button>
+                <button type="button" class="cond-btn" data-cond="gym">💪 Giữ dáng &amp; Tập luyện</button>
+              </div>
+              <button type="submit" class="btn btn-accent" style="width:100%;">Tính BMI &amp; Lọc món phù hợp</button>
+            </form>
+            <div id="bmiOutputBox" style="margin-top:14px; background:var(--ivory); border:1px solid var(--border-soft); border-radius:var(--radius-sm); padding:14px;"></div>
+          </div>
+        </div>
+        <!-- THỰC ĐƠN THẬT TỪ PRODUCTS.JSON -->
+        <div class="editorial-block" style="margin-top:28px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap;">
+            <div>
+              <h2 class="block-heading" style="margin-bottom:4px;">Thực Đơn Gợi Ý Từ HealthyFood (products.json)</h2>
+              <p style="margin:0; font-size:13.5px; color:var(--ink-secondary);">
+                15 món ăn thật với giá bán, đơn vị và khối lượng để thêm thử vào giỏ hàng.
+              </p>
+            </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button type="button" class="btn btn-secondary is-active" data-prod-filter="matched">Theo tình trạng đang chọn</button>
+              <button type="button" class="btn btn-secondary" data-prod-filter="all">Tất cả 15 món</button>
+            </div>
+          </div>
+          <div class="products-grid" id="productsGrid"></div>
+          <p style="margin:18px 0 0; font-size:12.5px; color:var(--ink-secondary); font-style:italic;">
+            * Thông tin chỉ mang tính tham khảo giáo dục sức khỏe và mô phỏng giao diện, không thay thế chẩn đoán hay điều trị y khoa.
+          </p>
+        </div>
+      </div>
+
+      <!-- PHẦN 3: MA TRẬN 20 TRƯỜNG HỢP SINH HÓA (GIỮ NGUYÊN XI) -->
+      <div class="chapter-section" id="chap3">
+        <div class="editorial-block">
+          <h2 class="block-heading">Ma Trận Tương Tác Sinh Hóa Thực Phẩm (20 Trường Hợp)</h2>
+          <p class="prose-limit" style="color:var(--ink-secondary); margin-bottom:18px;">
+            Tổng hợp 20 trường hợp tương tác và cơ chế sinh hóa thực phẩm từ các nguồn tham khảo y văn quốc tế. Bấm vào từng thẻ để mở chi tiết cơ chế tế bào.
+          </p>
+          <div class="matrix-toolbar">
+            <div style="display:flex; gap:8px; flex-wrap:wrap;" id="bioCategoryFilters">
+              <button type="button" class="btn btn-secondary is-active" data-bio-cat="all">Tất cả (20)</button>
+              <button type="button" class="btn btn-secondary" data-bio-cat="cancer">Ung thư &amp; Ngộ độc (6)</button>
+              <button type="button" class="btn btn-secondary" data-bio-cat="cardio">Tim mạch &amp; Huyết áp (4)</button>
+              <button type="button" class="btn btn-secondary" data-bio-cat="gut">Dạ dày &amp; Vi sinh (4)</button>
+              <button type="button" class="btn btn-secondary" data-bio-cat="liver">Gan &amp; Chống viêm (3)</button>
+              <button type="button" class="btn btn-secondary" data-bio-cat="kidney">Thận &amp; Xương khớp (3)</button>
+            </div>
+            <input type="search" id="bioSearchInput" class="input-field" style="max-width:290px;" placeholder="Tìm tên món, hoạt chất hoặc bệnh..." />
+          </div>
+          <div class="bio-grid" id="bioMatrixGrid"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- POPUP CHÀO MỪNG MỞ ĐẦU -->
+  <div class="modal-backdrop is-open" id="welcomeModal" role="dialog" aria-modal="true" aria-labelledby="welcomeModalTitle">
+    <div class="modal-card">
+      <button type="button" class="close-icon-btn" id="closeWelcomeModal" aria-label="Đóng pop-up">&times;</button>
+      <span class="eyebrow">Chào mừng tới HealthyFood</span>
+      <h2 id="welcomeModalTitle" style="color:var(--burgundy); font-size:25px; margin-bottom:10px;">
+        Khám Phá Tháp Dinh Dưỡng Đảo Chiều (DGA 2025–2030)
+      </h2>
+      <p style="color:var(--ink-secondary); font-size:14.5px; margin-bottom:20px;">
+        Chuyển sang trang chuyên biệt để xem so sánh 2 tháp dinh dưỡng, kiểm toán nhật ký ăn uống 24h, tính BMI theo bệnh lý và tra cứu 20 cơ chế sinh hóa thực phẩm.
+      </p>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <button type="button" class="btn btn-accent" id="modalEnterSpecialBtn">Vào trang chuyên biệt ngay →</button>
+        <button type="button" class="btn btn-secondary" id="modalStayHomeBtn">Xem trang chủ trước</button>
+      </div>
+    </div>
+  </div>
+  <!-- GIỎ HÀNG DRAWER -->
+  <div class="drawer-backdrop" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Giỏ hàng">
+    <div class="drawer-panel">
+      <div>
+        <div style="display:flex; justify-content:space-between; align-items:center; padding-bottom:12px; border-bottom:1px solid var(--border-soft); margin-bottom:14px;">
+          <h3 style="margin:0; color:var(--burgundy); font-size:20px;">Giỏ Hàng HealthyFood</h3>
+          <button type="button" class="close-icon-btn" style="position:static;" id="closeCartDrawer">&times;</button>
+        </div>
+        <div id="cartItemsList"></div>
+      </div>
+      <div>
+        <div style="display:flex; justify-content:space-between; font-weight:800; font-size:16.5px; color:var(--burgundy); padding:12px 0; border-top:1px solid var(--border-soft); margin-top:12px;">
+          <span>Tổng cộng:</span>
+          <span id="cartTotalText">0 VND</span>
+        </div>
+        <button type="button" class="btn btn-accent" style="width:100%;" id="confirmCartBtn">Xác nhận đơn demo</button>
+      </div>
+    </div>
+  </div>
+  <footer class="site-footer">
+    <div class="container" style="display:flex; justify-content:space-between; align-items:center; gap:14px; flex-wrap:wrap;">
+      <div><strong style="color:var(--burgundy); font-family:'Fraunces',Georgia,serif;">HealthyFood</strong> — Tháp Dinh Dưỡng Đảo Chiều &amp; Sinh Hóa Phòng Bệnh</div>
+      <div>Thông tin mang tính tham khảo giáo dục sức khỏe</div>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      const PRODUCTS = [
+        { id: 1, name: "Cơm Cá Hồi Bò Lò", price: 69000, unit: "Hộp", weight: 400, weightUnit: "g", dietType: "Eat Clean", tier: "protein", conds: ["lipid", "gym"] },
+        { id: 2, name: "Cơm gà xào xá xíu", price: 51000, unit: "Hộp", weight: 400, weightUnit: "g", dietType: "Ít calo", tier: "protein", conds: ["gym", "sugar"] },
+        { id: 4, name: "Mỳ gạo lứt ức gà", price: 59000, unit: "Phần", weight: 396, weightUnit: "g", dietType: "Healthy", tier: "grain", conds: ["sugar", "gym"] },
+        { id: 5, name: "Cơm gạo lứt thịt hấp", price: 45000, unit: "Tô", weight: 400, weightUnit: "g", dietType: "Ít calo", tier: "grain", conds: ["sugar", "stomach"] },
+        { id: 6, name: "Cơm cuộn gạo lứt cá hồi", price: 64000, unit: "Hộp", weight: 400, weightUnit: "g", dietType: "Eat Clean", tier: "protein", conds: ["lipid"] },
+        { id: 12, name: "Bún gạo lứt ức gà mật ong", price: 53000, unit: "Hộp", weight: 399, weightUnit: "g", dietType: "Ít calo", tier: "grain", conds: ["sugar", "gym"] },
+        { id: 13, name: "Cơm gạo lứt ức gà sốt teryyaki", price: 45000, unit: "Tô", weight: 399, weightUnit: "g", dietType: "Eat Clean", tier: "grain", conds: ["sugar"] },
+        { id: 20, name: "Salad cá ngừ đại dương", price: 59000, unit: "Tô", weight: 400, weightUnit: "g", dietType: "Ít calo", tier: "protein", conds: ["lipid"] },
+        { id: 22, name: "Rau củ hấp", price: 25000, unit: "Hộp", weight: 400, weightUnit: "g", dietType: "Healthy", tier: "veggie", conds: ["stomach", "lipid"] },
+        { id: 23, name: "Canh mọc rau củ", price: 50000, unit: "Phần", weight: 500, weightUnit: "g", dietType: "Ít calo", tier: "veggie", conds: ["stomach"] },
+        { id: 26, name: "Cải bó xôi xào bò", price: 45000, unit: "Phần", weight: 400, weightUnit: "g", dietType: "Eat Clean", tier: "veggie", conds: ["lipid", "gym"] },
+        { id: 29, name: "Bí đỏ xào", price: 25000, unit: "Hộp", weight: 434, weightUnit: "g", dietType: "Ít calo", tier: "veggie", conds: ["stomach"] },
+        { id: 33, name: "Granola Cổ Điển Yến Mạch + Hạt", price: 50000, unit: "Tô", weight: 367, weightUnit: "g", dietType: "Ít calo", tier: "grain", conds: ["gym"] },
+        { id: 34, name: "Cháo yến mạch mix táo", price: 45000, unit: "Hộp", weight: 433, weightUnit: "g", dietType: "Ít calo", tier: "grain", conds: ["stomach", "sugar"] },
+        { id: 79, name: "Smoothie Bơ Chuối Healthy", price: 45000, unit: "Ly", weight: 350, weightUnit: "ml", dietType: "Eat Clean", tier: "veggie", conds: ["gym"] }
+      ];
+      const ZONES_INFO = {
+        protein: {
+          title: "Đạm, sữa & chất béo tốt (DGA 2025–2030)",
+          target: "1,2 – 1,6 g protein/kg/ngày • 3 khẩu phần sữa nguyên kem không đường & lên men/ngày",
+          mech: "Axit amin Leucine kích hoạt đường truyền mTORC1 thúc đẩy tổng hợp protein cơ vân, chống suy giảm khối cơ và giúp ổn định đường huyết sau ăn.",
+          worldDishes: "Cá hồi áp chảo, sữa chua Hy Lạp nguyên chất, trứng luộc, hạt óc chó & hạnh nhân.",
+          vnDishes: "Cá thu kho nghệ tiêu đen, đậu phụ non hấp, thịt nạc rim nhạt, sữa đậu nành không đường.",
+          oldNote: "Tháp 1992 đặt trọng tâm cắt giảm chất béo chung và hạn chế đạm/sữa béo.",
+          newNote: "Tháp 2025–2030 ưu tiên nguồn đạm nguyên bản và chất béo lành mạnh từ thực phẩm toàn phần."
+        },
+        veggie: {
+          title: "Rau họ cải & trái cây tươi",
+          target: "3 phần rau + 2 phần trái cây/ngày • Giàu polyphenol, chất xơ hòa tan & không hòa tan",
+          mech: "Glucosinolate trong rau họ cải khi cắt/nhai tạo Sulforaphane, hoạt hóa yếu tố phiên mã Nrf2 tăng biểu hiện enzym giải độc pha II và chống oxy hóa tế bào.",
+          worldDishes: "Salad cải xoăn dầu ô liu, bông cải xanh hấp, quả mọng, quả bơ.",
+          vnDishes: "Rau ngót nấu thịt băm, cải bó xôi xào tỏi/bò, bí đỏ hấp/xào ít dầu, ổi, bưởi.",
+          oldNote: "Tháp 1992 xếp rau quả ở tầng trung gian sau khối tinh bột lớn.",
+          newNote: "Tháp 2025–2030 nâng cao vai trò rau củ quả tươi để bổ sung vi chất, chất xơ và chất chống oxy hóa."
+        },
+        fermented: {
+          title: "Thực phẩm lên men & lợi khuẩn",
+          target: "Kết hợp đều đặn trong ngày cùng chất xơ prebiotic từ rau củ & hạt",
+          mech: "Vi khuẩn lactic và chất xơ lên men tạo chuỗi axit béo mạch ngắn (SCFAs như butyrate), nuôi dưỡng tế bào biểu mô đại tràng và điều hòa miễn dịch ruột.",
+          worldDishes: "Kefir, sữa chua lên men sống, dưa cải lên men tự nhiên, miso.",
+          vnDishes: "Sữa chua không đường, dưa cải muối chua nhẹ ít mặn, giá đỗ & thực phẩm lên men truyền thống an toàn.",
+          oldNote: "Tháp 1992 chưa tách riêng vai trò hệ vi sinh đường ruột và lợi khuẩn.",
+          newNote: "Tháp 2025–2030 coi hệ vi sinh đường ruột là trụ cột chuyển hóa và miễn dịch."
+        },
+        grain: {
+          title: "Ngũ cốc nguyên hạt",
+          target: "2 – 4 phần/ngày • Ưu tiên nguyên cám, < 10g đường bổ sung/bữa",
+          mech: "Lớp cám và mầm giữ lại chất xơ beta-glucan, magie và vitamin nhóm B, làm chậm quá trình thủy phân tinh bột và giảm đỉnh insulin sau ăn.",
+          worldDishes: "Hạt diêm mạch (quinoa), yến mạch cán dẹt nguyên hạt, bánh mì lúa mạch đen nguyên cám.",
+          vnDishes: "Gạo lứt nấu đậu đen, bún/mỳ gạo lứt, cháo yến mạch nguyên hạt.",
+          oldNote: "Tháp 1992 đẩy tinh bột/ngũ cốc lên 6–11 khẩu phần làm nền móng lớn nhất.",
+          newNote: "Tháp 2025–2030 thu gọn khẩu phần và ưu tiên dạng nguyên hạt, hạn chế tinh bột tinh chế."
+        },
+        upf: {
+          title: "Vùng Loại Bỏ Ngoài Tháp: Thực phẩm siêu chế biến (UPF), Nitrit & Đường tinh luyện",
+          target: "Ngưỡng an toàn: Đường bổ sung < 10g/bữa • Loại bỏ UPF & phụ gia Nitrit",
+          mech: "Đường Fructose công nghiệp chuyển hóa trực tiếp tại gan thành Triglyceride gây gan nhiễm mỡ; chất nhũ hóa và Nitrit bào mòn lớp nhầy bảo vệ đại tràng.",
+          worldDishes: "🚫 Nước ngọt có gas, xúc xích/thịt nguội Nitrit, khoai tây chiên ngập dầu >120°C.",
+          vnDishes: "🚫 Trà sữa trân châu nhiều đường, mì ăn liền chiên dầu tinh luyện, đồ chiên đi chiên lại.",
+          oldNote: "Tháp 1992 chỉ ghi chung chung 'dùng ít đường và mỡ' mà không tách bạch thực phẩm siêu chế biến.",
+          newNote: "Tháp 2025–2030 loại thẳng UPF ra khỏi tháp và định lượng trần đường bổ sung (<10g/bữa)."
+        },
+        old_top: {
+          title: "Nhận xét vùng đỉnh Tháp Cũ 1992 (Mỡ & Đường)",
+          target: "Khuyến nghị 'dùng ít' nhưng thiếu ranh giới rõ ràng với UPF",
+          mech: "Dễ khiến người tiêu dùng hiểu lầm rằng mọi chất béo đều bất lợi, vô tình chuyển sang ăn nhiều tinh bột và đường tinh chế.",
+          worldDishes: "Bơ thực vật tinh luyện, bánh ngọt công nghiệp, nước ngọt có đường.",
+          vnDishes: "Món chiên ngập dầu, chè nhiều đường, nước giải khát đóng chai.",
+          oldNote: "Gộp chung chất béo và đường ở chóp nhọn thiếu phân tầng sinh hóa.",
+          newNote: "Tách bạch chất béo tốt nguyên bản và loại bỏ thực phẩm siêu chế biến/đường bổ sung."
+        },
+        old_mid: {
+          title: "Nhận xét vùng Đạm & Sữa Tháp Cũ 1992",
+          target: "Chỉ ~0,8g Protein/kg & ưu tiên sữa tách béo",
+          mech: "Không phân biệt rõ thực phẩm chế biến sâu công nghiệp với thực phẩm toàn phần nguyên bản giàu axit amin thiết yếu.",
+          worldDishes: "Sữa ít béo đường hóa, thịt nguội chế biến sẵn, lòng trắng trứng công nghiệp.",
+          vnDishes: "Thịt chế biến sẵn, sữa chua có đường cao, kiêng lòng đỏ trứng quá mức.",
+          oldNote: "Đánh đồng đạm sạch với chất béo xấu, dễ gây thiếu hụt khối cơ.",
+          newNote: "Tăng đạm lên 1,2–1,6g/kg và công nhận giá trị của sữa nguyên kem không đường."
+        },
+        old_veggie: {
+          title: "Nhận xét vùng Rau & Trái cây Tháp Cũ 1992",
+          target: "Xếp ở tầng trung gian sau tinh bột (chưa tách nước ép đóng hộp)",
+          mech: "Mạng lưới chất xơ không hòa tan trong rau quả tươi đóng vai trò như màng lọc làm chậm tốc độ hấp thu đường tại ruột non.",
+          worldDishes: "Nước cam ép đóng hộp tiệt trùng, trái cây ngâm siro đường.",
+          vnDishes: "Nâng cấp chuẩn Việt: Ăn trực tiếp rau họ cải luộc/hấp và trái cây nguyên múi (ổi, bưởi).",
+          oldNote: "Đứng sau tinh bột và chưa phân loại nhóm rau họ cải giàu Sulforaphane.",
+          newNote: "Đưa lên đỉnh rộng nhất bên cạnh đạm sạch, ưu tiên thực phẩm nguyên chất xơ."
+        },
+        old_base: {
+          title: "Nhận xét vùng đáy Tháp Cũ 1992 (Ngũ cốc 6–11 phần)",
+          target: "Mức khuyến nghị cao (55–65% Calo), dễ dẫn đến dư tải tinh bột",
+          mech: "Nạp nhiều tinh bột tinh chế kéo dài có thể làm tăng đáp ứng insulin, tích mỡ nội tạng và mệt mỏi sau ăn.",
+          worldDishes: "Bánh mì trắng, ngũ cốc ăn sáng phủ đường, cơm trắng khẩu phần lớn.",
+          vnDishes: "Cơm trắng nhiều chén kèm ít rau và ít đạm trong bữa trưa văn phòng.",
+          oldNote: "Lấy tinh bột làm đáy rộng nhất cho mọi đối tượng.",
+          newNote: "Chuyển sang cấu trúc đảo chiều cân bằng đạm nguyên bản, rau quả và ngũ cốc nguyên hạt."
+        }
+      };
+      const CONDITIONS = {
+        sugar: {
+          label: "Kiểm soát đường huyết",
+          zone: "grain",
+          tip: "Ưu tiên ngũ cốc nguyên hạt (gạo lứt, yến mạch) ăn kèm đạm nạc và rau xanh để làm chậm hấp thu glucose.",
+          foods: ["Cơm gạo lứt thịt hấp", "Mỳ gạo lứt ức gà", "Cơm gạo lứt ức gà sốt teryyaki", "Bún gạo lứt ức gà mật ong"]
+        },
+        lipid: {
+          label: "Mỡ máu & Cân nặng",
+          zone: "protein",
+          tip: "Ưu tiên cá béo, món hấp/nướng ít dầu và tăng rau xanh giàu chất xơ hòa tan.",
+          foods: ["Cơm Cá Hồi Bò Lò", "Cơm cuộn gạo lứt cá hồi", "Salad cá ngừ đại dương", "Cải bó xôi xào bò"]
+        },
+        stomach: {
+          label: "Dạ dày & Tiêu hóa",
+          zone: "fermented",
+          tip: "Chọn món mềm, ấm, ít dầu mỡ và chia khẩu phần vừa phải để giảm áp lực tiêu hóa.",
+          foods: ["Cháo yến mạch mix táo", "Rau củ hấp", "Canh mọc rau củ", "Bí đỏ xào"]
+        },
+        gym: {
+          label: "Giữ dáng & Tập luyện",
+          zone: "veggie",
+          tip: "Cân bằng đạm nạc, tinh bột tốt và rau quả/trái cây để phục hồi cơ và duy trì năng lượng.",
+          foods: ["Cơm gà xào xá xíu", "Granola Cổ Điển Yến Mạch + Hạt", "Smoothie Bơ Chuối Healthy", "Mỳ gạo lứt ức gà"]
+        }
+      };
+      const BIO_CASES = [
+        { id: 1, cat: "cancer", catLabel: "Ung thư & Ngộ độc", pair: "Thịt chế biến chứa Nitrit + Nhiệt cao / Hải sản sinh Nitrosamine", mech: "Nitrit phản ứng với amin bậc hai/ba ở nhiệt độ cao hoặc môi trường axit dạ dày tạo hợp chất N-nitroso (Nitrosamine) có khả năng gây đột biến DNA.", source: "IARC / WHO" },
+        { id: 2, cat: "cancer", catLabel: "Ung thư & Ngộ độc", pair: "Lạc / Ngô mốc nhiễm Aflatoxin B1", mech: "Aflatoxin B1 được chuyển hóa qua CYP450 tại gan thành epoxide hoạt tính gắn kết trực tiếp vào guanin của DNA tế bào gan.", source: "IARC / WCRF" },
+        { id: 3, cat: "cancer", catLabel: "Ung thư & Ngộ độc", pair: "Khoai tây chiên > 120°C sinh Acrylamide", mech: "Phản ứng Maillard giữa asparagine và đường khử ở nhiệt độ cao sinh Acrylamide, cần hạn chế chiên giòn cháy sém.", source: "IARC / EFSA" },
+        { id: 4, cat: "cancer", catLabel: "Ung thư & Ngộ độc", pair: "Thịt đỏ nướng than hoa sinh HCAs & PAHs", mech: "Khói mỡ nhỏ xuống than tạo hydrocarbon thơm đa vòng (PAHs) và nhiệt cao trên thịt tạo amin dị vòng (HCAs).", source: "WCRF / AICR" },
+        { id: 5, cat: "cancer", catLabel: "Ung thư & Ngộ độc", pair: "Khoai tây mọc mầm chứa Solanine", mech: "Glycoalkaloid Solanine ức chế enzym acetylcholinesterase và làm tổn thương màng tế bào nếu ăn phải lượng lớn.", source: "PubMed / EFSA" },
+        { id: 6, cat: "cancer", catLabel: "Ung thư & Ngộ độc", pair: "Rượu bia + Cá biển ươn / Nước ngọt có gas", mech: "Ethanol chuyển hóa thành acetaldehyde gây tổn thương tế bào và tăng hấp thu độc chất chuyển hóa.", source: "IARC / WHO" },
+        { id: 7, cat: "cardio", catLabel: "Tim mạch & Huyết áp", pair: "Cá béo giàu Omega-3 (EPA/DHA) + Tỏi tươi (Allicin)", mech: "EPA/DHA giảm triglycerid và viêm mạch; allicin hỗ trợ giãn mạch và cải thiện tính đàn hồi thành mạch.", source: "AHA / PubMed" },
+        { id: 8, cat: "cardio", catLabel: "Tim mạch & Huyết áp", pair: "Củ dền / Rau bina (Nitrat) + Vitamin C tạo Oxit Nitric", mech: "Nitrat thực vật qua vi khuẩn khoang miệng thành nitrit và tạo khí NO giúp giãn mạch, hỗ trợ kiểm soát huyết áp.", source: "AHA / Harvard Nutrition" },
+        { id: 9, cat: "cardio", catLabel: "Tim mạch & Huyết áp", pair: "Yến mạch (Beta-glucan) + Hạt óc chó", mech: "Beta-glucan tạo gel liên kết axit mật ở ruột buộc gan sử dụng cholesterol máu; hạt óc chó cung cấp ALA.", source: "Harvard Nutrition Source" },
+        { id: 10, cat: "cardio", catLabel: "Tim mạch & Huyết áp", pair: "Dầu ô liu nguyên chất (Oleocanthal) + Rau xanh", mech: "Oleocanthal có hoạt tính ức chế enzym COX tương tự cơ chế kháng viêm nhẹ, bảo vệ nội mô mạch máu.", source: "PubMed / AHA" },
+        { id: 11, cat: "gut", catLabel: "Dạ dày & Vi sinh", pair: "Bông cải xanh / Bắp cải + Nghệ hỗ trợ ức chế vi khuẩn HP", mech: "Sulforaphane và curcumin hỗ trợ giảm stress oxy hóa niêm mạc và ức chế sự bám dính của Helicobacter pylori.", source: "PubMed / Johns Hopkins" },
+        { id: 12, cat: "gut", catLabel: "Dạ dày & Vi sinh", pair: "Sữa chua không đường + Chuối xanh / Yến mạch (Synbiotic)", mech: "Lợi khuẩn kết hợp chất xơ prebiotic/tinh bột kháng tăng sinh lợi khuẩn và tạo butyrate nuôi dưỡng niêm mạc ruột.", source: "Harvard Nutrition Source" },
+        { id: 13, cat: "gut", catLabel: "Dạ dày & Vi sinh", pair: "Gừng tươi + Đu đủ / Dứa (Papain & Bromelain)", mech: "Gingerol hỗ trợ nhu động dạ dày-ruột; enzym phân giải đạm hỗ trợ tiêu hóa thức ăn giàu protein.", source: "Johns Hopkins / PubMed" },
+        { id: 14, cat: "gut", catLabel: "Dạ dày & Vi sinh", pair: "Đậu lăng / Thịt đỏ + Ớt chuông / Chanh tăng hấp thu sắt", mech: "Vitamin C khử sắt không heme (Fe3+) sang dạng dễ hấp thu hơn và tạo phức chelat hòa tan trong ruột non.", source: "Harvard Nutrition Source" },
+        { id: 15, cat: "liver", catLabel: "Gan & Chống viêm", pair: "Tinh bột nghệ (Curcumin) + Tiêu đen (Piperine) + Chất béo", mech: "Piperine ức chế glucuronid hóa tại gan/ruột và chất béo tăng hòa tan, giúp sinh khả dụng curcumin tăng mạnh.", source: "PubMed" },
+        { id: 16, cat: "liver", catLabel: "Gan & Chống viêm", pair: "Bông cải xanh hấp + Mù tạt / Củ cải sống (Myrosinase)", mech: "Nhiệt cao làm bất hoạt enzym myrosinase; bổ sung nguồn myrosinase sống giúp chuyển hóa glucoraphanin thành sulforaphane.", source: "PubMed / Harvard Nutrition" },
+        { id: 17, cat: "liver", catLabel: "Gan & Chống viêm", pair: "Trà xanh + Nước cốt chanh bảo toàn EGCG", mech: "Môi trường axit nhẹ từ chanh giúp ổn định catechin/EGCG trong dịch tiêu hóa, hạn chế phân hủy trước khi hấp thu.", source: "PubMed" },
+        { id: 18, cat: "kidney", catLabel: "Thận & Xương khớp", pair: "Cà chua nấu chín + Dầu ô liu / Quả bơ tăng hấp thu Lycopene", mech: "Gia nhiệt phá vỡ thành tế bào cà chua và chuyển đồng phân lycopene, trong khi chất béo giúp hòa tan carotenoid ưa béo.", source: "Harvard Nutrition Source" },
+        { id: 19, cat: "kidney", catLabel: "Thận & Xương khớp", pair: "Cá béo / Trứng (Vitamin D3) + Thực phẩm lên men (Vitamin K2)", mech: "Vitamin D3 tăng hấp thu canxi; Vitamin K2 hoạt hóa osteocalcin và matrix Gla protein giúp gắn canxi vào xương, hạn chế lắng đọng sai chỗ.", source: "PubMed / NIH" },
+        { id: 20, cat: "kidney", catLabel: "Thận & Xương khớp", pair: "Chần rau giàu Oxalate (cải bó xôi / măng) + Chanh (Citrate)", mech: "Chần nước bỏ nước luộc giảm oxalate hòa tan; citrate hỗ trợ ức chế kết tinh canxi oxalat trong đường tiết niệu.", source: "Johns Hopkins / PubMed" }
+      ];
+      const GROUP_LABELS = {
+        refined: "Tinh bột tinh chế & Đồ ngọt",
+        protein: "Đạm & Sữa",
+        veggie: "Rau củ & Trái cây",
+        whole_grain: "Ngũ cốc nguyên hạt & Hạt tốt"
+      };
+      const state = {
+        mainView: "home",
+        chapter: "chap1",
+        selectedZone: "veggie",
+        cond: "sugar",
+        heightCm: 160,
+        weightKg: 54,
+        prodFilter: "matched",
+        bioCat: "all",
+        bioSearch: "",
+        mealLogs: [
+          { id: 1, name: "1 tô phở bò", group: "refined", serving: 1 },
+          { id: 2, name: "2 quả trứng luộc", group: "protein", serving: 2 },
+          { id: 3, name: "1 ly trà sữa trân châu", group: "refined", serving: 1 },
+          { id: 4, name: "1 đĩa rau muống xào", group: "veggie", serving: 1 }
+        ],
+        audited: true,
+        cart: []
+      };
+      const formatVnd = (n) => Number(n || 0).toLocaleString("vi-VN") + " VND";
+      function setMainView(view) {
+        state.mainView = view;
+        document.getElementById("view-home").classList.toggle("is-visible", view === "home");
+        document.getElementById("view-special").classList.toggle("is-visible", view === "special");
+        document.querySelectorAll("[data-main-view]").forEach((btn) => {
+          btn.classList.toggle("is-active", btn.dataset.mainView === view);
+        });
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+      function setChapter(chap) {
+        state.chapter = chap;
+        document.querySelectorAll(".chapter-section").forEach((el) => {
+          el.classList.toggle("is-visible", el.id === chap);
+        });
+        document.querySelectorAll("[data-chapter]").forEach((btn) => {
+          btn.classList.toggle("is-active", btn.dataset.chapter === chap);
+        });
+      }
+      function renderZoneAnalysis() {
+        const info = ZONES_INFO[state.selectedZone] || ZONES_INFO.veggie;
+        document.querySelectorAll(".tier-group, .exclusion-banner").forEach((el) => {
+          el.classList.toggle("is-selected", el.dataset.zone === state.selectedZone);
+        });
+        document.getElementById("zoneAnalysisPanel").innerHTML = `
+          <span class="eyebrow" style="margin-bottom:8px;">Phân tích sinh hóa &amp; thực đơn</span>
+          <h3 style="color:var(--burgundy); font-size:21px; margin-bottom:6px;">${info.title}</h3>
+          <p style="font-size:13.5px; font-weight:600; color:var(--accent-wine); margin-bottom:10px;">${info.target}</p>
+          <p style="font-size:14px; color:var(--ink-primary); margin-bottom:14px;">
+            <strong>Cơ chế sinh hóa tế bào:</strong> ${info.mech}
+          </p>
+          <div class="dish-pair-grid">
+            <div class="dish-box">
+              <h4>🌍 Món phổ biến quốc tế</h4>
+              <div>${info.worldDishes}</div>
+            </div>
+            <div class="dish-box">
+              <h4>🇻🇳 Gợi ý cho người Việt Nam</h4>
+              <div>${info.vnDishes}</div>
+            </div>
+          </div>
+          <div class="contrast-box">
+            <div class="contrast-old">
+              <strong style="color:var(--accent-wine);">Tháp Cũ 1992:</strong> ${info.oldNote}
+            </div>
+            <div class="contrast-new">
+              <strong style="color:#1E4D2B;">Tháp Mới 2025–2030:</strong> ${info.newNote}
+            </div>
+          </div>
+        `;
+      }
+      function renderMealLog() {
+        const ul = document.getElementById("mealLogList");
+        if (!state.mealLogs.length) {
+          ul.innerHTML = `<li style="font-size:13.5px; color:var(--ink-secondary);">Chưa có món nào trong nhật ký 24h.</li>`;
+          return;
+        }
+        ul.innerHTML = state.mealLogs
+          .map(
+            (m) => `
+            <li class="log-item">
+              <div>
+                <strong>${m.serving} × ${m.name}</strong>
+                <span style="display:block; font-size:12px; color:var(--ink-secondary);">${GROUP_LABELS[m.group]}</span>
+              </div>
+              <button type="button" class="qty-btn" data-del-log="${m.id}" title="Xóa món">&times;</button>
+            </li>
+          `
+          )
+          .join("");
+        ul.querySelectorAll("[data-del-log]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const id = Number(btn.dataset.delLog);
+            state.mealLogs = state.mealLogs.filter((item) => item.id !== id);
+            renderMealLog();
+            if (state.audited) renderMealAudit();
+          });
+        });
+      }
+      function renderMealAudit() {
+        let proteinG = 0;
+        let refinedCount = 0;
+        let veggieServings = 0;
+        let wholeGrainServings = 0;
+        state.mealLogs.forEach((m) => {
+          const s = Number(m.serving) || 1;
+          const lower = m.name.toLowerCase();
+          if (m.group === "protein") proteinG += 14 * s;
+          if (m.group === "refined") {
+            refinedCount += s;
+            if (lower.includes("phở") || lower.includes("bún") || lower.includes("cơm")) {
+              proteinG += 10 * s;
+            }
+          }
+          if (m.group === "veggie") veggieServings += s;
+          if (m.group === "whole_grain") {
+            wholeGrainServings += s;
+            proteinG += 5 * s;
+          }
+        });
+        const proteinTarget = Math.round(state.weightKg * 1.4) || 76;
+        const proteinGap = Math.max(0, proteinTarget - Math.round(proteinG));
+        const userRefinedPct = Math.min(90, Math.round(25 + refinedCount * 16));
+        const userCorePct = Math.max(10, 100 - userRefinedPct);
+        const hasSweetOrUPF = state.mealLogs.some((m) => {
+          const t = m.name.toLowerCase();
+          return m.group === "refined" && (t.includes("trà sữa") || t.includes("bánh") || t.includes("ngọt") || t.includes("chiên"));
+        });
+        const vegDisplay = Math.min(3, Math.round(veggieServings * 10) / 10);
+        const fruitDisplay = state.mealLogs.some((m) => m.name.toLowerCase().includes("trái cây") || m.name.toLowerCase().includes("táo") || m.name.toLowerCase().includes("chuối")) ? 1 : 0;
+        const addSuggestions = [];
+        if (proteinGap > 0) addSuggestions.push("Bổ sung đạm nạc: Cơm Cá Hồi Bò Lò hoặc Mỳ gạo lứt ức gà.");
+        if (veggieServings < 2) addSuggestions.push("Tăng rau xanh: Rau củ hấp hoặc Cải bó xôi xào bò.");
+        if (wholeGrainServings < 1) addSuggestions.push("Đổi tinh bột tinh chế sang ngũ cốc nguyên hạt: Cơm gạo lứt thịt hấp hoặc Cháo yến mạch mix táo.");
+        if (!addSuggestions.length) addSuggestions.push("Duy trì nhịp ăn cân bằng giữa đạm nguyên bản, rau củ quả và ngũ cốc nguyên hạt.");
+        document.getElementById("auditResultBox").innerHTML = `
+          <div class="bars-compare">
+            <div class="bar-col">
+              <h4>Tháp thực tế của bạn (24h)</h4>
+              <div class="bar-label-row"><span>Tinh bột tinh chế / Đồ ngọt</span><span>${userRefinedPct}%</span></div>
+              <div class="bar-track"><div class="bar-fill" style="width:${userRefinedPct}%; background:#B91C1C;"></div></div>
+              <div class="bar-label-row"><span>Đạm, rau &amp; ngũ cốc tốt</span><span>${userCorePct}%</span></div>
+              <div class="bar-track"><div class="bar-fill" style="width:${userCorePct}%; background:var(--btn-blue);"></div></div>
+            </div>
+            <div class="bar-col">
+              <h4>Tháp đảo ngược 2025–2030 (Chuẩn)</h4>
+              <div class="bar-label-row"><span>Đạm nguyên bản + Chất béo tốt</span><span>Đỉnh mở rộng</span></div>
+              <div class="bar-track"><div class="bar-fill" style="width:82%; background:var(--burgundy);"></div></div>
+              <div class="bar-label-row"><span>3 Rau + 2 Quả + 2–4 Ngũ cốc hạt</span><span>Cân bằng</span></div>
+              <div class="bar-track"><div class="bar-fill" style="width:74%; background:#3B7A57;"></div></div>
+            </div>
+          </div>
+          <div style="font-size:13.5px; line-height:1.65; margin-bottom:10px;">
+            <div><strong>• Chỉ số Protein:</strong> Ước tính nạp ~${Math.round(proteinG)}g / ${proteinTarget}g mục tiêu ${proteinGap > 0 ? `(thiếu ~${proteinGap}g đạm — dễ nhanh đói hoặc giảm cơ)` : "(đạt mức mục tiêu)"}.</div>
+            <div><strong>• Đường &amp; Siêu chế biến:</strong> ${hasSweetOrUPF ? "Phát hiện món ngọt / chế biến sâu trong nhật ký — cần giảm để tiến gần mục tiêu hạn chế đường bổ sung & UPF." : "Chưa ghi nhận món ngọt/UPF nổi bật trong danh sách nhập."}</div>
+            <div><strong>• Rau củ &amp; Trái cây:</strong> Đạt ${vegDisplay}/3 khẩu phần rau và ${fruitDisplay}/2 khẩu phần trái cây tham chiếu trong ngày.</div>
+          </div>
+          <div style="background:var(--surface-white); border-left:3px solid var(--burgundy); padding:10px 12px; border-radius:8px; font-size:13px;">
+            <strong>Giải pháp bổ sung gợi ý:</strong> ${addSuggestions.join(" ")}
+          </div>
+        `;
+      }
+      function classifyBmi(bmi) {
+        if (bmi < 18.5) return { label: "Thiếu cân (< 18,5)", note: "Nên tăng khẩu phần đạm nguyên bản và năng lượng lành mạnh." };
+        if (bmi < 23) return { label: "Cân đối (18,5 – 22,9)", note: "Giữ tỷ lệ cân bằng giữa các nhóm thực phẩm toàn phần." };
+        if (bmi < 25) return { label: "Thừa cân nhẹ (23,0 – 24,9)", note: "Ưu tiên món ít dầu mỡ, nhiều rau xanh và kiểm soát khẩu phần." };
+        return { label: "Béo phì (≥ 25,0)", note: "Tập trung thực phẩm ít calo, giàu chất xơ và đạm chất lượng." };
+      }
+      function renderBmiAndCondition() {
+        const hM = state.heightCm / 100;
+        const bmi = hM > 0 ? +(state.weightKg / (hM * hM)).toFixed(1) : 0;
+        const cls = classifyBmi(bmi);
+        const condObj = CONDITIONS[state.cond];
+        document.querySelectorAll("#bmiCondGrid .cond-btn").forEach((btn) => {
+          btn.classList.toggle("is-active", btn.dataset.cond === state.cond);
+        });
+        document.getElementById("bmiOutputBox").innerHTML = `
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:6px;">
+            <strong style="font-size:20px; color:var(--burgundy);">BMI: ${bmi}</strong>
+            <span class="eyebrow" style="margin:0;">${cls.label}</span>
+          </div>
+          <p style="font-size:13px; margin-bottom:6px;">${cls.note}</p>
+          <p style="font-size:13px; margin:0; color:var(--ink-secondary);">
+            <strong>Nhóm đang chọn (${condObj.label}):</strong> ${condObj.tip}
+          </p>
+        `;
+      }
+      function renderProducts() {
+        const grid = document.getElementById("productsGrid");
+        let list = PRODUCTS;
+        if (state.prodFilter === "matched") {
+          const filtered = PRODUCTS.filter((p) => p.conds.includes(state.cond));
+          list = filtered.length ? filtered : PRODUCTS.slice(0, 6);
+        }
+        grid.innerHTML = list
+          .map(
+            (p) => `
+            <article class="prod-card">
+              <div>
+                <span class="eyebrow" style="margin-bottom:6px;">${p.dietType}</span>
+                <h4>${p.name}</h4>
+                <div style="font-size:13px; color:var(--ink-secondary);">${p.weight}${p.weightUnit} / ${p.unit}</div>
+              </div>
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; padding-top:10px; border-top:1px solid var(--border-soft);">
+                <strong style="color:var(--burgundy); font-size:15.5px;">${formatVnd(p.price)}</strong>
+                <button type="button" class="btn btn-accent" style="min-height:36px; padding:6px 14px;" data-add-prod="${p.id}">
+                  + Giỏ hàng
+                </button>
+              </div>
+            </article>
+          `
+          )
+          .join("");
+        grid.querySelectorAll("[data-add-prod]").forEach((btn) => {
+          btn.addEventListener("click", () => addToCart(Number(btn.dataset.addProd)));
+        });
+      }
+      function renderBioMatrix() {
+        const q = state.bioSearch.trim().toLowerCase();
+        const items = BIO_CASES.filter((c) => {
+          const matchCat = state.bioCat === "all" || c.cat === state.bioCat;
+          const matchText = !q || c.pair.toLowerCase().includes(q) || c.mech.toLowerCase().includes(q) || c.catLabel.toLowerCase().includes(q);
+          return matchCat && matchText;
+        });
+        const grid = document.getElementById("bioMatrixGrid");
+        if (!items.length) {
+          grid.innerHTML = `<p style="color:var(--ink-secondary);">Không tìm thấy trường hợp phù hợp với từ khóa.</p>`;
+          return;
+        }
+        grid.innerHTML = items
+          .map(
+            (c) => `
+            <article class="bio-card" data-bio-id="${c.id}">
+              <span class="bio-cat-badge" style="background:var(--burgundy-tint); color:var(--burgundy);">${c.catLabel}</span>
+              <h3>#${c.id}. ${c.pair}</h3>
+              <p class="bio-summary">Bấm để xem cơ chế sinh hóa &amp; nguồn tham khảo.</p>
+              <button type="button" class="btn btn-secondary" style="min-height:34px; padding:5px 12px; font-size:12.5px;" data-toggle-bio="${c.id}">
+                Xem chi tiết cơ chế
+              </button>
+              <div class="bio-detail">
+                <div>${c.mech}</div>
+                <div class="bio-source">Nguồn tham khảo: ${c.source}</div>
+              </div>
+            </article>
+          `
+          )
+          .join("");
+        grid.querySelectorAll("[data-toggle-bio]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const id = Number(btn.dataset.toggleBio);
+            const card = grid.querySelector(`.bio-card[data-bio-id="${id}"]`);
+            if (card) card.classList.toggle("is-open");
+          });
+        });
+      }
+      function addToCart(id) {
+        const prod = PRODUCTS.find((p) => p.id === id);
+        if (!prod) return;
+        const existing = state.cart.find((i) => i.id === id);
+        if (existing) existing.qty += 1;
+        else state.cart.push({ id: prod.id, name: prod.name, price: prod.price, qty: 1 });
+        renderCart();
+      }
+      function changeCartQty(id, delta) {
+        const idx = state.cart.findIndex((i) => i.id === id);
+        if (idx === -1) return;
+        state.cart[idx].qty += delta;
+        if (state.cart[idx].qty <= 0) state.cart.splice(idx, 1);
+        renderCart();
+      }
+      function renderCart() {
+        const listEl = document.getElementById("cartItemsList");
+        const badgeEl = document.getElementById("cartBadge");
+        const totalEl = document.getElementById("cartTotalText");
+        const totalQty = state.cart.reduce((acc, item) => acc + item.qty, 0);
+        const totalAmt = state.cart.reduce((acc, item) => acc + item.qty * item.price, 0);
+        badgeEl.textContent = totalQty;
+        totalEl.textContent = formatVnd(totalAmt);
+        if (!state.cart.length) {
+          listEl.innerHTML = `<p style="font-size:13.5px; color:var(--ink-secondary);">Giỏ hàng chưa có món nào.</p>`;
+          return;
+        }
+        listEl.innerHTML = state.cart
+          .map(
+            (item) => `
+            <div class="cart-row">
+              <div>
+                <div style="font-weight:700; font-size:13.5px; color:var(--burgundy);">${item.name}</div>
+                <div style="font-size:12.5px; color:var(--ink-secondary);">${formatVnd(item.price)}</div>
+              </div>
+              <div class="qty-box">
+                <button type="button" class="qty-btn" data-cdec="${item.id}">-</button>
+                <span style="min-width:18px; text-align:center; font-weight:700;">${item.qty}</span>
+                <button type="button" class="qty-btn" data-cinc="${item.id}">+</button>
+              </div>
+            </div>
+          `
+          )
+          .join("");
+        listEl.querySelectorAll("[data-cdec]").forEach((b) => b.addEventListener("click", () => changeCartQty(Number(b.dataset.cdec), -1)));
+        listEl.querySelectorAll("[data-cinc]").forEach((b) => b.addEventListener("click", () => changeCartQty(Number(b.dataset.cinc), 1)));
+      }
+      // Events
+      const welcomeModal = document.getElementById("welcomeModal");
+      const openModal = () => welcomeModal.classList.add("is-open");
+      const closeModal = () => welcomeModal.classList.remove("is-open");
+      document.querySelectorAll("[data-main-view]").forEach((btn) => {
+        btn.addEventListener("click", () => setMainView(btn.dataset.mainView));
+      });
+      document.getElementById("brandHome").addEventListener("click", (e) => {
+        e.preventDefault();
+        setMainView("home");
+      });
+      document.getElementById("goSpecialFromHero").addEventListener("click", () => setMainView("special"));
+      document.getElementById("backToHomeBtn").addEventListener("click", () => setMainView("home"));
+      document.getElementById("closeWelcomeModal").addEventListener("click", closeModal);
+      document.getElementById("modalStayHomeBtn").addEventListener("click", closeModal);
+      document.getElementById("modalEnterSpecialBtn").addEventListener("click", () => {
+        closeModal();
+        setMainView("special");
+      });
+      document.getElementById("openWelcomeBtn").addEventListener("click", openModal);
+      document.getElementById("showPopupFromHero").addEventListener("click", openModal);
+      document.querySelectorAll("[data-chapter]").forEach((btn) => {
+        btn.addEventListener("click", () => setChapter(btn.dataset.chapter));
+      });
+      document.querySelectorAll(".tier-group, .exclusion-banner").forEach((el) => {
+        el.addEventListener("click", () => {
+          state.selectedZone = el.dataset.zone;
+          renderZoneAnalysis();
+        });
+      });
+      document.getElementById("modeSideBySideBtn").addEventListener("click", () => {
+        document.getElementById("modeSideBySideBtn").classList.add("is-active");
+        document.getElementById("modeZoomNewBtn").classList.remove("is-active");
+        document.getElementById("viewDualPyramids").classList.remove("hidden");
+        document.getElementById("viewSinglePyramid").classList.add("hidden");
+        document.getElementById("pyramidStageHeader").textContent = "ĐỐI CHIẾU HAI KỶ NGUYÊN: DGA 2025–2030 (TRÁI) vs. USDA 1992 (PHẢI)";
+      });
+      document.getElementById("modeZoomNewBtn").addEventListener("click", () => {
+        document.getElementById("modeZoomNewBtn").classList.add("is-active");
+        document.getElementById("modeSideBySideBtn").classList.remove("is-active");
+        document.getElementById("viewSinglePyramid").classList.remove("hidden");
+        document.getElementById("viewDualPyramids").classList.add("hidden");
+        document.getElementById("pyramidStageHeader").textContent = "THE NEW INVERTED PYRAMID (DGA 2025–2030)";
+      });
+      document.getElementById("mealLogForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const nameInput = document.getElementById("mealNameInput");
+        const groupSelect = document.getElementById("mealGroupSelect");
+        const servingInput = document.getElementById("mealServingInput");
+        const name = nameInput.value.trim();
+        if (!name) return;
+        state.mealLogs.push({
+          id: Date.now(),
+          name,
+          group: groupSelect.value,
+          serving: parseFloat(servingInput.value) || 1
+        });
+        nameInput.value = "";
+        renderMealLog();
+        if (state.audited) renderMealAudit();
+      });
+      document.getElementById("auditMealsBtn").addEventListener("click", () => {
+        state.audited = true;
+        renderMealAudit();
+      });
+      document.querySelectorAll("#bmiCondGrid .cond-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.cond = btn.dataset.cond;
+          const mappedZone = CONDITIONS[state.cond]?.zone;
+          if (mappedZone) {
+            state.selectedZone = mappedZone;
+            renderZoneAnalysis();
+          }
+          renderBmiAndCondition();
+          renderProducts();
+        });
+      });
+      document.getElementById("bmiCalcForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const h = parseFloat(document.getElementById("bmiHeight").value);
+        const w = parseFloat(document.getElementById("bmiWeight").value);
+        if (!isNaN(h) && h > 0) state.heightCm = h;
+        if (!isNaN(w) && w > 0) state.weightKg = w;
+        renderBmiAndCondition();
+        renderProducts();
+        if (state.audited) renderMealAudit();
+      });
+      document.querySelectorAll("[data-prod-filter]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll("[data-prod-filter]").forEach((b) => b.classList.remove("is-active"));
+          btn.classList.add("is-active");
+          state.prodFilter = btn.dataset.prodFilter;
+          renderProducts();
+        });
+      });
+      document.querySelectorAll("#bioCategoryFilters button").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll("#bioCategoryFilters button").forEach((b) => b.classList.remove("is-active"));
+          btn.classList.add("is-active");
+          state.bioCat = btn.dataset.bioCat;
+          renderBioMatrix();
+        });
+      });
+      document.getElementById("bioSearchInput").addEventListener("input", (e) => {
+        state.bioSearch = e.target.value;
+        renderBioMatrix();
+      });
+      const cartDrawer = document.getElementById("cartDrawer");
+      document.getElementById("openCartBtn").addEventListener("click", () => cartDrawer.classList.add("is-open"));
+      document.getElementById("closeCartDrawer").addEventListener("click", () => cartDrawer.classList.remove("is-open"));
+      cartDrawer.addEventListener("click", (e) => {
+        if (e.target === cartDrawer) cartDrawer.classList.remove("is-open");
+      });
+      document.getElementById("confirmCartBtn").addEventListener("click", () => {
+        if (!state.cart.length) return;
+        alert("Đã ghi nhận đơn hàng demo trên HealthyFood!");
+      });
+      // Init
+      renderZoneAnalysis();
+      renderMealLog();
+      renderMealAudit();
+      renderBmiAndCondition();
+      renderProducts();
+      renderBioMatrix();
+      renderCart();
+      setTimeout(openModal, 500);
+    })();
+  </script>
+</body>
+</html>
