@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HealthyFood - Kiểm toán bữa ăn 24h và đối chiếu với Tháp Dinh Dưỡng Mỹ DGA 2025–2030.">
+    <title>Kiểm toán bữa ăn - HealthyFood</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/main.css">
+    <link rel="stylesheet" href="../assets/css/home.css">
+    <link rel="stylesheet" href="../assets/css/theme.css">
+    <link rel="stylesheet" href="../assets/css/meal-audit.css">
+</head>
+<body class="audit-page">
+    <!-- HEADER CHUNG -->
+    <header class="site-header">
+        <div class="container navbar">
+            <div class="logo">
+                <a href="../index.html">HealthyFood</a>
+            </div>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="../index.html#banner">Trang chủ</a></li>
+                    <li><a href="../index.html#about">Giới thiệu</a></li>
+                    <li><a href="product.html">Sản phẩm</a></li>
+                    <li><a href="News.html">Tin tức</a></li>
+                    <li><a href="contact.html">Liên hệ</a></li>
+                    <li><a href="healthy-plan.html">Lộ trình cá nhân</a></li>
+                    <li><a href="meal-audit.html" class="active">Kiểm toán bữa ăn</a></li>
+                    <li><a href="login.html" id="accountLink">Đăng nhập</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="btn btn-cart"><a href="cart.html">Giỏ hàng (0)</a></button>
+            </div>
+        </div>
+    </header>
+
+    <main class="au-main">
+        <section class="au-hero">
+            <span class="au-eyebrow">✦ THÁP DINH DƯỠNG MỸ • DGA 2025–2030</span>
+            <h1>Kiểm toán bữa ăn 24 giờ qua</h1>
+            <p>Nhập những gì bạn đã ăn, HealthyFood đối chiếu với Tháp Dinh Dưỡng đảo chiều (Eat Real Food) và chỉ ra bạn đang thiếu hay thừa nhóm chất nào.</p>
+        </section>
+
+        <!-- BƯỚC 1: NHẬP NHẬT KÝ -->
+        <section class="au-card" aria-labelledby="auStep1">
+            <h2 id="auStep1">Bước 1: Nhật ký ăn uống 24h qua</h2>
+            <p class="au-sub">Gõ tên món bất kỳ (ví dụ: "1 tô phở bò", "2 quả trứng luộc"). Để nhóm là "Tự nhận diện" hoặc chọn nhanh nhóm chất.</p>
+            <form id="auForm" class="au-form" autocomplete="off">
+                <div class="au-field-name">
+                    <label for="auName">Tên món</label>
+                    <input id="auName" type="text" maxlength="80" placeholder="VD: 1 ly trà sữa trân châu" required>
+                </div>
+                <div>
+                    <label for="auQty">Số phần</label>
+                    <input id="auQty" type="number" min="0.5" max="20" step="0.5" value="1">
+                </div>
+                <div class="au-field-group">
+                    <label for="auGroup">Nhóm chất</label>
+                    <select id="auGroup">
+                        <option value="auto">Tự nhận diện</option>
+                        <option value="refined">Tinh bột tinh chế &amp; Đồ ngọt</option>
+                        <option value="protein">Đạm &amp; Sữa</option>
+                        <option value="veg">Rau củ</option>
+                        <option value="fruit">Trái cây</option>
+                        <option value="whole_grain">Ngũ cốc nguyên hạt &amp; Hạt tốt</option>
+                    </select>
+                </div>
+                <button type="submit" class="au-btn">+ Thêm món</button>
+            </form>
+
+            <div class="au-weight">
+                <div>
+                    <label for="auWeight">Cân nặng của bạn (kg)</label>
+                    <input id="auWeight" type="number" min="30" max="200" value="60">
+                </div>
+                <span id="auWeightNote" class="au-note">Dùng để tính mục tiêu protein (1,2–1,6 g/kg/ngày).</span>
+            </div>
+
+            <div id="auList" class="au-list"></div>
+
+            <div class="au-tools">
+                <button type="button" id="auAuditBtn" class="au-btn" disabled>Kiểm toán bữa ăn ngay</button>
+                <button type="button" id="auSample" class="au-btn au-btn--ghost">Thêm nhật ký mẫu</button>
+                <button type="button" id="auClear" class="au-btn au-btn--ghost">Xóa nhật ký</button>
+            </div>
+        </section>
+
+        <!-- BƯỚC 2: KẾT QUẢ -->
+        <section id="auResult" class="au-card" hidden aria-labelledby="auStep2">
+            <h2 id="auStep2">Bước 2: Đối chiếu với Tháp Dinh Dưỡng Mỹ</h2>
+            <p class="au-sub">Bên trái là bữa ăn thực tế của bạn, bên phải là tỷ trọng chuẩn của tháp đảo chiều.</p>
+            <div class="au-compare">
+                <div class="au-col"><h3>Tháp thực tế của bạn</h3><div id="auLeft"></div></div>
+                <div class="au-col"><h3>Tháp đảo chiều USDA 2025–2030</h3><div id="auRight" class="au-right"></div></div>
+            </div>
+
+            <div id="auMessages" class="au-messages" aria-live="polite"></div>
+
+            <h3 style="margin:22px 0 0;color:#5B0015;">Nên bổ sung gì? (món có sẵn tại HealthyFood)</h3>
+            <div id="auSuggest"></div>
+
+            <div class="au-ai-actions">
+                <button type="button" id="auAiBtn" class="au-btn">✨ Phân tích sâu bằng AI</button>
+                <span class="au-note">Tùy chọn. Nhật ký sẽ được gửi tới dịch vụ AI (Dify / Google Gemini) để phân loại món lạ và viết nhận xét.</span>
+            </div>
+            <div id="auAiBox" aria-live="polite"></div>
+        </section>
+
+        <p class="au-disclaimer">* Số liệu dinh dưỡng của từng món là ước lượng cho một khẩu phần thông thường. Nội dung chỉ mang tính tham khảo giáo dục sức khỏe, không thay thế chẩn đoán hoặc điều trị y khoa.</p>
+    </main>
+
+    <footer class="site-footer">
+    <div class="container footer-grid">
+      <!-- Cột 1: Thông tin thương hiệu -->
+      <div class="footer-col">
+        <h4 class="footer-logo">Healthy<span>Food</span></h4>
+        <p class="footer-slogan">"Tròn vị thiên nhiên – Trọn vẹn sức khỏe"</p>
+        <p class="footer-desc">
+          Chuyên cung cấp các bữa ăn dinh dưỡng, nguyên liệu hữu cơ tươi sạch mỗi ngày, giúp bạn duy trì vóc dáng và lối sống lành mạnh.
+        </p>
+        <ul class="footer-contact">
+          <li>📍 <strong>Địa chỉ:</strong> Số 12, Chùa Bộc, Đống Đa, Hà Nội</li>
+          <li>📞 <strong>Hotline:</strong> <span>0827 827 564</span></li>
+          <li>✉️ <strong>Email:</strong> <span>27A4043361@hvnh.edu.vn</span></li>
+          <li>⏰ <strong>Mở cửa:</strong> 07:30 – 21:30 (Thứ 2 - Chủ Nhật)</li>
+        </ul>
+      </div>
+
+      <!-- Cột 2: Hỗ trợ & Chính sách -->
+      <div class="footer-col">
+        <h4>Hỗ Trợ Khách Hàng</h4>
+        <ul class="footer-links">
+          <li><span><a href="policy.html#huong-dan">Hướng dẫn đặt hàng &amp; Thanh toán</a></span></li>
+          <li><span><a href="policy.html#giao-hang">Chính sách giao hàng hỏa tốc</a></span></li>
+          <li><span><a href="policy.html#hoan-tien">Cam kết tươi sạch &amp; Hoàn tiền</a></span></li>
+          <li><span><a href="policy.html#baomat">Chính sách bảo mật thông tin</a></span></li>
+          <li><span><a href="policy.html#dieu-khoan">Điều khoản dịch vụ</a></span></li>
+          <li><span><a href="policy.html#qa">Câu hỏi thường gặp (Q&amp;A)</a></span></li>
+        </ul>
+      </div>
+
+      <!-- Cột 3: Nhận ưu đãi & Kênh đặt món -->
+      <div class="footer-col">
+        <h4>Phương thức đặt món</h4>
+        <h5>Đặt món qua ứng dụng</h5>
+        <div class="footer-badges">
+          <span class="badge grab">GrabFood</span>
+          <span class="badge shopee">ShopeeFood</span>
+          <span class="badge be">BeFood</span>
+        </div>
+
+        <h5>Phương thức thanh toán</h5>
+        <div class="footer-badges">
+          <span class="pay-tag">Tiền mặt</span>
+          <span class="pay-tag">Chuyển khoản ngân hàng</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Thanh bản quyền dưới cùng -->
+    <div class="footer-bottom">
+      <div class="container footer-bottom-flex">
+        <div>
+          <p>&copy; 2026 <strong>HealthyFood</strong>. All rights reserved.</p>
+          <p class="footer-cert">Chứng nhận An toàn Vệ sinh Thực phẩm | Nguyên liệu chuẩn VietGAP</p>
+        </div>
+        <div class="footer-socials">
+          <span>Facebook</span>
+          <span>•</span>
+          <span>Instagram</span>
+          <span>•</span>
+          <span>TikTok</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+    <script src="../assets/js/cart.js"></script>
+    <script src="../assets/js/meal-audit.js"></script>
+    <script src="../assets/js/account-menu.js"></script>
+</body>
+</html>
