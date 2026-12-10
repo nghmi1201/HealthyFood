@@ -466,11 +466,34 @@
 
   <!-- POPUP CHATBOT AI DINH DƯỠNG -->
   <script>
+
     window.difyChatbotConfig = {
       token: 'EGppruIM0p3XBkdM',
       isDev: false,
     }
   </script>
   <script src="https://udify.app/embed.min.js" id="EGppruIM0p3XBkdM" defer></script>
+
+  <!-- POPUP THÁP DINH DƯỠNG MỚI -->
+<script>
+(function () {
+  const LINK = "pages/healthyfood.html#thap";
+  const box = document.createElement("div");
+  box.className = "hfp-overlay";
+  box.setAttribute("role", "dialog");
+  box.setAttribute("aria-modal", "true");
+  box.innerHTML =
+    '<div class="hfp-box">' +
+      '<button type="button" class="hfp-close" aria-label="Đóng">✕</button>' +
+      '<a class="hfp-img" href="' + LINK + '"><img src="assets/images/anh_thap.jpg" alt="Tháp dinh dưỡng mới"></a>' +
+    '</div>';
+  document.body.appendChild(box);
+  const close = () => box.classList.remove("show");
+  box.addEventListener("click", e => { if (e.target === box) close(); });
+  box.querySelector(".hfp-close").addEventListener("click", close);
+  document.addEventListener("keydown", e => { if (e.key === "Escape") close(); });
+  setTimeout(() => box.classList.add("show"), 600);
+})();
+</script>
 </body>
 </html>
