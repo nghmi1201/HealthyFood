@@ -31,11 +31,18 @@ const P=[
 [34,"Cháo yến mạch mix táo",45000,"Hộp","433g","Ít calo",280,9,3,["sto","glu","lip"]],
 [79,"Smoothie Bơ Chuối Healthy",45000,"Ly","350ml","Eat Clean",260,5,2,["fit","sto"]]
 ].map(a=>({id:a[0],name:a[1],price:a[2],unit:a[3],w:a[4],diet:a[5],k:a[6],p:a[7],t:a[8],c:a[9]}));
-let cur="glu",flt=1,tier=0,bag={};
+let cur="glu",flt=1,tier=0;
+let catalog={};
+fetch("../assets/data/products.json").then(r=>r.json()).then(d=>{
+ d.filter(x=>String(x.visible||"Có").toLowerCase()==="có").forEach(x=>catalog[String(x.id)]=x);
+ // kiểm tra id của mảng P có khớp products.json không (xem ở Console)
+ P.forEach(p=>{const x=catalog[String(p.id)];
+  if(!x)console.warn("Không có id",p.id,p.name,"trong products.json");
+  else if(x.name!==p.name||Number(x.price)!==p.price)console.warn("Lệch dữ liệu id",p.id,":",p.name,p.price,"≠",x.name,x.price)});
+}).catch(e=>console.error("Lỗi tải products.json:",e));
 
 function go(v){["home","tower"].forEach(x=>$(x).classList.toggle("hide",x!=v));scrollTo(0,0);if(v=="tower"&&!$("res").dataset.done)calc()}
 function pop(s){$("ov").classList.toggle("show",!!s)}
-function cart(s){$("dr").classList.toggle("show",!!s)}
 function pick(k){cur=k;tier=0;draw();calc()}
 function draw(){
  $("conds").innerHTML=Object.keys(C).map((k,i)=>`<button class="cond ${k==cur?"on":""}" onclick="pick('${k}')"><b>${i+1}) ${C[k].n}</b><small>${C[k].s}</small></button>`).join("");
@@ -84,14 +91,15 @@ function grid(){
   <div class="price">${fmt(p.price)}<span class="muted"> / ${p.unit.toLowerCase()}</span></div>
   <button class="hf-btn sm" onclick="add(${p.id})">Thêm vào giỏ</button></div>`).join("")||"<p>Chưa có món phù hợp.</p>";
 }
-function add(id,d=1){bag[id]=(bag[id]||0)+d;if(bag[id]<=0)delete bag[id];render()}
-function render(){
- let n=0,m=0,k=0,p=0;
- const rows=Object.keys(bag).map(id=>{const x=P.find(y=>y.id==id),q=bag[id];n+=q;m+=q*x.price;k+=q*x.k;p+=q*x.p;
-  return `<div class="it"><div><b>${x.name}</b><br><span class="muted">${fmt(x.price)}</span></div><div class="q"><button onclick="add(${x.id},-1)">−</button> ${q} <button onclick="add(${x.id},1)">+</button></div></div>`}).join("");
- $("cc").textContent=n;
- $("items").innerHTML=rows||'<p class="muted">Giỏ hàng đang trống.</p>';
- $("sum").innerHTML=n?`<div class="muted">Ước tính tổng: ${k} Kcal · ${p} g đạm</div><h3>Tổng tiền: ${fmt(m)}</h3><button class="hf-btn" onclick="alert('Cảm ơn bạn! Đây là bản demo, chưa kết nối thanh toán.')">Đặt hàng</button>`:"";
+function add(id){
+ const product=catalog[String(id)];
+ if(!product){HFCart.toast("Chưa tải được dữ liệu sản phẩm, vui lòng thử lại.");return}
+ if(Number(product.inStock||0)<=0){HFCart.toast("Sản phẩm tạm hết hàng.");return}
+ const result=HFCart.add(product,1);
+ const link='<a href="'+HFCart.url+'">Xem giỏ hàng</a>';
+ HFCart.toast(result.limited
+  ?'Giỏ đã có tối đa '+result.qty+' sản phẩm (hết hàng trong kho). '+link
+  :'Đã thêm vào giỏ hàng. '+link);
 }
-draw();render();
+draw();
 if(location.hash=="#thap")go("tower");else setTimeout(()=>pop(1),500);
